@@ -1,0 +1,1 @@
+Frequently Asked Questions can be found at [pi-hole.net/help](http://pi-hole.net/help)
