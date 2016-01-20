@@ -1,1 +1,1 @@
-Welcome to the pi-hole wiki!
+Welcome to the Pi-hole wiki!
