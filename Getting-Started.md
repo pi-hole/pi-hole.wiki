@@ -22,5 +22,5 @@ This is a simple way to quickly use your new Pi-hole.  Changing the DNS server i
 
 ## On Your Router
 
-If you make the change on your router, any device connected to your network will instantly be able to block ads.  You will need to search for the **DHCP options** somewhere in your router's settings.  
+If you make the change on your router, any device connected to your network will instantly be able to block ads.  You will need to search for the **DHCP options** somewhere in your router's settings. Make sure to add a second DNS server in case your Pi-hole goes down!
 
