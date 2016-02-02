@@ -12,7 +12,7 @@ http://mirror1.malwaredomains.com/files/justdomains
 
 There are many block-lists available on the internet, and we have not tried and tested them all, but we have found the above listed to be reliable.
 
-If you wish to remove any of these lists, or add your own on top, then make a copy of `adlists.default` and call it `adlists.list`. This will tell `gravity.sh` to read from `adlists.list` instead of the default list.
+If you wish to remove any of these lists, or add your own on top, then make a copy of `adlists.default` and call it `adlists.list`. This will tell `gravity.sh` that you are using a custom list, and not the defaults.
 
 To do this, use the following commands:
 
