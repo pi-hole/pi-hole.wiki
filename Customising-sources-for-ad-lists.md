@@ -22,9 +22,10 @@ To do this, use the following commands:
 
 
 ### List Of Sites With Lists To Block
-Here are a few links to get you started.  We haven’t verified if any of these lists are accurate or still updated. So add them to `adlists.list` at your own risk.
-
 * `http://adblock.mahakala.is/` (Though be warned, they have been known to block a lot of legitimate sites, including the entire `.com` range...)
+
+Here are a few others that we have found in searches. We haven’t verified if any of these lists are accurate or still updated. So add them to `adlists.list` at your own risk.
+
 * `http://cdn.files.trjlive.com/hosts/hosts-v8.txt`
 * `https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt`
 * `https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt`
