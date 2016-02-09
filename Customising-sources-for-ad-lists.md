@@ -21,7 +21,7 @@ To do this, use the following commands:
 `nano /etc/pihole/adlists.list` (to make changes to `adlists.list`)
 
 
-#### Tested, possible inclusion in defaults
+#### Tested, to be included in next release
 * `https://hosts.neocities.org/`
 * `http://securemecca.com/Downloads/hosts.txt`
 * `http://sysctl.org/cameleon/hosts`
