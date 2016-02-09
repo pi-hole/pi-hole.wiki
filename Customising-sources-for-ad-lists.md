@@ -23,6 +23,7 @@ To do this, use the following commands:
 
 ### List Of Sites With Lists To Block
 * `http://adblock.mahakala.is/` (Though be warned, they have been known to block a lot of legitimate sites, including the entire `.com` range...)
+* `https://hosts.neocities.org/` (This seems to work OK, adds ~9700 domains to the list. Candidate for default list)
 
 Here are a few others that we have found in searches. We haven’t verified if any of these lists are accurate or still updated. So add them to `adlists.list` at your own risk.
 
@@ -32,7 +33,7 @@ Here are a few others that we have found in searches. We haven’t verified if a
 * `https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist`
 * `http://sysctl.org/cameleon/hosts`
 * `http://securemecca.com/Downloads/hosts.txt`
-* `https://hosts.neocities.org/`
+
 * `http://tcpdiag.dl.sourceforge.net/project/adzhosts/HOSTS.txt`
 * `http://optimate.dl.sourceforge.net/project/adzhosts/HOSTS.txt`
 * `http://mirror1.malwaredomains.com/files/justdomains`
