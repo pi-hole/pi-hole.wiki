@@ -1,7 +1,3 @@
-### Change Log
-All notable changes to this project will be documented in this file.
-
-
 #### [Unreleased]
 ##### Added
 - Recap of IP addresses after install. As requested in [#282](../issues/282)
