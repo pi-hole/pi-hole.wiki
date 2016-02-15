@@ -8,6 +8,14 @@ http://pgl.yoyo.org/adservers/serverlist.php?
 http://someonewhocares.org/hosts/hosts
 http://winhelp2002.mvps.org/hosts.txt
 http://mirror1.malwaredomains.com/files/justdomains
+https://hosts.neocities.org/
+http://securemecca.com/Downloads/hosts.txt
+http://sysctl.org/cameleon/hosts
+https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist
+https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
+https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
+http://optimate.dl.sourceforge.net/project/adzhosts/HOSTS.txt
+https://raw.githubusercontent.com/quidsup/notrack/master/trackers.txt
 ```
 
 There are many block-lists available on the Internet, and we have not tried and tested them all, but we have found the above listed to be reliable. 
@@ -19,17 +27,6 @@ To do this, use the following commands:
 `cp /etc/pihole/adlists.default /etc/pihole/adlists.list` (to make a copy)
 
 `nano /etc/pihole/adlists.list` (to make changes to `adlists.list`)
-
-
-#### Tested, to be included in next release
-* `https://hosts.neocities.org/`
-* `http://securemecca.com/Downloads/hosts.txt`
-* `http://sysctl.org/cameleon/hosts`
-* `https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist`
-* `https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt`
-* `https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt`
-* `http://optimate.dl.sourceforge.net/project/adzhosts/HOSTS.txt`
-
 
 #### Tested, but iffy.
 * `http://adblock.mahakala.is/` (Be warned, they have been known to block a lot of legitimate sites, including the entire `.com` range...)
