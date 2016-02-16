@@ -1,5 +1,7 @@
 #### [Unreleased]
-- Nothing here
+#### Bugfixes
+- Fixed [#322](../issues/322) - thanks to [CDeeRON](https://github.com/cdeeron)
+- Fixed [#304](../issues/304) - thanks to [fayetted](https://github.com/fayetted)
 
 #### [2.5.2] - 2016-02-14
 ##### Added
