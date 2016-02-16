@@ -1,5 +1,5 @@
 #### [Unreleased]
-#### Bugfixes
+##### Bugfixes
 - Fixed [#322](../issues/322) - thanks to [CDeeRON](https://github.com/cdeeron)
 - Fixed [#304](../issues/304) - thanks to [fayetted](https://github.com/fayetted)
 
