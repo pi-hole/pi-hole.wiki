@@ -1,0 +1,68 @@
+The Pi-hole setup offers 5 options for the Upstream DNS Provider during the initial setup.
+* Google
+* OpenDNS
+* Level3
+* Comodo
+* Norton
+
+Below you can find more information on each of the DNS servers, allong with more options that provide additional filtering (spam, phishing, adult content, etc).
+
+### Google
+Default DNS server on the pi-hole.
+* 8.8.8.8
+* 8.8.4.4
+
+[More information on Google Public DNS](https://developers.google.com/speed/public-dns/)
+
+### OpenDNS Home (owned by Cisco)
+Built-in features include a phishing filter, this is the OpenDNS version the pi-hole would use if you select it during setup.
+* 208.67.222.222
+* 208.67.220.220
+
+[More information on OpenDNS Home](https://use.opendns.com/) + [OpenDNS Wiki Page](https://en.wikipedia.org/wiki/OpenDNS)
+
+OpenDNS also provides the *OpenDNS FamilyShield (free)* option. The service blocks pornographic content, including our “Pornography,” “Tasteless,” and “Sexuality” categories, in addition to proxies and anonymizers (which can render filtering useless). It also blocks phishing and some malware.
+* 208.67.222.123
+* 208.67.220.123
+ 
+[More information on OpenDNS FamilyShield](https://store.opendns.com/setup/#/familyshield) + [OpenDNS FamilyShield introduction Blog](https://blog.opendns.com/2010/06/23/introducing-familyshield-parental-controls/)
+
+
+### Level3 DNS
+This DNS service does no filtering of itself, but redirects mistyped URL to Level 3 Web Search.
+* 4.2.2.1
+* 4.2.2.2
+
+### Comodo Secure DNS
+SecureDNS references a real-time block list (RBL) of harmful websites (i.e. phishing sites, malware sites, spyware sites, and parked domains that may contain excessive advertising including pop-up and/or pop-under advertisements, etc.) and will warn you whenever you attempt to access a site containing potentially threatening content
+* 8.26.56.26
+* 8.20.247.20
+
+[More information on Comodo Secure DNS](https://www.comodo.com/secure-dns/)
+
+
+### Norton ConnectSafe 
+Norton provides 3 different public DNS servers with filtering. For the default pi-hole installation **DNS policy 1** would be used:
+
+**DNS Policy 1 - Security**
+The Norton ConnectSafe free DNS servers block sites hosting malware, phishing schemes, and scams. 
+* 199.85.126.10
+* 199.85.127.10
+
+**DNS Policy 2 - Security + Pornography**
+To block those sites in policy 1 plus those with pornographic content.
+* 199.85.126.20
+* 199.85.127.20
+
+**DNS Policy 3 - Security + Pornography + Other**
+To block those sites in policy 1 & 2 plus those Norton deems "non-family friendly." 
+* 199.85.126.30
+* 199.85.127.30
+
+[More information on Norton ConnectSafe](https://dns.norton.com/faq.html)
+
+
+
+
+### More information.
+There are even more public DNS server, you can find many (with some extra information) the [About.com website](http://pcsupport.about.com/od/tipstricks/a/free-public-dns-servers.htm). A benchmark of these DNS servers (by Gibson Research Center) is available [here](https://www.grc.com/dns/Benchmark.htm)
