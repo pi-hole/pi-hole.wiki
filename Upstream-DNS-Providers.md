@@ -1,11 +1,11 @@
-The Pi-hole setup offers 5 options for an upstream DNS Provider during the initial setup.
+The Pi-hole setup offers 5 options for an upstream DNS Provider during the initial setup. 
 * Google
 * OpenDNS
 * Level3
 * Comodo
 * Norton
 
-Below you can find more information on each of the DNS Providers, along with more options that provide additional filtering (spam, phishing, adult content, etc). During installation you select 1 of the 5 presets or enter your own.
+During the pi-hole installation you select 1 of the 5 preset providers or enter one of your own. Below you can find more information on each of the DNS Providers, along with some additional providers which have different kinds of extra filtering options (spam, phishing, adult content, etc). 
 
 ### Google
 Default upstream DNS provideron the pi-hole.
