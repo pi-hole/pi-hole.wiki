@@ -17,5 +17,38 @@
 - fixed divide-by-zero error on `chronometer.sh` after logs were flushed. [#299](../issues/299)
 - add `""` around variables passed to `gravity_transport()` function. [#297](../issues/297)
 
-#### [2.5.1 and below]
-- To do. 
+#### [2.5.1] - 2016-02-01
+- Hotfix release.
+- Fixed bug where `dnsmasq.conf` would be overwritten on every install, causing issues with users who had customizations in this file.
+
+#### [2.5] - 2016-02-01
+- Added option to choose upstream DNS server on install/upgrade (Currently google/OpenDNS)
+- Seperated ad list sources from `gravity.sh`. Can now be found in `/etc/pihole/adlists.default`. A custom list can be defined by creating a file called `/etc/pihole/adlists.list` which will override `adlists.default`
+- Fix cancel options during setup. Now actually cancels!
+- now using `01-pihole.conf` instead of `dnsmasq.conf`
+- Various Bug fixes/code formatting
+
+#### [2.4] - 2015-01-26
+- Installation script update.
+- Bug fixes
+
+#### [2.3] - 2015-01-21
+- Improved installation process.
+Various bug fixes.
+
+#### [2.2] - 2015-01-02
+- [IPv6 support](https://github.com/jacobsalmela/pi-hole/issues/140#issuecomment-168278366) for more ad-blocking power
+- Bug fixes:
+  - https://github.com/jacobsalmela/pi-hole/issues/138
+  - https://github.com/jacobsalmela/pi-hole/issues/142
+  - https://github.com/jacobsalmela/pi-hole/issues/145
+
+#### [2.1] - 2015-11-27
+- Dialog-based installer
+- Refactored codebase into functions
+- Enhanced and more accurate `whitelist.sh` script
+- Web interface now installed by default
+
+#### [2.0] - 2015-08-10
+- Complete revamp of code
+- Multiple ad list sources
