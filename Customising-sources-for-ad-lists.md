@@ -9,7 +9,6 @@ http://someonewhocares.org/hosts/hosts
 http://winhelp2002.mvps.org/hosts.txt
 http://mirror1.malwaredomains.com/files/justdomains
 https://hosts.neocities.org/
-http://securemecca.com/Downloads/hosts.txt
 http://sysctl.org/cameleon/hosts
 https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist
 https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
@@ -30,6 +29,7 @@ To do this, use the following commands:
 
 #### Tested, but iffy.
 * `http://adblock.mahakala.is/` (Be warned, they have been known to block a lot of legitimate sites, including the entire `.com` range...)
+* `http://securemecca.com/Downloads/hosts.txt` - Blocks sites of a more adult nature (porn, gambling etc). We're not about content filtering, but the list may be of use to some.
 
 #### Will need additional parsing logic
 * `http://jansal.googlecode.com/svn/trunk/adblock/hosts`
@@ -45,3 +45,4 @@ To do this, use the following commands:
 * `https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt`
 * `http://spam404bl.com/spam404scamlist.txt`
 * `http://malwaredomains.lehigh.edu/files/domains.txt`
+* `https://raw.githubusercontent.com/crazy-max/HostsWindowsBlocker/master/hosts.txt` (Windows 10 telemetry list)
