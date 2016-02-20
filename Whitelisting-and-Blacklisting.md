@@ -1,3 +1,10 @@
+###What to Whitelist or Blacklist
+
+[this extension for chrome](https://chrome.google.com/webstore/detail/whitelist-assistant-by-dn/fdmpekabnlekabjlimjkfmdjajnddgpc) can help you in finding out which domains you need to whitelist.
+
+
+###How to Whitelist or Blacklist
+
 There are two scripts to aid users in adding or removing domains to the whitelist or blacklist. 
 
 The scripts will first parse `whitelist.txt` or `blacklist.txt` for any changes, and if any additions or deletions are detected, it will reload dnsmasq so that they are effective immediately.
