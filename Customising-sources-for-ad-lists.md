@@ -13,7 +13,6 @@ http://sysctl.org/cameleon/hosts
 https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist
 https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
 https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
-http://optimate.dl.sourceforge.net/project/adzhosts/HOSTS.txt
 https://raw.githubusercontent.com/quidsup/notrack/master/trackers.txt
 ```
 
@@ -36,6 +35,7 @@ By using alternate lists, you have the ability to block tracking sites, malware 
 ## These Lists Have Been Tested But Have Some Caveats
 * `http://adblock.mahakala.is/` (Be warned, they have been known to block a lot of legitimate sites, including `apple.com`, `micorosft.com`, and even the entire `.com` range...)
 * `http://securemecca.com/Downloads/hosts.txt` - Blocks sites of a more adult nature (porn, gambling, etc.). We're not about content filtering, but the list may be of use to some.
+* `http://optimate.dl.sourceforge.net/project/adzhosts/HOSTS.txt` Has been known to block genuine sites. Including jquery CDNs and Microsoft Windows Update
 
 ## These Lists Will Need Additional Parsing Logic
 The lists below are not in standard hosts format.  Since Pi-hole blocks ads at the DNS level, **just** the domain name needs to be extracted from the lists.  To do this, you will likely need to use `sed` and `awk` to parse down to get just the domain names.
