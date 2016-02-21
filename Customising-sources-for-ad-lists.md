@@ -1,41 +1,62 @@
 # Pi-hole's Default Block Lists
-By default, when `gravity.sh` pulls in lists of domains to block, we combine several lists, which are defined in `/etc/pihole/adlists.default`:
-```
-https://adaway.org/hosts.txt
+By default, when `gravity.sh` pulls in lists of domains to block, we combine several lists, which are defined in [`/etc/pihole/adlists.default`](https://github.com/pi-hole/pi-hole/blob/master/adlists.default):
+
+Note: There are several lists that are commented out. In order to enable them, follow the instructions at the top of the file.
+
+```text
+## Pi-hole ad-list default sources. Updated 21/02/2016 #########################
+#                                                                              #
+#  To make changes to this file:                                               #
+#    1. run `cp /etc/pihole/adlists.default /etc/pihole/adlists.list`           #
+#    2. run `nano /etc/pihole/adlists.list`                                    #
+#    3. Uncomment or comment any of the below lists                            #
+#                                                                              #
+#  Know of any other lists? Feel free to let us know about them, or add them   # 
+#  to this file!                                                               #
+################################################################################
+
+# The below list amalgamates several lists we used previously. 
+# See `https://github.com/StevenBlack/hosts` for details
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+
+# Other lists we consider safe:
 http://adblock.gjtech.net/?format=unix-hosts
-http://hosts-file.net/ad_servers.txt
-http://www.malwaredomainlist.com/hostslist/hosts.txt
-http://pgl.yoyo.org/adservers/serverlist.php?
-http://someonewhocares.org/hosts/hosts
-http://winhelp2002.mvps.org/hosts.txt
 http://mirror1.malwaredomains.com/files/justdomains
 http://sysctl.org/cameleon/hosts
 https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist
 https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
 https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
-http://optimate.dl.sourceforge.net/project/adzhosts/HOSTS.txt
+
+# hosts-file.net list. Updated frequently, but has been known to block legitimate sites.
+http://hosts-file.net/ad_servers.txt
+
+# Mahakala list. Has been known to block legitimage domains including the entire .com range.
+#http://adblock.mahakala.is/
+
+# ADZHOSTS list. Has been known to block legitimate domains
+#http://optimate.dl.sourceforge.net/project/adzhosts/HOSTS.txt
+
+# Windows 10 telemetry list - warning this one may block windows update
+#https://raw.githubusercontent.com/crazy-max/HostsWindowsBlocker/master/hosts.txt
+
+# Securemecca.com list - Also blocks "adult" sites (pornography/gambling etc)
+#http://securemecca.com/Downloads/hosts.txt
+
+# Quidsup's tracker list
 https://raw.githubusercontent.com/quidsup/notrack/master/trackers.txt
+
+
+# Untested Lists:
+#https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt
+#http://spam404bl.com/spam404scamlist.txt
+#http://malwaredomains.lehigh.edu/files/domains.txt
 ```
 
-# Using Non-default Block Lists
-There are many block-lists available on the Internet, and we have not tried and tested them all, but we have found the above listed to be reliable for most users.  We store these lists in `/etc/pihole/adlists.default`.
-
-## Adding Or Removing Your Own List(s)
-
-If you create `/etc/pihole/adlists.list` with a list of your own sources (one URL per line), `gravity.sh` will ignore Pi-hole's default lists and use the ones you have defined.  To do this, copy the file, and then edit it by adding and/or removing your own sources:
-
-```
-cp /etc/pihole/adlists.default /etc/pihole/adlists.list
-nano /etc/pihole/adlists.list
-```
 ### Block More Than Advertisements
 
 By using alternate lists, you have the ability to block tracking sites, malware domains, known spam servers, and more.
+We've included many of these lists in `adlists.default`, but they are commented out. In order to use them, copy `adlists.default` to `adlists.list` and uncomment them.
 
-# Alternative Sources To Try
-## These Lists Have Been Tested But Have Some Caveats
-* `http://adblock.mahakala.is/` (Be warned, they have been known to block a lot of legitimate sites, including `apple.com`, `micorosft.com`, and even the entire `.com` range...)
-* `http://securemecca.com/Downloads/hosts.txt` - Blocks sites of a more adult nature (porn, gambling, etc.). We're not about content filtering, but the list may be of use to some.
 
 ## These Lists Will Need Additional Parsing Logic
 The lists below are not in standard hosts format.  Since Pi-hole blocks ads at the DNS level, **just** the domain name needs to be extracted from the lists.  To do this, you will likely need to use `sed` and `awk` to parse down to get just the domain names.
@@ -85,9 +106,3 @@ fbgamecheatz.info
 linkz.it
 ```
 There is more than one way to parse the list down and there is no right way, however, some methods are faster.  If you can combine most of your parsing into a single `awk` command, it can process a large list much faster.  For each `|` that you use in the command, you are slowing down the processing as it is running in another subshell.
-
-## These Lists Are Untested
-* `https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt`
-* `http://spam404bl.com/spam404scamlist.txt`
-* `http://malwaredomains.lehigh.edu/files/domains.txt`
-* `https://raw.githubusercontent.com/crazy-max/HostsWindowsBlocker/master/hosts.txt` ([Windows 10 telemetry list](https://github.com/pi-hole/pi-hole/issues/334))
