@@ -3,24 +3,24 @@
 #### [2.5.3] - 2016-02-21
 ##### Changes
 - New! Added 4 more upstream DNS providers, plus the ability to choose your own custom one! [#327](../pull/327)
-- New! Add user `pihole` if it does not already exist. [#242](../../pull/242)
-- `adlists.default` / `adlists.list` now support comments and blank lines. Made some changes to default lists. [#339](../../pull/339)
-- added total uptime to `chronometer.sh` [#328](../../pull/328)
-- added a script to set up an LCD screen on rasbian jessie, rather than Adafruit's custom distro. [#338](../../pull/338)
+- New! Add user `pihole` if it does not already exist. [#242](../pull/242)
+- `adlists.default` / `adlists.list` now support comments and blank lines. Made some changes to default lists. [#339](../pull/339)
+- added total uptime to `chronometer.sh` [#328](../pull/328)
+- added a script to set up an LCD screen on rasbian jessie, rather than Adafruit's custom distro. [#338](../pull/338)
 
 ##### Bugfixes
 - We no longer stop dnsmasq during install, instead we just restart it at the end of the script. Should fix issues raised in [#218](../../issues/218)
-- Issue [#322](../../issues/322)(Issues with verifying free space on C.H.I.P) fixed with Pull [#330](../../pull/330)
-- Issue [#304](../../issues/304) fixed with Pull [#305](../../pull/305)
+- Issue [#322](../../issues/322)(Issues with verifying free space on C.H.I.P) fixed with Pull [#330](../pull/330)
+- Issue [#304](../../issues/304) fixed with Pull [#305](../pull/305)
 
 #### [2.5.2] - 2016-02-14
 ##### Added
 - Recap of IP addresses after install. As requested in [#282](../../issues/282)
-- Install Checks there is at least 25MB of free space before install. [#301](../../pull/301)
+- Install Checks there is at least 25MB of free space before install. [#301](../pull/301)
 - 8 new adlist sources added. Bringing default domains blocked to ~155,600.
 
 ##### Bugfixes
-- '/etc/pihole/.ipv6' file no longer survives reinstall if user opts to no longer use IPv6 mode. [#306](../../pull/306)
+- '/etc/pihole/.ipv6' file no longer survives reinstall if user opts to no longer use IPv6 mode. [#306](../pull/306)
 - fixed error where white/blacklist scripts were not run properly during cron job. [#313](../../issues/313)
 - fixed divide-by-zero error on `chronometer.sh` after logs were flushed. [#299](../../issues/299)
 - add `""` around variables passed to `gravity_transport()` function. [#297](../../issues/297)
