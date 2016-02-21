@@ -1,5 +1,8 @@
 #### [Unreleased]
 
+##### Changes
+- `adlists.default` / `adlists.list` now support comments and blank lines. Made some changes to default lists. [#339](../../pull/339)
+
 ##### Bugfixes
 - We no longer stop dnsmasq during install, instead we just restart it at the end of the script. Should fix issues raised in [#218](../../issues/218)
 - Fixed [#322](../../issues/322) with Pull [#330](../../pull/330) - thanks to [CDeeRON](https://github.com/cdeeron) / [fayetted](https://github.com/fayetted)
