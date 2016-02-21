@@ -5,6 +5,7 @@
 - New! Add user `pihole` if it does not already exist. [#242](../../pull/242)
 - `adlists.default` / `adlists.list` now support comments and blank lines. Made some changes to default lists. [#339](../../pull/339)
 - added total uptime to `chronometer.sh` [#328](../../pull/328)
+- added a script to set up an LCD screen on rasbian jessie, rather than Adafruit's custom distro. [#338](../../pull/338)
 
 ##### Bugfixes
 - We no longer stop dnsmasq during install, instead we just restart it at the end of the script. Should fix issues raised in [#218](../../issues/218)
