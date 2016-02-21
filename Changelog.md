@@ -1,10 +1,10 @@
 #### [Unreleased]
 
-##### Added
-- New! Added 4 more upstream DNS providers, plus the ability to choose your own custom one! [#327](../../pull/327)
-
 ##### Changes
+- New! Added 4 more upstream DNS providers, plus the ability to choose your own custom one! [#327](../../pull/327)
+- New! Add user `pihole` if it does not already exist. [#242](../../pull/242)
 - `adlists.default` / `adlists.list` now support comments and blank lines. Made some changes to default lists. [#339](../../pull/339)
+- added total uptime to `chronometer.sh` [#328](../../pull/328)
 
 ##### Bugfixes
 - We no longer stop dnsmasq during install, instead we just restart it at the end of the script. Should fix issues raised in [#218](../../issues/218)
