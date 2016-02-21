@@ -1,12 +1,15 @@
 #### [Unreleased]
 
+##### Added
+- New! Added 4 more upstream DNS providers, plus the ability to choose your own custom one! [#327](../../pull/327)
+
 ##### Changes
 - `adlists.default` / `adlists.list` now support comments and blank lines. Made some changes to default lists. [#339](../../pull/339)
 
 ##### Bugfixes
 - We no longer stop dnsmasq during install, instead we just restart it at the end of the script. Should fix issues raised in [#218](../../issues/218)
-- Fixed [#322](../../issues/322) with Pull [#330](../../pull/330) - thanks to [CDeeRON](https://github.com/cdeeron) / [fayetted](https://github.com/fayetted)
-- Fixed [#304](../../issues/304) with Pull [#305](../../pull/305) - thanks to [fayetted](https://github.com/fayetted)
+- Issue [#322](../../issues/322)(Issues with verifying free space on C.H.I.P) fixed with Pull [#330](../../pull/330)
+- Issue [#304](../../issues/304) fixed with Pull [#305](../../pull/305)
 
 #### [2.5.2] - 2016-02-14
 ##### Added
