@@ -1,5 +1,6 @@
 #### [Unreleased]
 
+#### [2.5.3] - 2016-02-21
 ##### Changes
 - New! Added 4 more upstream DNS providers, plus the ability to choose your own custom one! [#327](../../pull/327)
 - New! Add user `pihole` if it does not already exist. [#242](../../pull/242)
