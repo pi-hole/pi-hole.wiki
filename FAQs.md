@@ -8,3 +8,23 @@ You can either whitelist this domain using: `whitelist.sh msftncsi.com www.msftn
 
 ### FireFox displays 'Unable to connect' instead of blocking the ad [#303](https://github.com/pi-hole/pi-hole/issues/303)
 Certain ad networks use iFrames in order to display their ads. Depending on your adlist selection the pi-hole can block these ads, however in FireFox there is an error displayed (instead of a whitespace). This can make it look like something broke.  To fix this you can use a FireFox extention called uBlock, which can be used to hide those elements. You can find this extenion on the [uBlock github page](https://github.com/gorhill/uBlock)
+
+### Can I redirect a domain to a different domain? [#333](https://github.com/pi-hole/pi-hole/issues/333)
+If you want to redirect traffic from `www.exampledomain1.com` to `www.differentdomain.com` that is possible. There are a few things you need to do to get this working.
+* First you need to create 2 files using the `touch` command:
+```
+sudo touch /etc/dnsmasq.d/customRedirect.conf
+sudo touch /etc/customRedirect.list
+```
+* In `/etc/dnsmasq.d/customRedirect.conf` you'll need to ad the following reference (using nano for example) to the other file:
+```
+addn-hosts=/etc/customRedirect.list
+```
+* Next, you can put the actual redirect in `/etc/customRedirect.list`, in this example these 2 lines:
+```
+www.exampledomain1.com www.differentdomain.com
+exampledomain1.com differentdomain.com
+```
+* This would redirect exampledomain1.com to differentdomain.com. The actual markup is
+`domain/ip adres-redirect-from-domain redirect-to-domain`
+* Please note, iff the domain you are trying to redirect elsewhere is already in pi-hole's blacklist, it is going to be duplicated there, run `whitelist.sh <domain>` so that it is ignored by pi-hole, and is instead picked up by `customRedirect.list`
