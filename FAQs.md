@@ -6,6 +6,9 @@ In the recent releases of some of the adlists the `www.msftncsi.com` is blacklis
 
 You can either whitelist this domain using: `whitelist.sh msftncsi.com www.msftncsi.com` or follow the instrucions [here](https://github.com/pi-hole/pi-hole/wiki/Customising-sources-for-ad-lists) to customise the adlists.
 
+### The Admin page stats take a long time to load (or times out) [#341](https://github.com/pi-hole/pi-hole/issues/341)
+The stats can take a little while to process, and this is just because it's being run on a low-power device! To fix the stats from timing out, edit /etc/php5/cgi/php.ini and increase max_execution_time.
+
 ### FireFox displays 'Unable to connect' instead of blocking the ad [#303](https://github.com/pi-hole/pi-hole/issues/303)
 Certain ad networks use iFrames in order to display their ads. Depending on your adlist selection the pi-hole can block these ads, however in FireFox there is an error displayed (instead of a whitespace). This can make it look like something broke.  To fix this you can use a FireFox extention called uBlock, which can be used to hide those elements. You can find this extenion on the [uBlock github page](https://github.com/gorhill/uBlock)
 
