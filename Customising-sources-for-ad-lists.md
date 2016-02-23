@@ -1,7 +1,7 @@
 # Pi-hole's Default Block Lists
 By default, when `gravity.sh` pulls in lists of domains to block, we combine several lists, which are defined in [`/etc/pihole/adlists.default`](https://github.com/pi-hole/pi-hole/blob/master/adlists.default):
 
-Note: There are several lists that are commented out. In order to enable them, follow the instructions at the top of the file.
+Note: There are several lists that are commented out. In order to enable them, follow the instructions at the top of the file. After making any changes, run `gravity.sh` to pull in any changes.
 
 ```text
 ## Pi-hole ad-list default sources. Updated 21/02/2016 #########################
