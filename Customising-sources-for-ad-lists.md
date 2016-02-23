@@ -3,6 +3,8 @@ By default, when `gravity.sh` pulls in lists of domains to block, we combine sev
 
 Note: There are several lists that are commented out. In order to enable them, follow the instructions at the top of the file. After making any changes, run `gravity.sh` to pull in any changes.
 
+If you add any domains, then they can go anywhere in the file, so long as they are not commented out (prefixed with `#`)
+
 ```text
 ## Pi-hole ad-list default sources. Updated 21/02/2016 #########################
 #                                                                              #
