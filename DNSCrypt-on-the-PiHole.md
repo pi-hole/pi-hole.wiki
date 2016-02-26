@@ -40,12 +40,14 @@ make
 
 sudo make install
 
-
-## **Configure the system**
+### Configure the system
 
 **Preparing resolv.conf:**
+
 sudo mv /etc/resolv.conf /etc/resol.conf.ORIG
+
 sudo nano /etc/resolv.conf
+
 
 **Then paste and save the following:**
 nameserver 127.0.0.1#40
