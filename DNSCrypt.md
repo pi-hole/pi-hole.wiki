@@ -115,6 +115,14 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
     sudo reboot
 
+Now you should be using encrypted DNS lookups!
+
+Check these sites to verify opertation:
+
+Verify DNSSec if chosen provider is DNSSec enabled, [Test DNSSec](http://dnssec.vs.uni-due.de/)
+
+Check DNS leaks, [DNS leak test](https://www.dnsleaktest.com/)
+
 ***
 
 ### Notes on this configuration
