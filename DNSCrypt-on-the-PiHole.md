@@ -18,7 +18,8 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 
 
-### Install necessary system packages and reboot
+### Install necessary system packages and reboot  
+
 
 sudo apt-get update
 
