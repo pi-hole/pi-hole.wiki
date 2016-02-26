@@ -1,8 +1,8 @@
 
 
+
 ## DNSCrypt on PiHole (beta version!)
 
-***
 
 Follow these steps to install and enable DNSCrypt on your Pihole installation. Read more about [DNSCrypt](http://dnscrypt.org).
 
@@ -15,6 +15,8 @@ Credit goes to [http://rpinow.tumblr.com/post/118887639037/dnscrypt-on-osmc](htt
 Please note, I take no responsibility for any breakage or corruption of your Pihole installation when following this guide.
 
 
+
+***
 
 
 ### Install necessary system packages and reboot
@@ -46,6 +48,10 @@ sudo ldconfig
 make
 
 sudo make install
+
+
+
+***
 
 
 ### Configure the system
