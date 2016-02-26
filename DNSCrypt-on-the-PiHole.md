@@ -125,6 +125,9 @@ sudo reboot
 
 
 
+***
+
+
 ### Test DNSCrypt
 
 sudo journalctl -u dnscrypt-proxy
