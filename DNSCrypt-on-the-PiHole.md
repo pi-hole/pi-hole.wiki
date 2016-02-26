@@ -114,7 +114,7 @@ sudo reboot
 sudo journalctl -u dnscrypt-proxy
 
 
-**You’ll have a similar output:**
+**You should have a similar output:**
 
 Apr 12 10:31:44 osmc dnscrypt-proxy[235]: Starting dnscrypt-proxy 1.6.1
 
