@@ -1,7 +1,3 @@
-  
-  
-  
-  
 
 ## DNSCrypt on PiHole (beta version!)
 
@@ -19,6 +15,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 
 ***
+
 
 
 ### Install necessary system packages and reboot
@@ -53,12 +50,15 @@ sudo make install
 
 
 
+
 ***
 
 
 ### Configure the system
 
+
 **Preparing resolv.conf:**
+
 
 sudo mv /etc/resolv.conf /etc/resol.conf.ORIG
 
