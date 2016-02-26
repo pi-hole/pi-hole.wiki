@@ -39,9 +39,8 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 **Preparing resolv.conf:**
 
-`sudo mv /etc/resolv.conf /etc/resol.conf.ORIG`
-
-`sudo nano /etc/resolv.conf`
+    sudo mv /etc/resolv.conf /etc/resol.conf.ORIG
+    sudo nano /etc/resolv.conf
 
 **Then paste and save the following:**
 
