@@ -115,7 +115,11 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
     sudo reboot
 
-Now you should be using encrypted DNS lookups!
+
+***
+
+
+**Now you should be using encrypted DNS lookups!**
 
 Check these sites to verify opertation:
 
