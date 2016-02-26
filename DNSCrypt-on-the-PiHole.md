@@ -1,4 +1,5 @@
 
+
 ## DNSCrypt on PiHole (beta version!)
 
 Follow these steps to install and enable DNSCrypt on your Pihole installation. Read more about [DNSCrypt](http://dnscrypt.org).
@@ -10,6 +11,8 @@ At the time of writing the latest version dnscrypt-proxy is 1.6.1 but that may c
 Credit goes to [http://rpinow.tumblr.com/post/118887639037/dnscrypt-on-osmc](http://rpinow.tumblr.com/post/118887639037/dnscrypt-on-osmc) for the original guide which I based this on.
 
 Please note, I take no responsibility for any breakage or corruption of your Pihole installation when following this guide.
+
+
 
 
 ### Install necessary system packages and reboot
