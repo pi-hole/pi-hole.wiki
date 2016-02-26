@@ -85,15 +85,16 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 **You should have a similar output:**
 
-    Feb 22 10:31:44 osmc dnscrypt-proxy[235]: Starting dnscrypt-proxy 1.6.1
-    Feb 22 10:31:44 osmc dnscrypt-proxy[235]: Initializing libsodium for optimal performance
-    Feb 22 10:31:44 osmc dnscrypt-proxy[235]: Generating a new key pair
-    Feb 22 10:31:44 osmc dnscrypt-proxy[235]: Done
-    Feb 22 10:31:49 osmc dnscrypt-proxy[235]: Server certificate #808464433 received
-    Feb 22 10:31:49 osmc dnscrypt-proxy[235]: This certificate looks valid
-    Feb 22 10:31:49 osmc dnscrypt-proxy[235]: Chosen certificate #808464433 is valid from [2015-09-11] to [2016-09-11]
-    Feb 22 10:31:49 osmc dnscrypt-proxy[235]: Server key fingerprint is 6231:4AFE:4AA3:7E6F:9B8C:DAA6:6F6E:E8A5:F84B:10A8:6DB1:C5CB:
-    Feb 22 10:31:49 osmc dnscrypt-proxy[235]: Proxying from 127.0.0.1:40 to 176.56.237.171:443
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] + DNS Security Extensions are supported
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] + Provider supposedly doesn't keep logs
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [NOTICE] Starting dnscrypt-proxy 1.6.1
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Ephemeral keys enabled - generating a new seed
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Done
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Server certificate #808464433 received
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] This certificate is valid
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Chosen certificate #808464433 is valid from [2015-09-11] to [2016-09-10]
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Server key fingerprint is 164E:1AD6:4356:777D:2019:F2F9:D389:2DDB:BC75:8AF0:9172:8E0C:A874:10C7:3BE8:423B
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [NOTICE] Proxying from 127.0.0.1:40 to 77.66.84.233:443
 
 **The last line is important and should look something like the above!**
 
