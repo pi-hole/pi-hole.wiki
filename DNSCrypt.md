@@ -111,7 +111,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     # non-public domains.
     server=127.0.0.1#40
 
-**Reboot your Pihole
+**Reboot your Pihole**
     sudo reboot
 
 ***
