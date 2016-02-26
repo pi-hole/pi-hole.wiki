@@ -1,6 +1,4 @@
-
 ## DNSCrypt on PiHole (beta version!)
-
 
 Follow these steps to install and enable DNSCrypt on your Pihole installation. Read more about [DNSCrypt](http://dnscrypt.org).
 
@@ -12,14 +10,9 @@ Credit goes to [http://rpinow.tumblr.com/post/118887639037/dnscrypt-on-osmc](htt
 
 Please note, I take no responsibility for any breakage or corruption of your Pihole installation when following this guide.
 
-
-
 ***
 
-
-
 ### Install necessary system packages and reboot  
-
 
 sudo apt-get update
 
@@ -49,41 +42,27 @@ make
 
 sudo make install
 
-
-
-
 ***
-
 
 ### Configure the system
 
-
 **Preparing resolv.conf:**
-
 
 sudo mv /etc/resolv.conf /etc/resol.conf.ORIG
 
 sudo nano /etc/resolv.conf
 
-
-
 **Then paste and save the following:**
 
 nameserver 127.0.0.1#40
-
-
 
 **Lock resolv.conf file**
 
 sudo chattr +i /etc/resolv.conf
 
-
-
 **Starts DNSProxy in daemon mode automatically**
 
 sudo nano /etc/systemd/system/multi-user.target.wants/dnscrypt-proxy.service
-
-
 
 **And paste this content:**
 
@@ -120,16 +99,11 @@ ExecStart=/usr/local/sbin/dnscrypt-proxy –daemonize \
 WantedBy=multi-user.target
 
 
-
 **Then reboot the RPI**
 
 sudo reboot
 
-
-
-
 ***
-
 
 ### Test DNSCrypt
 
@@ -159,13 +133,9 @@ Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Server key fingerprint is
 Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Proxying from 127.0.0.1:40 to 176.56.237.171:443
 
 
-
 **The last line is important and should look something like the above!**
 
-
-
 ***
-
 
 ### Notes on this configuration
 I’ve choose as resolver name a DNS located in Denmark (dnscrypt.eu-dk); you can choose a different resolver here:
@@ -175,5 +145,3 @@ I’ve choose as resolver name a DNS located in Denmark (dnscrypt.eu-dk); you ca
 The resolver name to use is the one in the first column.
 
 Also, I’ve choose a different local port (40) in order to avoid conflicts with DNSMasq.
-
-
