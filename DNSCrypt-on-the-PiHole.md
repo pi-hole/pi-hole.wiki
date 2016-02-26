@@ -161,6 +161,8 @@ Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Proxying from 127.0.0.1:40 to 176.56.2
 
 
 
+***
+
 
 ### Notes on this configuration
 I’ve choose as resolver name a DNS located in Denmark (dnscrypt.eu-dk); you can choose a different resolver here:
