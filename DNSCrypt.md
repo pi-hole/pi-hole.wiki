@@ -16,33 +16,33 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 ### Install necessary system packages and reboot  
 
-sudo apt-get update
+`sudo apt-get update`
 
-sudo apt-get -y install build-essential tcpdump dnsutils libsodium-dev
+`sudo apt-get -y install build-essential tcpdump dnsutils libsodium-dev`
 
-sudo apt-get -y install locate bash-completion
+`sudo apt-get -y install locate bash-completion`
 
-sudo reboot
+`sudo reboot`
 
-**Build DNSCrypt from the sources**
+`**Build DNSCrypt from the sources**`
 
-mkdir -p dnsproxy
+`mkdir -p dnsproxy`
 
-cd dnsproxy
+`cd dnsproxy`
 
-wget http://download.dnscrypt.org/dnscrypt-proxy/dnscrypt-proxy-1.6.1.tar.gz
+`wget http://download.dnscrypt.org/dnscrypt-proxy/dnscrypt-proxy-1.6.1.tar.gz`
 
-tar -xf dnscrypt-proxy-1.6.1.tar.gz
+`tar -xf dnscrypt-proxy-1.6.1.tar.gz`
 
-cd dnscrypt-proxy-1.6.1
+`cd dnscrypt-proxy-1.6.1`
 
-sudo ldconfig
+`sudo ldconfig`
 
-./configure
+`./configure`
 
-make
+`make`
 
-sudo make install
+`sudo make install`
 
 ***
 
