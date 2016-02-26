@@ -35,7 +35,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 ***
 
-### Configure the system
+**Configure the system**
 
 **Preparing resolv.conf:**
 
