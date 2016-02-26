@@ -1,8 +1,6 @@
 ## DNSCrypt on PiHole (beta version!)
 
-
 ***
-
 
 Follow these steps to install and enable DNSCrypt on your Pihole installation. Read more about [DNSCrypt](http://dnscrypt.org).
 
@@ -27,6 +25,7 @@ sudo apt-get -y install locate bash-completion
 sudo reboot
 
 **Build DNSCrypt from the sources**   
+    
     
     
 
