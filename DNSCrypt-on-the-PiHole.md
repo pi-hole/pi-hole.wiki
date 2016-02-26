@@ -2,6 +2,8 @@
 
 ## DNSCrypt on PiHole (beta version!)
 
+***
+
 Follow these steps to install and enable DNSCrypt on your Pihole installation. Read more about [DNSCrypt](http://dnscrypt.org).
 
 Please note that your Pihole will stop working during the installation so keep that in mind if there are other users on your network using the Pihole.
