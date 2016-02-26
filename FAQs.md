@@ -1,7 +1,11 @@
 Many frequently Asked Questions (and their answers) can be found at [pi-hole.net/help](http://pi-hole.net/help). Here are some items that have been asked (and answered) earlier on github.
 
 ### Some sites are detecting ad-blocker [#348](../../issues/348)
-This is a pesky one, and not really something that can be changed in pi-hole to get around. However, you can check [this github project](https://github.com/reek/anti-adblock-killer) for a pretty nifty workaround. Note, this solution requires greasemonkey/tampermonkey and an adblocker extension like uBlock origin.
+This is a pesky one, and not really something that can be changed in pi-hole to get around. 
+
+However, you can check [this github project](https://github.com/reek/anti-adblock-killer) for a pretty nifty workaround. Note, this solution requires greasemonkey/tampermonkey and an adblocker extension like uBlock origin.
+
+Another option is to import a preloaded cookie using [this](https://www.reddit.com/r/Adblock/comments/3xfssl/how_to_use_forbescom_with_adblock/cy4doq5) method discussed on reddit.
 
 ### Windows thinks there is no internet connection, but there is one. [#315](https://github.com/pi-hole/pi-hole/issues/315)
 
