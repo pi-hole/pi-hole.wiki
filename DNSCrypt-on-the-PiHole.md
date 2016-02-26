@@ -27,6 +27,8 @@ sudo apt-get -y install locate bash-completion
 sudo reboot
 
 **Build DNSCrypt from the sources**   
+    
+    
 
 mkdir -p dnsproxy
 
