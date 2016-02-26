@@ -50,34 +50,59 @@ sudo nano /etc/resolv.conf
 
 
 **Then paste and save the following:**
+
 nameserver 127.0.0.1#40
 
+
 **Lock resolv.conf file**
+
 sudo chattr +i /etc/resolv.conf
 
+
 **Starts DNSProxy in daemon mode automatically**
+
 sudo nano /etc/systemd/system/multi-user.target.wants/dnscrypt-proxy.service
 
+
 **And paste this content:**
+
 [Unit]
+
 Description=Secure connection between your computer and DNS resolver
+
 After=network.target network-online.target
+
 [Service]
+
 Type=forking
+
 Restart=always
+
 RestartSec=5
+
 PIDFile=/var/run/dnscrypt-proxy.pid
+
 ExecStart=/usr/local/sbin/dnscrypt-proxy –daemonize \
+
 -a 127.0.0.1:40 \
+
 -R dnscrypt.eu-dk \
+
 -E \
+
 –edns-payload-size=4096 \
+
 -p /var/run/dnscrypt-proxy.pid
+
 [Install]
+
 WantedBy=multi-user.target
 
+
 **Then reboot the RPI**
+
 sudo reboot
+
 
 **Test DNSCrypt**
 sudo journalctl -u dnscrypt-proxy
