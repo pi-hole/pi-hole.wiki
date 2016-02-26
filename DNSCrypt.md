@@ -8,7 +8,7 @@ Please note that your Pihole will stop working during the installation so keep t
 
 At the time of writing the latest version dnscrypt-proxy is 1.6.1 but that may change, please edit the commands according to version.
 
-Credit goes to [http://rpinow.tumblr.com/post/118887639037/dnscrypt-on-osmc](http://rpinow.tumblr.com/post/118887639037/dnscrypt-on-osmc) for the original guide which I based this on.
+Credit goes to [http://rpinow.tumblr.com/post/118887639037/dnscrypt-on-osmc](http://rpinow.tumblr.com/post/118887639037/dnscrypt-on-osmc) for the original guide which I based this on. Thanks, couldn't have done it without you!
 
 Please note, I take no responsibility for any breakage or corruption of your Pihole installation when following this guide.
 
