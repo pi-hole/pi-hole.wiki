@@ -92,8 +92,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Server certificate #808464433 received
     Apr 12 10:31:49 osmc dnscrypt-proxy[235]: This certificate looks valid
     Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Chosen certificate #808464433 is valid from [2014-09-11] to [2015-09-11]
-    Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Server key fingerprint is
-6231:4AFE:4AA3:7E6F:9B8C:DAA6:6F6E:E8A5:F84B:10A8:6DB1:C5CB:
+    Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Server key fingerprint is 6231:4AFE:4AA3:7E6F:9B8C:DAA6:6F6E:E8A5:F84B:10A8:6DB1:C5CB:
     Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Proxying from 127.0.0.1:40 to 176.56.237.171:443
 
 **The last line is important and should look something like the above!**
