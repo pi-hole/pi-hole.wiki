@@ -50,89 +50,89 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 **Preparing resolv.conf:**
 
-sudo mv /etc/resolv.conf /etc/resol.conf.ORIG
+`sudo mv /etc/resolv.conf /etc/resol.conf.ORIG`
 
-sudo nano /etc/resolv.conf
+`sudo nano /etc/resolv.conf`
 
 **Then paste and save the following:**
 
-nameserver 127.0.0.1#40
+`nameserver 127.0.0.1#40`
 
 **Lock resolv.conf file**
 
-sudo chattr +i /etc/resolv.conf
+`sudo chattr +i /etc/resolv.conf`
 
 **Starts DNSProxy in daemon mode automatically**
 
-sudo nano /etc/systemd/system/multi-user.target.wants/dnscrypt-proxy.service
+`sudo nano /etc/systemd/system/multi-user.target.wants/dnscrypt-proxy.service`
 
 **And paste this content:**
 
-[Unit]
+`[Unit]`
 
-Description=Secure connection between your computer and DNS resolver
+`Description=Secure connection between your computer and DNS resolver`
 
-After=network.target network-online.target
+`After=network.target network-online.target`
 
-[Service]
+`[Service]`
 
-Type=forking
+`Type=forking`
 
-Restart=always
+`Restart=always`
 
-RestartSec=5
+`RestartSec=5`
 
-PIDFile=/var/run/dnscrypt-proxy.pid
+`PIDFile=/var/run/dnscrypt-proxy.pid`
 
-ExecStart=/usr/local/sbin/dnscrypt-proxy –daemonize \
+`ExecStart=/usr/local/sbin/dnscrypt-proxy –daemonize \`
 
--a 127.0.0.1:40 \
+`-a 127.0.0.1:40 \`
 
--R dnscrypt.eu-dk \
+`-R dnscrypt.eu-dk \`
 
--E \
+`-E \`
 
-–edns-payload-size=4096 \
+`–edns-payload-size=4096 \`
 
--p /var/run/dnscrypt-proxy.pid
+`-p /var/run/dnscrypt-proxy.pid`
 
-[Install]
+`[Install]`
 
-WantedBy=multi-user.target
+`WantedBy=multi-user.target`
 
 
 **Then reboot the RPI**
 
-sudo reboot
+`sudo reboot`
 
 ***
 
 ### Test DNSCrypt
 
-sudo journalctl -u dnscrypt-proxy
+`sudo journalctl -u dnscrypt-proxy`
 
 
 **You should have a similar output:**
 
-Apr 12 10:31:44 osmc dnscrypt-proxy[235]: Starting dnscrypt-proxy 1.6.1
+`Apr 12 10:31:44 osmc dnscrypt-proxy[235]: Starting dnscrypt-proxy 1.6.1`
 
-Apr 12 10:31:44 osmc dnscrypt-proxy[235]: Initializing libsodium for optimal performance
+`Apr 12 10:31:44 osmc dnscrypt-proxy[235]: Initializing libsodium for optimal performance`
 
-Apr 12 10:31:44 osmc dnscrypt-proxy[235]: Generating a new key pair
+`Apr 12 10:31:44 osmc dnscrypt-proxy[235]: Generating a new key pair`
 
-Apr 12 10:31:44 osmc dnscrypt-proxy[235]: Done
+`Apr 12 10:31:44 osmc dnscrypt-proxy[235]: Done`
 
-Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Server certificate #808464433 received
+`Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Server certificate #808464433 received`
 
-Apr 12 10:31:49 osmc dnscrypt-proxy[235]: This certificate looks valid
+`Apr 12 10:31:49 osmc dnscrypt-proxy[235]: This certificate looks valid`
 
-Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Chosen certificate #808464433 is valid from [2014-09-11] to 
-[2015-09-11]
+`Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Chosen certificate #808464433 is valid from [2014-09-11] to `
+`[2015-09-11]`
 
-Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Server key fingerprint is 
-6231:4AFE:4AA3:7E6F:9B8C:DAA6:6F6E:E8A5:F84B:10A8:6DB1:C5CB:
+`Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Server key fingerprint is `
+`6231:4AFE:4AA3:7E6F:9B8C:DAA6:6F6E:E8A5:F84B:10A8:6DB1:C5CB:`
 
-Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Proxying from 127.0.0.1:40 to 176.56.237.171:443
+`Apr 12 10:31:49 osmc dnscrypt-proxy[235]: Proxying from 127.0.0.1:40 to 176.56.237.171:443`
 
 
 **The last line is important and should look something like the above!**
