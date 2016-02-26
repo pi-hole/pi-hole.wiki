@@ -17,32 +17,21 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 ### Install necessary system packages and reboot  
 
     sudo apt-get update
-
     sudo apt-get -y install build-essential tcpdump dnsutils libsodium-dev
-
     sudo apt-get -y install locate bash-completion
-
     sudo reboot
 
 **Build DNSCrypt from the sources**
 
-`mkdir -p dnsproxy`
-
-`cd dnsproxy`
-
-`wget http://download.dnscrypt.org/dnscrypt-proxy/dnscrypt-proxy-1.6.1.tar.gz`
-
-`tar -xf dnscrypt-proxy-1.6.1.tar.gz`
-
-`cd dnscrypt-proxy-1.6.1`
-
-`sudo ldconfig`
-
-`./configure`
-
-`make`
-
-`sudo make install`
+    mkdir -p dnsproxy
+    cd dnsproxy
+    wget http://download.dnscrypt.org/dnscrypt-proxy/dnscrypt-proxy-1.6.1.tar.gz
+    tar -xf dnscrypt-proxy-1.6.1.tar.gz
+    cd dnscrypt-proxy-1.6.1
+    sudo ldconfig
+    ./configure
+    make
+    sudo make install
 
 ***
 
