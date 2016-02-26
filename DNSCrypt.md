@@ -1,4 +1,4 @@
-### DNSCrypt on PiHole (beta version!)
+## DNSCrypt on PiHole (beta version!)
 
 ***
 
@@ -14,7 +14,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 ***
 
-**Install necessary system packages and reboot**
+### Install necessary system packages and reboot
 
     sudo apt-get update
     sudo apt-get -y install build-essential tcpdump dnsutils libsodium-dev
@@ -35,7 +35,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 ***
 
-**Configure the system**
+### Configure the system
 
 **Preparing resolv.conf:**
 
