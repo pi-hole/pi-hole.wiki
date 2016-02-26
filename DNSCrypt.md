@@ -24,7 +24,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 `sudo reboot`
 
-`**Build DNSCrypt from the sources**`
+**Build DNSCrypt from the sources**
 
 `mkdir -p dnsproxy`
 
