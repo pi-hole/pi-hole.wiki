@@ -99,6 +99,20 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 ***
 
+### Change your DNSMasq config
+
+**Change DNS resolver in DNSMasq config**
+
+    sudo nano /etc/dnsmasq.d/01-pihole.conf
+
+**Edit this section and point to dnscrypt-proxy**
+
+    # Add other name servers here, with domain specs if they are for
+    # non-public domains.
+    server=127.0.0.1#40
+
+***
+
 ### Notes on this configuration
 I’ve choose as resolver name a DNS located in Denmark (dnscrypt.eu-dk); you can choose a different resolver here:
 
