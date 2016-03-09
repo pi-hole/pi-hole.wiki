@@ -1,4 +1,7 @@
-#### [Unreleased]
+#### [2.5.4~dev]
+##### Changes
+ - Add further Mahakala warnings
+ - Documentation updated.
 
 #### [2.5.3] - 2016-02-21
 ##### Changes
