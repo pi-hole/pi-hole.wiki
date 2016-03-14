@@ -45,6 +45,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 **Then paste and save the following:**
 
     nameserver 127.0.0.1#40
+    nameserver 127.0.0.1#41   (if using a second resolver)
 
 **Lock resolv.conf file**
 
