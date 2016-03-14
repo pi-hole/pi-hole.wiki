@@ -75,7 +75,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     [Install]
     WantedBy=multi-user.target
 
-***Change the port to 41 and use a different resolver on the backup***
+Change the port to 41 and use a different resolver on the backup
 
 **Then reboot the RPI**
 
