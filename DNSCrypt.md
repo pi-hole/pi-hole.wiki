@@ -54,6 +54,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 **Starts DNSProxy in daemon mode automatically**
 
     sudo nano /etc/systemd/system/multi-user.target.wants/dnscrypt-proxy.service
+    sudo nano /etc/systemd/system/multi-user.target.wants/dnscrypt-proxy-backup.service (if adding a second resolver)
 
 **And paste this content:**
 
@@ -73,6 +74,8 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     -p /var/run/dnscrypt-proxy.pid
     [Install]
     WantedBy=multi-user.target
+
+***Change the port to 41 and use a different resolver on the backup***
 
 **Then reboot the RPI**
 
