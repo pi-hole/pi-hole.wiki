@@ -45,7 +45,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 **Then paste and save the following:**
 
     nameserver 127.0.0.1#40
-    nameserver 127.0.0.1#41   (if using a second resolver)
+    nameserver 127.0.0.1#41   (if adding a second resolver)
 
 **Lock resolv.conf file**
 
@@ -115,6 +115,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     # Add other name servers here, with domain specs if they are for
     # non-public domains.
     server=127.0.0.1#40
+    server=127.0.0.1#41    (if adding a second resolver)
 
 **Reboot your Pihole**
 
