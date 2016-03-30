@@ -1,7 +1,11 @@
 #### [2.5.4~dev]
+##### Added
+- Return empty js for js requests [#386](https://github.com/pi-hole/pi-hole/pull/386)
+
 ##### Changes
- - Add further Mahakala warnings
- - Documentation updated.
+- Documentation updated.
+- Fix URL for Windows 10 Telemetry list. [#370](https://github.com/pi-hole/pi-hole/pull/370)
+- Allow older versions of `uptime` to be used [#370](https://github.com/pi-hole/pi-hole/pull/372)
 
 #### [2.5.3] - 2016-02-21
 ##### Changes
