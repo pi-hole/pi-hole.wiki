@@ -1,11 +1,14 @@
 #### [2.5.4~dev]
-##### Added
-- Return empty js for js requests [#386](https://github.com/pi-hole/pi-hole/pull/386)
+- `[NEW]` Return empty javascript for javascript requests [#386](../pull/386)
+- `[NEW]` Single command for running pihole scripts. [See here for details](link to wiki page) (It autocompletes!)
+- `[NEW]` Tweaked layout of changelog from this release, and moving forward.
+- `[NEW]` Debugging script to help us support you better! (`pihole debug`)
+- `[FIX]` `gravity.sh`, `whitelist.sh`, and `blacklist.sh` now respect user created `pihole.conf` (Issues [#421](../issues/421) and [#428](../issues/428))
+- `[UPDATE]` New URL for Windows 10 Telemetry list. [#370](../pull/370)
+- `[TWEAK]` Allow older versions of `uptime` to be used [#372](../pull/372)
+- `[TWEAK]` Busy spinner in various scripts looks a little better now.
+- `[FICTIONAL]` Various telemetry scripts to harvest your data for sale to advertising companies.
 
-##### Changes
-- Documentation updated.
-- Fix URL for Windows 10 Telemetry list. [#370](https://github.com/pi-hole/pi-hole/pull/370)
-- Allow older versions of `uptime` to be used [#370](https://github.com/pi-hole/pi-hole/pull/372)
 
 #### [2.5.3] - 2016-02-21
 ##### Changes
