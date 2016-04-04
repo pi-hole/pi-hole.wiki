@@ -1,9 +1,10 @@
 #### [2.5.4~dev]
 - `[NEW]` Return empty javascript for javascript requests [#386](../pull/386)
-- `[NEW]` Single command for running pihole scripts. [See here for details](link to wiki page) (It autocompletes!)
+- `[NEW]` Single command for running pihole scripts. [See here for details](https://github.com/pi-hole/pi-hole/wiki/pihole-command) (It autocompletes!)
 - `[NEW]` Tweaked layout of changelog from this release, and moving forward.
 - `[NEW]` Debugging script to help us support you better! (`pihole debug`)
 - `[FIX]` `gravity.sh`, `whitelist.sh`, and `blacklist.sh` now respect user created `pihole.conf` (Issues [#421](../issues/421) and [#428](../issues/428))
+- `[FIX]` Uninstall script now works, and is much less aggressive. (`pihole uninstall`)
 - `[UPDATE]` New URL for Windows 10 Telemetry list. [#370](../pull/370)
 - `[TWEAK]` Allow older versions of `uptime` to be used [#372](../pull/372)
 - `[TWEAK]` Busy spinner in various scripts looks a little better now.
