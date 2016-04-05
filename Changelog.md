@@ -9,6 +9,7 @@
 - `[TWEAK]` Allow older versions of `uptime` to be used [#372](../pull/372)
 - `[TWEAK]` Busy spinner in various scripts looks a little better now.
 - `[FICTIONAL]` Various telemetry scripts to harvest your data for sale to advertising companies.
+- `[FICTIONAL]` Moved investment holding to Panama.
 
 
 #### [2.5.3] - 2016-02-21
