@@ -1,3 +1,7 @@
+#### [2.6.1] - 2016-04-05
+- `[FIX]` - Fixed Pi-hole not blocking ANY ads in 2.6 release! Sorry about that! [#432](../pull/432)
+- `[FICTIONAL]` - Promofaux commits seppuku.
+
 #### [2.6] - 2016-04-05
 - `[NEW]` Return empty javascript for javascript requests [#386](../pull/386)
 - `[NEW]` Single command for running pihole scripts. [See here for details](https://github.com/pi-hole/pi-hole/wiki/The-%22pihole%22-Command) (It autocompletes!)
