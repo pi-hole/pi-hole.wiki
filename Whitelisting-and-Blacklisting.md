@@ -1,4 +1,4 @@
-****[ This page will be updated to reflect the new system introduced in Pi-Hole 2.6.x, will be updated soon ]****
+****[ This page will be updated to reflect the new system introduced in Pi-Hole 2.6.x, will be updated soon, more info on the new system [here](https://github.com/pi-hole/pi-hole/wiki/The-%22pihole%22-Command) ]****
 
 ###What to Whitelist or Blacklist
 
