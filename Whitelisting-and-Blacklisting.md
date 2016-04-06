@@ -1,3 +1,5 @@
+****[ This page will be updated to reflect the new system introduced in Pi-Hole 2.6.x, will be updated soon ]****
+
 ###What to Whitelist or Blacklist
 
 [this extension for chrome](https://chrome.google.com/webstore/detail/whitelist-assistant-by-dn/fdmpekabnlekabjlimjkfmdjajnddgpc) can help you in finding out which domains you need to whitelist.
