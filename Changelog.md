@@ -1,3 +1,7 @@
+#### [2.6.1.2] - 2016-04-06
+- `[FIX]` - Added `-h` parameter to `whitelist.sh` and `blacklist.sh`.
+- `[FIX]` - Actually handle parameters passed when running `pihole chronometer` or `pihole -c` [#439](../issues/439)
+
 #### [2.6.1.1] - 2016-04-05
 - `[FIX]` - Update `pihole.cron` to reflect new command structure. [#434](../issues/434)
 
