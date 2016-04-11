@@ -7,7 +7,7 @@ The new `pihole` script has an autocomplete function, just press tab after writi
 Usage of this command can be seen by running `pihole -h`:
 
 ``` bash
-::: Usage: pihole.sh [options]
+::: Usage: pihole [options]
 :::     Add -h after -w (whitelist), -b (blacklist), or -c (chronometer)  for more information on usage
 :::
 ::: Options:
