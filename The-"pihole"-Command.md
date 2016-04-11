@@ -16,7 +16,7 @@ Usage of this command can be seen by running `pihole -h`:
 :::  -d, debug                          Start a debugging session if having trouble
 :::  -f, flush                          Flush the pihole.log file
 :::  -u, updateDashboard                Update the web dashboard manually
-:::  -g, updateGravity          Update the list of ad-serving domains
+:::  -g, updateGravity                  Update the list of ad-serving domains
 :::  -s, setupLCD                       Automatically configures the Pi to use the 2.8 LCD screen to display stats on it
 :::  -c, chronometer                    Calculates stats and displays to an LCD
 :::  -h, help                           Show this help dialog
