@@ -1,5 +1,5 @@
 #### Unreleased
-- `[NEW]` - Added new default [list](https://github.com/notracking/hosts-blocklists/)
+- `[NEW]` - Added new default [list](https://github.com/notracking/hosts-blocklists/) (commented out by default)
 - `[NEW]` - Added more info to debug log + tells you where to find it
 - `[NEW]` - Added root check to whitelist/blacklist scripts
 - `[NEW]` - Changed command to reload dnsmasq to have more compatibility
