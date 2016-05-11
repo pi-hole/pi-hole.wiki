@@ -1,5 +1,5 @@
 #### Unreleased
-- `[NEW]` - Added new default [list](https://github.com/notracking/hosts-blocklists/) (commented out by default) [#452](https://github.com/pi-hole/pi-hole/pull/452)
+- `[NEW]` - Added new default [list](https://github.com/notracking/hosts-blocklists/) (commented out by default) [#452](../pulls/452)
 - `[NEW]` - Added more info to debug log + tells you where to find it [#460](https://github.com/pi-hole/pi-hole/pull/460)
 - `[NEW]` - Added root check to whitelist/blacklist scripts
 - `[NEW]` - Changed command to reload dnsmasq to have more compatibility
