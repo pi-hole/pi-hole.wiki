@@ -1,4 +1,4 @@
-#### Unreleased
+#### [2.6.3] - 2016-05-22
 - `[NEW]` - Added new default [list](https://github.com/notracking/hosts-blocklists/) (commented out by default) [#452](../pull/452)
 - `[NEW]` - Added new default list for Windows telemetry (commented out by default) [#509](../pull/509)
 - `[NEW]` - Added more info to debug log + tells you where to find it [#460](../pull/460)
