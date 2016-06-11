@@ -1,4 +1,4 @@
-#### Unreleased
+#### [2.7] - 2016-06-11
 - `[NEW]` - Allow the web interface to run `pihole` commands [#469](../pull/469)
 - `[NEW]` - Show web interface URL after install [6cf446](https://github.com/pi-hole/pi-hole/commit/6cf446032f488fb43249ef4e3f9980712a2a9aa4)
 - `[FIX]` - Remove `helpfunc not found` error when running `pihole -w` or `pihole -b` [3fda2d](https://github.com/pi-hole/pi-hole/commit/3fda2d9ac3017b5adb2b011ef06c43d3e73801bb)
