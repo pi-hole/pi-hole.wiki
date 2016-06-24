@@ -1,3 +1,6 @@
+#### [2.7.1] - 2016-06-24
+- '[FIX]' - Minor update to `adlists.default` following hosts-file.nets's change from http to https
+
 #### [2.7] - 2016-06-11
 - `[NEW]` - Allow the web interface to run `pihole` commands [#469](../pull/469)
 - `[NEW]` - Show web interface URL after install [6cf446](https://github.com/pi-hole/pi-hole/commit/6cf446032f488fb43249ef4e3f9980712a2a9aa4)
