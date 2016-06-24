@@ -1,5 +1,5 @@
 #### [2.7.1] - 2016-06-24
-- `[FIX]` - Minor update to `adlists.default` following hosts-file.nets's change from http to https
+- `[FIX]` - Minor update to `adlists.default` following hosts-file.nets's change from http to https [caaee40](https://github.com/pi-hole/pi-hole/commit/caaee40889d572a85921b8ad0f49d738bc25cd05)
 
 #### [2.7] - 2016-06-11
 - `[NEW]` - Allow the web interface to run `pihole` commands [#469](../pull/469)
