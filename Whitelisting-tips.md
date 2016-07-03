@@ -1,0 +1,11 @@
+# Whitelisting Tips #
+List any tips you've discovered on how to whitelist a particular website.
+
+## Target's Weekly Ads ##
+My wife has to check Target's weekly ads each Sunday morning.
+
+     pihole -w weeklyad.target.com
+     pihole -w m.weeklyad.target.com
+     pihole -w weeklyad.target.com.edgesuite.net
+
+
