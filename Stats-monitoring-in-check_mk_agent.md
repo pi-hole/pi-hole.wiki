@@ -28,4 +28,4 @@ After you reinventory the client where you installed this you should have two ne
 
 After the logs rotated for the first time since I started using this check the ads_blocked_today perf data zero'd out. I'm not quite sure why yet though, check_mk should still see previous values even if current values are zero.
 
-I'll probably let it run for a few more days without modifying anything to see if it was a temporary glitch or if I've done something wrong here.
+I'll probably let it run for a few more days without modifying anything to see if it was a temporary glitch or if I've done something wrong here. Added: After the next log rotation the stats behaved as I expected them to. Once I get a week of stats I'll post the performance graphs that pnp4nagios generates.
