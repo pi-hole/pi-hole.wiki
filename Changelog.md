@@ -1,5 +1,5 @@
 #### [Dev] - Ongoing
-- `[   ]` - Placeholder for issue [hash] (link)
+- `[FIX]` - Placeholder for issue solving whatever dschaper broke [hash] (link)
 
 ### [2.8] - 2016-07-15
 - `[NEW]` - CentOS / RHEL native support with SELinux ruleset [#490] (https://github.com/pi-hole/pi-hole/pull/490)
