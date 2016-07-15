@@ -1,5 +1,5 @@
 #### [Dev] - Ongoing
-- `[FIX]` - Placeholder for issue solving whatever dschaper broke [hash] (link)
+- `[FIX]` - Pi-Hole debug EOF correction that dschaper broke [e94244] (https://github.com/pi-hole/pi-hole/pull/572/commits/e942440bb7c558f62e3684b9ca5a9d76be905fe3)
 
 ### [2.8] - 2016-07-15
 - `[NEW]` - CentOS / RHEL native support with SELinux ruleset [#490] (https://github.com/pi-hole/pi-hole/pull/490)
