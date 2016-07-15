@@ -10,6 +10,7 @@
 - `[NEW]` - UserAgent for Mahakala updated to latest Mozilla standard [7670b4] (https://github.com/pi-hole/pi-hole/pull/563/commits/7670b4e380e4526099eac53d0725b56c9dac99f1)
 - `[NEW]` - Upload debug logs to ~~Sprunge.us~~ termbin.com for review ~~[9b8efe] (https://github.com/pi-hole/pi-hole/pull/563/commits/9b8efe1b27f296fafc88652b43e46afd6bd4223a)~~ [6f068e](https://github.com/pi-hole/pi-hole/pull/563/commits/6f068e0b9c3696d1ecbb0fbc139e2cca696ad3f1)
 - `[FIX]` - Modify flags for package manager install to standards [2b0ba2] (https://github.com/pi-hole/pi-hole/pull/563/commits/2b0ba281a4b3e1e390b801d9f888f7a431180238)
+- `[Fictional]` - Ghosts added to the code in preparation for a Halloween easter egg.
 
 
 
