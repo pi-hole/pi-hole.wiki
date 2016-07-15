@@ -3,7 +3,7 @@
 
 ### [2.8] - 2016-07-15
 - `[NEW]` - CentOS / RHEL native support with SELinux ruleset [#490] (https://github.com/pi-hole/pi-hole/pull/490)
-- `[NEW]` - Add new trackers [46df6e] [0e143f]
+- `[NEW]` - Add new trackers [46df6e] (https://github.com/pi-hole/pi-hole/pull/563/commits/46df6e7dd390d9631f30727854eb8c98320eb166) [0e143f] (https://github.com/pi-hole/pi-hole/pull/563/commits/0e143f727561b96c8c1fe879907be6dd59ed1918)
 - `[FIX]` - spam404scamlist URI location update [fd9275] (https://github.com/pi-hole/pi-hole/pull/563/commits/fd92752f5215a496f22e7627474b6a265f3e374c)
 - `[FIX]` - Install script permissions correction for IP placeholder file [1f130b] (https://github.com/pi-hole/pi-hole/pull/563/commits/1f130b6550c8f72a61f8a55439eada864b734aa5)
 - `[NEW]` - Curl will now follow redirects [636a91] (https://github.com/pi-hole/pi-hole/pull/563/commits/636a9123b83d8d8a229e82898f58bf36b7dcc8aa)
