@@ -1,7 +1,11 @@
-#### [Dev] - Ongoing
+#### [DEV] - Ongoing
+- `[FIX]` - Correction for whatever dschaper broke [hash] (https://github.com/pi-hole/pi-hole)
+
+
+### [2.8.1] - 2016-07-15
 - `[FIX]` - Pi-Hole debug EOF correction that dschaper broke [e94244] (https://github.com/pi-hole/pi-hole/pull/572/commits/e942440bb7c558f62e3684b9ca5a9d76be905fe3)
 
-### [2.8] - 2016-07-15
+#### [2.8] - 2016-07-15
 - `[NEW]` - CentOS / RHEL native support with SELinux ruleset [#490] (https://github.com/pi-hole/pi-hole/pull/490)
 - `[NEW]` - Add new trackers [46df6e] (https://github.com/pi-hole/pi-hole/pull/563/commits/46df6e7dd390d9631f30727854eb8c98320eb166) [0e143f] (https://github.com/pi-hole/pi-hole/pull/563/commits/0e143f727561b96c8c1fe879907be6dd59ed1918)
 - `[FIX]` - spam404scamlist URI location update [fd9275] (https://github.com/pi-hole/pi-hole/pull/563/commits/fd92752f5215a496f22e7627474b6a265f3e374c)
@@ -11,9 +15,6 @@
 - `[NEW]` - Upload debug logs to ~~Sprunge.us~~ termbin.com for review ~~[9b8efe] (https://github.com/pi-hole/pi-hole/pull/563/commits/9b8efe1b27f296fafc88652b43e46afd6bd4223a)~~ [6f068e](https://github.com/pi-hole/pi-hole/pull/563/commits/6f068e0b9c3696d1ecbb0fbc139e2cca696ad3f1)
 - `[FIX]` - Modify flags for package manager install to standards [2b0ba2] (https://github.com/pi-hole/pi-hole/pull/563/commits/2b0ba281a4b3e1e390b801d9f888f7a431180238)
 - `[Fictional]` - Ghosts added to the code in preparation for a Halloween easter egg.
-
-
-
 
 #### [2.7.1] - 2016-06-24
 - `[FIX]` - Minor update to `adlists.default` following hosts-file.nets's change from http to https [caaee40](https://github.com/pi-hole/pi-hole/commit/caaee40889d572a85921b8ad0f49d738bc25cd05)
