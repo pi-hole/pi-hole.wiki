@@ -1,3 +1,19 @@
+#### [Dev] - Ongoing
+- `[   ]` - Placeholder for issue [hash] (link)
+
+### [2.8] - 2016-07-15
+- `[NEW]` - CentOS / RHEL native support with SELinux ruleset [#490] (https://github.com/pi-hole/pi-hole/pull/490)
+- `[NEW]` - Add new trackers [46df6e] [0e143f]
+- `[FIX]` - spam404scamlist URI location update [fd9275] (https://github.com/pi-hole/pi-hole/pull/563/commits/fd92752f5215a496f22e7627474b6a265f3e374c)
+- `[FIX]` - Install script permissions correction for IP placeholder file [1f130b] (https://github.com/pi-hole/pi-hole/pull/563/commits/1f130b6550c8f72a61f8a55439eada864b734aa5)
+- `[NEW]` - Curl will now follow redirects [636a91] (https://github.com/pi-hole/pi-hole/pull/563/commits/636a9123b83d8d8a229e82898f58bf36b7dcc8aa)
+- `[NEW]` - UserAgent for Mahakala updated to latest Mozilla standard [7670b4] (https://github.com/pi-hole/pi-hole/pull/563/commits/7670b4e380e4526099eac53d0725b56c9dac99f1)
+- `[NEW]` - Upload debug logs to Sprunge.us for review [9b8efe] (https://github.com/pi-hole/pi-hole/pull/563/commits/9b8efe1b27f296fafc88652b43e46afd6bd4223a)
+- `[FIX]` - Modify flags for package manager install to standards [2b0ba2] (https://github.com/pi-hole/pi-hole/pull/563/commits/2b0ba281a4b3e1e390b801d9f888f7a431180238)
+
+
+
+
 #### [2.7.1] - 2016-06-24
 - `[FIX]` - Minor update to `adlists.default` following hosts-file.nets's change from http to https [caaee40](https://github.com/pi-hole/pi-hole/commit/caaee40889d572a85921b8ad0f49d738bc25cd05)
 
