@@ -1,5 +1,6 @@
 #### [DEV] - Ongoing
 - `[FIX]` - Correction for whatever dschaper broke [hash] (https://github.com/pi-hole/pi-hole)
+- `[FIX]` - Misc BugFixes [f696ed] (https://github.com/pi-hole/pi-hole/commit/f696ed48b3ebcc4763546f4eab30ae13259ed130)
 
 
 ### [2.8.1] - 2016-07-15
