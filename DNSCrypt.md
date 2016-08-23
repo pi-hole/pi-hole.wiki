@@ -66,11 +66,11 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     Restart=always
     RestartSec=5
     PIDFile=/var/run/dnscrypt-proxy.pid
-    ExecStart=/usr/local/sbin/dnscrypt-proxy –daemonize \
+    ExecStart=/usr/local/sbin/dnscrypt-proxy --daemonize \
     -a 127.0.0.1:40 \
     -R dnscrypt.eu-dk \
     -E \
-    –edns-payload-size=4096 \
+    --edns-payload-size=4096 \
     -p /var/run/dnscrypt-proxy.pid
     [Install]
     WantedBy=multi-user.target
