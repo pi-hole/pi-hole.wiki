@@ -102,7 +102,9 @@ Change the port to 41 and use a different resolver on the backup
 
 **The last line is important and should look something like the above!**
 
-For further checks you can run 'sudo tail -f /var/log/syslog'
+For further checks you can run:
+
+'sudo tail -f /var/log/syslog'
 
 ***
 
