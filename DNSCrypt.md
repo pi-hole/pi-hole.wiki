@@ -91,7 +91,7 @@ Change the port to 41 and use a different resolver on the backup
 
     Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] + DNS Security Extensions are supported
     Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] + Provider supposedly doesn't keep logs
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [NOTICE] Starting dnscrypt-proxy 1.6.1
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [NOTICE] Starting dnscrypt-proxy 1.7.0
     Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Ephemeral keys enabled - generating a new seed
     Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Done
     Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Server certificate #808464433 received
@@ -103,6 +103,7 @@ Change the port to 41 and use a different resolver on the backup
 **The last line is important and should look something like the above!**
 
 For further checks you can run:
+
 `sudo tail -f /var/log/syslog`
 
 ***
