@@ -26,8 +26,8 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     mkdir -p dnsproxy
     cd dnsproxy
     wget http://download.dnscrypt.org/dnscrypt-proxy/dnscrypt-proxy-1.7.0.tar.gz
-    tar -xf dnscrypt-proxy-1.6.1.tar.gz
-    cd dnscrypt-proxy-1.6.1
+    tar -xf dnscrypt-proxy-1.7.0.tar.gz
+    cd dnscrypt-proxy-1.7.0
     sudo ldconfig
     ./configure
     make
