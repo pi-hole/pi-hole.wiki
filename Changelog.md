@@ -6,7 +6,7 @@
 - `[NEW]` - `pihole -q`. Want to know what list a blocked domain is coming from? Run `pihole -q <domain>` to find out! [#636](https://github.com/pi-hole/pi-hole/pull/636)
 - `[CHANGE]` - `pihole -d`. Debug log is no longer automatically uploaded to Termbin, following a couple of concerns raised [1. Issue #606](https://github.com/pi-hole/pi-hole/issues/606) [2. On Pi-hole.net](https://pi-hole.net/suggestions/security-and-privacy-breach/). [#607](https://github.com/pi-hole/pi-hole/pull/607)
 - `[FIX]` - Misc BugFixes [f696ed] (https://github.com/pi-hole/pi-hole/commit/f696ed48b3ebcc4763546f4eab30ae13259ed130)
-- `[FIX]` - Standardize filesystem free space detection. [3c7738] (https://github.com/pi-hole/pi-hole/commit/3c7738b6d0fc4e6839d42480b36fb52fd74ef7d5)
+- `[FIX]` - Standardize filesystem free space detection. [3c7738] (https://github.com/pi-hole/pi-hole/commit/3c7738b6d0fc4e6839d42480b36fb52fd74ef7d5) [#619](https://github.com/pi-hole/pi-hole/pull/619)
 - `[NEW]` - Ability to force a list redownload via command line. [6f0b65] (https://github.com/pi-hole/pi-hole/commit/6f0b659b38dc998f3ffe7022203f5f1b93cbf61a)
 - `[NEW]` - Blocked Pop-ups now autoclose. [4f5fcc] (https://github.com/pi-hole/pi-hole/commit/4f5fcc2a3757d7e0a1ae3bbb4952f2c13ab4b785)
 
