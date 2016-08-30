@@ -1,7 +1,7 @@
 #### [2.9] - 2016-08-30
 - `[NEW]` - A much requested update method! Updating to 2.9 will require you use the standard install method one last time, but for future releases, the script will detect existing installs and not force you to have to enter all the settings again! Also added the command `pihole -up` to update everything from the command line with no prompts at all, so you can automate it if you like! [#625](https://github.com/pi-hole/pi-hole/pull/625)
 - `[NEW]` - `pihole -q`. Want to know what list a blocked domain is coming from? Run `pihole -q <domain>` to find out! [#636](https://github.com/pi-hole/pi-hole/pull/636)
-- `[CHANGE]` - `pihole -d`. Debug log is no longer automatically uploaded to Termbin, following a [couple](https://github.com/pi-hole/pi-hole/issues/606) of concerns [raised](https://pi-hole.net/suggestions/security-and-privacy-breach/). [#607](https://github.com/pi-hole/pi-hole/pull/607)
+- `[CHANGE]` - `pihole -d`. Debug log is no longer automatically uploaded to Termbin, following a couple of concerns raised [1. Issue #606](https://github.com/pi-hole/pi-hole/issues/606) [2. On Pi-hole.net](https://pi-hole.net/suggestions/security-and-privacy-breach/). [#607](https://github.com/pi-hole/pi-hole/pull/607)
 - `[FIX]` - Correction for whatever dschaper broke [hash] (https://github.com/pi-hole/pi-hole)
 - `[FIX]` - Misc BugFixes [f696ed] (https://github.com/pi-hole/pi-hole/commit/f696ed48b3ebcc4763546f4eab30ae13259ed130)
 - `[FIX]` - Standardize filesystem free space detection. [3c7738] (https://github.com/pi-hole/pi-hole/commit/3c7738b6d0fc4e6839d42480b36fb52fd74ef7d5)
