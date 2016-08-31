@@ -1,9 +1,10 @@
-The Pi-hole setup offers 5 options for an upstream DNS Provider during the initial setup. 
+The Pi-hole setup offers 6 options for an upstream DNS Provider during the initial setup. 
 * Google
 * OpenDNS
 * Level3
 * Comodo
 * Norton
+* Custom
 
 During the pi-hole installation you select 1 of the 5 preset providers or enter one of your own. Below you can find more information on each of the DNS Providers, along with some additional providers which have different kinds of extra filtering options (spam, phishing, adult content, etc). 
 
@@ -61,7 +62,9 @@ To block those sites in policy 1 & 2 plus those Norton deems "non-family friendl
 
 [More information on Norton ConnectSafe](https://dns.norton.com/faq.html)
 
-
+### Custom
+With custom, you'll choose your favorite DNS provider.
+If you care about net independence and privacy I'll suggest you give a look at : [OpenNIC DNS Project](https://www.opennicproject.org/nearest-servers/)
 
 
 ### More information.
