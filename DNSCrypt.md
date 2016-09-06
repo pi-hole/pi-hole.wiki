@@ -86,6 +86,7 @@ Change the port to 41 and use a different resolver on the backup
 ### Test DNSCrypt
 
     sudo journalctl -u dnscrypt-proxy
+    (sudo journalctl -u dnscrypt-proxy-backup to test backup resolver)
 
 **You should have a similar output:**
 
