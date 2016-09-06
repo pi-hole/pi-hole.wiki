@@ -16,7 +16,9 @@ Another option is to import a preloaded cookie using [this](https://www.reddit.c
 
 ### Windows thinks there is no internet connection, but there is one. [#315](https://github.com/pi-hole/pi-hole/issues/315)
 
-In the recent releases of some of the adlists the `www.msftncsi.com` is blacklisted. Windows uses this domain to determine its network connectivity. Even though this does not affect the actual internet connection, it can be helpful to fix this in order to allow Windows to see this aswell.
+[See this article](http://blog.superuser.com/2011/05/16/windows-7-network-awareness/) for a detailed explanation.
+
+In the recent releases of some of the adlists the `www.msftncsi.com` is blacklisted (Update:06/09/16 - this does not appear to be the case as of now) . Windows uses this domain to determine its network connectivity. Even though this does not affect the actual internet connection, it can be helpful to fix this in order to allow Windows to see this aswell.
 
 You can either whitelist this domain using: `pihole -w www.msftncsi.com` or follow the instructions [here](https://github.com/pi-hole/pi-hole/wiki/Customising-sources-for-ad-lists) to customise the adlists.
 
