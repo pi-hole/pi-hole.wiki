@@ -123,7 +123,7 @@ Verify DNSSec if chosen provider is DNSSec enabled, [Test DNSSec](http://dnssec.
 
 Check DNS leaks, [DNS leak test](https://www.dnsleaktest.com/)
 
-Run nslookup pi-hole.net to check your Pihole is using 127.0.0.1#53 as it's DNS. If not, check the IP config of your Pi (/etc/dhcpcd.conf if using static IP)
+Run nslookup pi-hole.net to check your Pihole is using 127.0.0.1#53 as it's DNS. If not, check the IP config of your Pi (/etc/dhcpcd.conf if using static IP) and check that /etc/resolv.conf is using 127.0.0.1
 
 ***
 
