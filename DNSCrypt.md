@@ -37,19 +37,6 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 ### Configure the system
 
-**Preparing resolv.conf: (not needed?)**
-
-    sudo mv /etc/resolv.conf /etc/resol.conf.ORIG
-    sudo nano /etc/resolv.conf
-
-**Then paste and save the following:**
-
-    nameserver 127.0.0.1#40
-    nameserver 127.0.0.1#41   (if adding a second resolver)
-
-**Lock resolv.conf file**
-
-    sudo chattr +i /etc/resolv.conf
 
 **Starts DNSProxy in daemon mode automatically**
 
@@ -137,6 +124,8 @@ Check these sites to verify opertation:
 Verify DNSSec if chosen provider is DNSSec enabled, [Test DNSSec](http://dnssec.vs.uni-due.de/)
 
 Check DNS leaks, [DNS leak test](https://www.dnsleaktest.com/)
+
+Run nslookup pi-hole.net to check your Pihole is using 127.0.0.1#53 as it's DNS. If not, check the IP config of your Pi (/etc/dhcpcd.conf if using static IP)
 
 ***
 
