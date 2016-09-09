@@ -134,4 +134,4 @@ I’ve choose as resolver name a DNS located in Denmark (dnscrypt.eu-dk); you ca
 
 The resolver name to use is the one in the first column.
 
-Also, I’ve choose a different local port (40) in order to avoid conflicts with DNSMasq.
+Also, I’ve chosen a different local port (40/41) in order to avoid conflicts with DNSMasq.
