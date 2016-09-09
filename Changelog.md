@@ -6,6 +6,7 @@
 - `[TWEAK]` - Make output of `pihole -q` easier to understand. [#665](https://github.com/pi-hole/pi-hole/pull/665)
 - `[TWEAK]` - Flush logs at 00:00 instead of 23:58. [#666](https://github.com/pi-hole/pi-hole/pull/666) (Nothing evil here!)
 - `[FIX]` - Add missing commands to bash completion file [#667](https://github.com/pi-hole/pi-hole/pull/667)
+- `[FIX]` - Added `cron` to debian-family dependencies. [#671](https://github.com/pi-hole/pi-hole/pull/671)
 
 ### [2.9] - 2016-08-30
 - `[NEW]` - A much requested update method! Updating to 2.9 will require you use the standard install method one last time, but for future releases, the script will detect existing installs and not force you to have to enter all the settings again! Also added the command `pihole -up` to update everything from the command line with no prompts at all, so you can automate it if you like! [#625](../pull/625)
