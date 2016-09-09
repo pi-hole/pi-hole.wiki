@@ -1,4 +1,4 @@
-## DNSCrypt on PiHole (beta version! WIP!)
+## DNSCrypt on PiHole
 
 ***
 
