@@ -1,3 +1,5 @@
+####For the web Admin Changelog [see here](https://github.com/pi-hole/AdminLTE/wiki/Changelog)
+
 #### [DEV] - Ongoing
 - `[FIX]` - Correction for whatever dschaper broke [hash] (https://github.com/pi-hole/pi-hole)
 
