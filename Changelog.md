@@ -4,6 +4,7 @@
 - `[FIX]` - Correction for whatever dschaper broke [hash] (https://github.com/pi-hole/pi-hole)
 - `[TWEAK]` - Tidy Update logic, remove sole updateDashboard function. [#679](https://github.com/pi-hole/pi-hole/pull/679)
 - `[NEW]` - Add support for `/etc/pihole/setupVars.conf` in Gravity. [#695](https://github.com/pi-hole/pi-hole/pull/695)
+- `[TWEAK]` - Remind users that they need to press space to select an option in the install dialogs [#703](https://github.com/pi-hole/pi-hole/pull/703)
 
 #### [2.9.1] - 2016-09-12
 - `[FIX]` - Removed defunct list from `adlists.default` [#651](https://github.com/pi-hole/pi-hole/pull/651)
