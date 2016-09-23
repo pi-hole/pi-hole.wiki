@@ -52,7 +52,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     RestartSec=5
     PIDFile=/var/run/dnscrypt-proxy.pid
     ExecStart=/usr/local/sbin/dnscrypt-proxy --daemonize \
-    -a 127.0.0.1:40 \
+    -a 127.0.0.2:40 \
     -R dnscrypt.eu-dk \
     -E \
     --edns-payload-size=4096 \
@@ -60,7 +60,9 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     [Install]
     WantedBy=multi-user.target
 
-Change the port to 41 and use a different resolver on the backup
+Change the -a flag to 127.0.0.3:40 and use a different resolver on the backup
+
+Note: The reason why we're assigning the IPs 127.0.0.2 and 127.0.0.3 is so that we can have a better overview in the Forward Destinations chart inside the dashboard.
 
 **Then reboot the RPI**
 
@@ -84,7 +86,7 @@ Change the port to 41 and use a different resolver on the backup
     Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] This certificate is valid
     Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Chosen certificate #808464433 is valid from [2015-09-11] to [2016-09-10]
     Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Server key fingerprint is 164E:1AD6:4356:777D:2019:F2F9:D389:2DDB:BC75:8AF0:9172:8E0C:A874:10C7:3BE8:423B
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [NOTICE] Proxying from 127.0.0.1:40 to 77.66.84.233:443
+    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [NOTICE] Proxying from 127.0.0.2:40 to 77.66.84.233:443
 
 **The last line is important and should look something like the above!**
 
@@ -104,8 +106,8 @@ For further checks you can run:
 
     # Add other name servers here, with domain specs if they are for
     # non-public domains.
-    server=127.0.0.1#40
-    server=127.0.0.1#41    (if adding a second resolver)
+    server=127.0.0.2#40
+    server=127.0.0.3#40    (if adding a second resolver)
 
 **Reboot your Pihole**
 
