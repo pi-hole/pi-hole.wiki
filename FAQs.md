@@ -1,7 +1,7 @@
 
 Many frequently Asked Questions (and their answers) can be found at [pi-hole.net/help](http://pi-hole.net/help). Here are some items that have been asked (and answered) earlier on github.
 
-- [Can I blacklist wildcard domains?]()
+- [Can I blacklist wildcard domains?](https://github.com/pi-hole/pi-hole/wiki/FAQs#can-i-blacklist-wildcard-domains-672)
 - [Some sites are detecting ad-blocker](./FAQs#some-sites-are-detecting-ad-blocker-348)
 - [Windows thinks there is no internet connection, but there is one.](./FAQs#windows-thinks-there-is-no-internet-connection-but-there-is-one-315)
 - [The Admin page stats take a long time to load (or times out)](./FAQs#the-admin-page-stats-take-a-long-time-to-load-or-times-out-341)
