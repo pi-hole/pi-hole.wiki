@@ -13,5 +13,11 @@ The Spotify app for iOS will stop functioning unless it's web service counterpar
 
     pihole -w spclient.wg.spotify.com
 
+##Jackbox.TV##
+Jackbox.tv will not load unless you whitelist google-analytics
+    
+    pihole -w www.google-analytics.com
+    pihole -w ssl.google-analytics.com
+
 
 
