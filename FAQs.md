@@ -8,7 +8,7 @@ Many frequently Asked Questions (and their answers) can be found at [pi-hole.net
 - [FireFox displays 'Unable to connect' instead of blocking the ad](./FAQs#firefox-displays-unable-to-connect-instead-of-blocking-the-ad-303)
 - [Can I redirect a domain to a different domain?](./FAQs#can-i-redirect-a-domain-to-a-different-domain-333)
 
-### Can I blacklist wildcard domains? (../../issues/672)
+### Can I blacklist wildcard domains? [#672](../../issues/672)
 You can, but not natively (we will be working this into Pi-hole soon!) See [this answer](https://github.com/pi-hole/pi-hole/issues/672#issuecomment-247960864)from @Promofaux in the thread above.
 
 ### Some sites are detecting ad-blocker [#348](../../issues/348)
