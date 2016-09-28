@@ -1,6 +1,8 @@
 ####For the Web Admin Changelog [see here](https://github.com/pi-hole/AdminLTE/wiki/Changelog)
 
 #### [DEV] - Ongoing
+- `[FIX]` - Check `if` `php5` is available in `apt-cache`, if so install it, `else` just install `php`.  [#727](https://github.com/pi-hole/pi-hole/pull/727)
+- `[FIX]` - Gravity can now handle host source files that for some reason break convention and add a comment to every single line. [#722](https://github.com/pi-hole/pi-hole/pull/722)
 - `[TWEAK]` - Tidy Update logic, remove sole updateDashboard function. [#679](https://github.com/pi-hole/pi-hole/pull/679)
 - `[NEW]` - Add support for `/etc/pihole/setupVars.conf` in Gravity. [#695](https://github.com/pi-hole/pi-hole/pull/695)
 - `[TWEAK]` - Remind users they need to press space to select an option in the install dialogs [#703](https://github.com/pi-hole/pi-hole/pull/703)
