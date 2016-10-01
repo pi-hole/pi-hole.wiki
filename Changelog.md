@@ -1,13 +1,12 @@
 ####For the Web Admin Changelog [see here](https://github.com/pi-hole/AdminLTE/wiki/Changelog)
 
 #### [DEV] - Ongoing
+- `[TWEAK]` - Overhaul of debug script, add some more verbose checks [#726](https://github.com/pi-hole/pi-hole/pull/726)
 - `[FIX]` - Check `if` `php5` is available in `apt-cache`, if so install it, `else` just install `php`.  [#727](https://github.com/pi-hole/pi-hole/pull/727)
 - `[FIX]` - Gravity can now handle host source files that for some reason break convention and add a comment to every single line. [#722](https://github.com/pi-hole/pi-hole/pull/722)
 - `[TWEAK]` - Tidy Update logic, remove sole updateDashboard function. [#679](https://github.com/pi-hole/pi-hole/pull/679)
 - `[NEW]` - Add support for `/etc/pihole/setupVars.conf` in Gravity. [#695](https://github.com/pi-hole/pi-hole/pull/695)
 - `[TWEAK]` - Remind users they need to press space to select an option in the install dialogs [#703](https://github.com/pi-hole/pi-hole/pull/703)
-- `[FIX]` - Domains in source lists that have in-line comments are now read in properly [#722](https://github.com/pi-hole/pi-hole/pull/722)
-- `[FIX]` - Test to see which php version is in `apt-cache`, fixes compatability with Ubuntu 16.04 [#727](https://github.com/pi-hole/pi-hole/pull/727)
 - `[FIX]` - Add `iproute2` to dependencies to increase compatability with OSMC[#727](https://github.com/pi-hole/pi-hole/pull/727)
 
 #### [2.9.1] - 2016-09-12
