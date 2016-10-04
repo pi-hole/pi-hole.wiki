@@ -1,6 +1,7 @@
 ####For the Web Admin Changelog [see here](https://github.com/pi-hole/AdminLTE/wiki/Changelog)
 
 #### [DEV] - Ongoing
+- `[FIX]` - command duplication in the install script [#741](https://github.com/pi-hole/pi-hole/issues/741)
 - `[TWEAK]` - Overhaul of debug script, add some more verbose checks [#726](https://github.com/pi-hole/pi-hole/pull/726)
 - `[FIX]` - Check `if` `php5` is available in `apt-cache`, if so install it, `else` just install `php`.  [#727](https://github.com/pi-hole/pi-hole/pull/727)
 - `[FIX]` - Gravity can now handle host source files that for some reason break convention and add a comment to every single line. [#722](https://github.com/pi-hole/pi-hole/pull/722)
