@@ -1,6 +1,8 @@
 ####For the Web Admin Changelog [see here](https://github.com/pi-hole/AdminLTE/wiki/Changelog)
 
 #### [DEV] - Ongoing
+
+#### [2.9.2] - 2016-10-07
 - `[FIX]` - command duplication in the install script [#741](https://github.com/pi-hole/pi-hole/issues/741)
 - `[TWEAK]` - Overhaul of debug script, add some more verbose checks [#726](https://github.com/pi-hole/pi-hole/pull/726)
 - `[FIX]` - Check `if` `php5` is available in `apt-cache`, if so install it, `else` just install `php`.  [#727](https://github.com/pi-hole/pi-hole/pull/727)
