@@ -17,7 +17,6 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     sudo apt-get update
     sudo apt-get -y install build-essential tcpdump dnsutils libsodium-dev
     sudo apt-get -y install locate bash-completion libsystemd-dev
-    sudo reboot
 
 **Build DNSCrypt from the sources**
 
@@ -35,10 +34,9 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 ### Configure the system
 
-
 **Add a dnscrypt user so the DNSCrypt-Proxy won't run as root**
 
-    `sudo useradd -r -d /var/dnscrypt -m -s /sbin/nologin dnscrypt`
+    sudo useradd -r -d /var/dnscrypt -m -s /sbin/nologin dnscrypt
 
 
 **Starts DNSProxy in daemon mode automatically**
@@ -50,8 +48,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
     which avoids long shutdown times if a wrong pid was set etc pp.
     [DNSCrypt-Proxy using systemd](https://github.com/jedisct1/dnscrypt-proxy/blob/master/README.markdown#running-dnscrypt-proxy-using-systemd)
 
-    First take a look at the
-    [DNSCrypt public resolver list](https://github.com/jedisct1/dnscrypt-proxy/blob/master/dnscrypt-resolvers.csv)
+    First take a look at the [DNSCrypt public resolver list](https://github.com/jedisct1/dnscrypt-proxy/blob/master/dnscrypt-resolvers.csv)
     and select which resolvers you want to use. (Nearby Location, No Logging etc.)
 
     In this example I will be using the [DNSCrypt.eu](https://dnscrypt.eu) servers, but feel free to use any servers that suite best for you.
@@ -155,7 +152,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 **Activate the service**
 
-    copy all related files in the systemd folder:
+    copy all related files to the systemd folder:
     `cp ./dnscrypt-proxy@* /lib/systemd/system/`
 
 
@@ -184,7 +181,6 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 ### Test DNSCrypt
 
     sudo journalctl -u dnscrypt-proxy -f
-    sudo journalctl -u dnscrypt-proxy-backup -f (....to test backup resolver)
 
 **You should have a similar output:**
 
@@ -217,12 +213,14 @@ For further checks you can run:
 
     # Add other name servers here, with domain specs if they are for
     # non-public domains.
-    server=127.0.0.2#40
-    server=127.0.0.3#40    (if adding a second resolver)
+    server=127.10.10.1#41
+    server=127.10.10.2#41    (if adding a second resolver)
+    server=127.20.20.1#41    (if you are using the IPv6 ones as well)
+    server=127.20.20.2#41  
 
-**Reboot your Pihole**
+**Restart dnsmasq**
 
-    sudo reboot
+    sudo service dnsmasq restart
 
 
 ***
@@ -239,12 +237,3 @@ Check DNS leaks, [DNS leak test](https://www.dnsleaktest.com/)
 Run nslookup pi-hole.net to check your Pihole is using 127.0.0.1#53 as it's DNS. If not, check the IP config of your Pi (/etc/dhcpcd.conf if using static IP) and check that /etc/resolv.conf is using 127.0.0.1
 
 ***
-
-### Notes on this configuration
-I’ve choose as resolver name a DNS located in Denmark (dnscrypt.eu-dk); you can choose a different resolver here:
-
-[DNSCrypt public resolver list](https://github.com/jedisct1/dnscrypt-proxy/blob/master/dnscrypt-resolvers.csv)
-
-The resolver name to use is the one in the first column.
-
-Also, I’ve chosen a different IPs (127.0.0.2, 127.0.0.3) in order to avoid conflicts with dnsmasq and provider better information in the dashboard.
