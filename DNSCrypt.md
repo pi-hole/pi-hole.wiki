@@ -172,6 +172,7 @@ copy all related files to the systemd folder:
 
 and activate it:
 
+`sudo systemctl daemon-reload`
 `sudo systemctl enable dnscrypt-proxy@.service`
 
 the output should look similar as follows:
