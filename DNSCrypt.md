@@ -12,7 +12,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 ***
 
-### Install necessary system
+### Install necessary system packages
 
     sudo apt-get update
     sudo apt-get -y install build-essential tcpdump dnsutils libsodium-dev
