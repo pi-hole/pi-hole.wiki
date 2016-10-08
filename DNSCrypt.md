@@ -207,9 +207,9 @@ For further checks you can run:
 
 **Change DNS resolver in DNSMasq config**
 
-    sudo nano /etc/dnsmasq.d/01-pihole.conf
+    sudo nano /etc/dnsmasq.d/02-dnscrypt.conf
 
-**Edit this section and point to dnscrypt-proxy**
+**Add this section and point to dnscrypt-proxy**
 
     # Add other name servers here, with domain specs if they are for
     # non-public domains.
@@ -217,6 +217,21 @@ For further checks you can run:
     server=127.10.10.2#41    (if adding a second resolver)
     server=127.20.20.1#41    (if you are using the IPv6 ones as well)
     server=127.20.20.2#41  
+
+    edit
+    sudo nano /etc/pihole/setupVars.conf
+    and comment out the piholeDNS1 and piholeDNS2 lines
+    #piholeDNS1=...
+    #piholeDNS2=...
+
+    edit
+    sudo nano /etc/dnsmasq.d/01-pihole.conf
+    and comment out all lines starting with server=
+    #server=...
+
+    This makes sure DNSCrypt is always used and not reset to the DNS servers you provided in the initial setup.
+    (Pi-hole will remove the server= lines on the next update if they are commented out, else they will silently reappear and DNSCrypt will be bypassed)
+
 
 **Restart dnsmasq**
 
