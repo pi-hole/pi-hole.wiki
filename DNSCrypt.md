@@ -167,7 +167,7 @@ I for myself decided against it.
 
 copy all related files to the systemd folder:
 
-`cp ./dnscrypt-proxy@* /lib/systemd/system/`
+`sudo cp ./dnscrypt-proxy@* /lib/systemd/system/`
 
 
 and activate it:
