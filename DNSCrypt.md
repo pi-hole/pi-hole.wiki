@@ -52,9 +52,11 @@ First take a look at the [DNSCrypt public resolver list](https://github.com/jedi
 In this example I will be using the [DNSCrypt.eu](https://dnscrypt.eu) servers, but feel free to use any servers that suite best for you.
  - dnscrypt.eu-dk
  - dnscrypt.eu-nl
+
 as well as
  - dnscrypt.eu-dk-ipv6
  - dnscrypt.eu-nl-ipv6
+
 for IPv6 connections.
 
 Then just simply copy the dnscrypt-proxy.socket adding @resolver-name (from the 'Name' column in the list) at the end:
@@ -90,16 +92,19 @@ and edit the file:
 `nano dnscrypt-proxy@.service`
 
 change Requires=dnscrypt-proxy.socket in line 4 to
-> Requires=dnscrypt-proxy@%i.socket
+
+    Requires=dnscrypt-proxy@%i.socket
 
 and the Also=dnscrypt-proxy.socket in line 9 to
-> Also=dnscrypt-proxy@dnscrypt.eu-dk.socket
-> Also=dnscrypt-proxy@dnscrypt.eu-nl.socket
-> Also=dnscrypt-proxy@dnscrypt.eu-dk-ipv6.socket
-> Also=dnscrypt-proxy@dnscrypt.eu-nl-ipv6.socket
+
+    Also=dnscrypt-proxy@dnscrypt.eu-dk.socket
+    Also=dnscrypt-proxy@dnscrypt.eu-nl.socket
+    Also=dnscrypt-proxy@dnscrypt.eu-dk-ipv6.socket
+    Also=dnscrypt-proxy@dnscrypt.eu-nl-ipv6.socket
 
 change Type=simple to
-> Type=notify
+
+    Type=notify
 
 and at the end change
 
@@ -107,11 +112,13 @@ and at the end change
           --user=<user name to run the service as>
 
 to
->          --resolver-name=%i \
->          --user=dnscrypt
+
+          --resolver-name=%i \
+          --user=dnscrypt
 
 and add a
-> Restart=always
+
+    Restart=always
 
 at the last line
 
@@ -147,7 +154,7 @@ The resulting file should look like this (dnscrypt-proxy@.service):
 
 For strengthened security you could add
 
->          -E \ or --ephemeral-keys \
+            -E \ or --ephemeral-keys \
 
 between the lines of --resolver-name and --user, but after reading the note at [DNSCrypt.org](https://dnscrypt.org):
 
