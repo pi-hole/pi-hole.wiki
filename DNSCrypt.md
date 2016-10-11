@@ -102,10 +102,6 @@ and the Also=dnscrypt-proxy.socket in line 9 to
     Also=dnscrypt-proxy@dnscrypt.eu-dk-ipv6.socket
     Also=dnscrypt-proxy@dnscrypt.eu-nl-ipv6.socket
 
-change Type=simple to
-
-    Type=notify
-
 and at the end change
 
           --resolver-name=<resolver name> \
@@ -140,7 +136,7 @@ The resulting file should look like this (dnscrypt-proxy@.service):
     WantedBy=multi-user.target
 
     [Service]
-    Type=notify
+    Type=simple
     NonBlocking=true
 
     # Fill in the resolver name with one from dnscrypt-resolvers.csv file
