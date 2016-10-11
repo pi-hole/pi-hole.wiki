@@ -41,7 +41,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pih
 
 **Starts DNSProxy in daemon mode automatically**
 
-The following 2 files are now located in the dnscrypt-proxy-1.7.0 folder (--with-systemd):
+The following 2 files are now located in the dnscrypt-proxy-1.7.0 folder:
 
     dnscrypt-proxy.service and dnscrypt-proxy.socket
 
@@ -57,7 +57,7 @@ as well as
  - dnscrypt.eu-dk-ipv6
  - dnscrypt.eu-nl-ipv6
 
-for IPv6 connections.
+for IPv6 connections (if your service provider (only) supports IPv6).
 
 Then just simply copy the dnscrypt-proxy.socket adding @resolver-name (from the 'Name' column in the list) at the end:
 
@@ -196,20 +196,28 @@ should now already list all 4 proxies running on your Pi:
 
 ### Test DNSCrypt
 
-`sudo journalctl -u dnscrypt-proxy -f`
+`sudo systemctl status -l dnscrypt-proxy@\*`
 
-**You should have a similar output:**
+**You should have a similar output (one for each proxy):**
 
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] + DNS Security Extensions are supported
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] + Provider supposedly doesn't keep logs
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [NOTICE] Starting dnscrypt-proxy 1.7.0
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Ephemeral keys enabled - generating a new seed
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Done
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Server certificate #808464433 received
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] This certificate is valid
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Chosen certificate #808464433 is valid from [2015-09-11] to [2016-09-10]
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [INFO] Server key fingerprint is 164E:1AD6:4356:777D:2019:F2F9:D389:2DDB:BC75:8AF0:9172:8E0C:A874:10C7:3BE8:423B
-    Feb 26 22:13:43 raspberrypi dnscrypt-proxy[6130]: [NOTICE] Proxying from 127.0.0.2:40 to 77.66.84.233:443
+    ● dnscrypt-proxy@dnscrypt.eu-dk.service - DNSCrypt client proxy
+    Loaded: loaded (/lib/systemd/system/dnscrypt-proxy@.service; disabled)
+    Active: active (running) since Tue 2016-10-11 09:45:25 CEST; 1min 39s ago
+      Docs: man:dnscrypt-proxy(8)
+    Main PID: 1940 (dnscrypt-proxy)
+    CGroup: /system.slice/system-dnscrypt\x2dproxy.slice/dnscrypt-proxy@dnscrypt.eu-dk.service
+           └─1940 /usr/local/sbin/dnscrypt-proxy --resolver-name=dnscrypt.eu-dk --user=dnscrypt
+
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [INFO] + DNS Security Extensions are supported
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [INFO] + Provider supposedly doesn't keep logs
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [NOTICE] Starting dnscrypt-proxy 1.7.0
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [INFO] Generating a new session key pair
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [INFO] Done
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [INFO] Server certificate with serial '0001' received
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [INFO] This certificate is valid
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [INFO] Chosen certificate #808464433 is valid from [2016-09-10] to [2017-09-10]
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [INFO] Server key fingerprint is D616:D268:09D2:29A7:9457:DE07:3DE8:EBD8:3C24:BFF3:2BF7:B406:108B:44DA:51FE:3711
+     Oct 11 09:45:25 Raspberry-Pi-3 dnscrypt-proxy[1940]: [NOTICE] Proxying from 127.10.10.1:41 to 77.66.84.233:443
 
 **The last line is important and should look something like the above!**
 
@@ -273,3 +281,60 @@ Check DNS leaks, [DNS leak test](https://www.dnsleaktest.com/)
 Run nslookup pi-hole.net to check your Pihole is using 127.0.0.1#53 as it's DNS. If not, check the IP config of your Pi (/etc/dhcpcd.conf if using static IP) and check that /etc/resolv.conf is using 127.0.0.1
 
 ***
+
+
+***Additional step: Update dnscrypt-resolvers.csv regulary***
+
+In case the server certificate get's updated it's important to have an up to date copy of the dnscrypt-resolvers.csv from [github.com](https://github.com/jedisct1/dnscrypt-proxy/blob/master/dnscrypt-resolvers.csv).
+
+To automate this process you can write a simple shell script:
+
+`sudo vim /usr/local/share/dnscrypt-proxy/update_resolvers.sh`
+
+    #!/bin/bash
+    # timestamp
+    NOW=$(date +"%F_%H-%M")
+
+    # Make sure only root can run our script
+    if [ "$(id -u)" != "0" ]; then
+      echo "This script must be run as root" 1>&2
+      exit 1
+    fi
+
+    # get the latest copy from github
+    cd /tmp
+    wget -O "dnscrypt-resolvers-$NOW".csv https://raw.githubusercontent.com/jedisct1/dnscrypt-proxy/master/dnscrypt-resolvers.csv
+
+    # adjust permissions
+    chown root:staff "/tmp/dnscrypt-resolvers-$NOW.csv"
+
+    # move it to the correct location
+    cd /usr/local/share/dnscrypt-proxy/
+    mv -f dnscrypt-resolvers.csv dnscrypt-resolvers.csv.bak
+    mv -f "/tmp/dnscrypt-resolvers-$NOW.csv" ./dnscrypt-resolvers.csv
+
+    # restart all dnscrypt-proxies
+    systemctl restart dnscrypt-proxy@\*
+
+***Run the script manually or automated adding it to the roots crontab***
+
+`sudo chmod +x /usr/local/share/dnscrypt-proxy/update_resolvers.sh` (only needed after initial creation)
+
+`sudo /usr/local/share/dnscrypt-proxy/update_resolvers.sh`
+
+or
+
+`sudo crontab -e`
+
+at the bottom add:
+
+    minute  hour  *  *  *  /usr/local/share/dnscrypt-proxy/update_resolvers.sh
+
+will run the script every day at hour:minute.
+You could run it just once per week by replacing the last * with a number from 0 to 7 (0=sunday, 1=monday and so on)
+
+e.g.
+
+    37  2  *  *  0  /usr/local/share/dnscrypt-proxy/update_resolvers.sh
+
+will run the script every sunday night at 2:37 am.
