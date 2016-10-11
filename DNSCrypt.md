@@ -303,7 +303,7 @@ To automate this process you can write a simple shell script:
 
     # get the latest copy from github
     cd /tmp
-    wget -O "dnscrypt-resolvers-$NOW".csv https://raw.githubusercontent.com/jedisct1/dnscrypt-proxy/master/dnscrypt-resolvers.csv
+    wget -O "dnscrypt-resolvers-$NOW.csv" https://raw.githubusercontent.com/jedisct1/dnscrypt-proxy/master/dnscrypt-resolvers.csv
 
     # adjust permissions
     chown root:staff "/tmp/dnscrypt-resolvers-$NOW.csv"
