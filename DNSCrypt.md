@@ -283,13 +283,13 @@ Run nslookup pi-hole.net to check your Pihole is using 127.0.0.1#53 as it's DNS.
 ***
 
 
-***Additional step: Update dnscrypt-resolvers.csv regulary***
+**Additional step: Update dnscrypt-resolvers.csv regulary**
 
 In case the server certificate get's updated it's important to have an up to date copy of the dnscrypt-resolvers.csv from [github.com](https://github.com/jedisct1/dnscrypt-proxy/blob/master/dnscrypt-resolvers.csv).
 
 To automate this process you can write a simple shell script:
 
-`sudo vim /usr/local/share/dnscrypt-proxy/update_resolvers.sh`
+`sudo nano /usr/local/share/dnscrypt-proxy/update_resolvers.sh`
 
     #!/bin/bash
     # timestamp
@@ -316,7 +316,7 @@ To automate this process you can write a simple shell script:
     # restart all dnscrypt-proxies
     systemctl restart dnscrypt-proxy@\*
 
-***Run the script manually or automated adding it to the roots crontab***
+**Run the script manually or automated adding it to the roots crontab**
 
 `sudo chmod +x /usr/local/share/dnscrypt-proxy/update_resolvers.sh` (only needed after initial creation)
 
