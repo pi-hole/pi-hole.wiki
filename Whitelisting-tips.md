@@ -19,5 +19,7 @@ Jackbox.tv will not load unless you whitelist google-analytics
     pihole -w www.google-analytics.com
     pihole -w ssl.google-analytics.com
 
+##Xbox One/Windows 10 Store Downloads##
 
-
+    pihole -w dl.delivery.mp.microsoft.com
+    pihole -w geo-prod.do.dsp.mp.microsoft.com
