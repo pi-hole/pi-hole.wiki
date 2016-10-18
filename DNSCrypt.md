@@ -338,3 +338,22 @@ e.g.
     37  2  *  *  0  /usr/local/share/dnscrypt-proxy/update_resolvers.sh
 
 will run the script every sunday night at 2:37 am.
+
+
+**add custom host name to display in the web-frontend**
+
+Since pi-hole version 2.9.4 it is possible to define a name for your custom DNSCrypt entries.
+Just make sure you don't overwrite any legitimate hostnames (e.g. use .local or .dns at the end as long as they haven't been assigned by ICANN yet (you can check all new [gTLDs here](https://newgtlds.icann.org/en/program-status/delegated-strings) - avoid using any of those as well as any regular TLD (.com, .net, .uk etc.)
+
+`sudo nano /etc/hosts`
+
+For our setup it could look like this:
+
+    # DNSCrypt Proxys running on this machine
+    127.10.10.1     dk.dnscrypt.eu.dns
+    127.10.10.2     nl.dnscrypt.eu.dns
+    # DNSCrypt Proxys for IPv6
+    127.20.20.1     ipv6.dk.dnscrypt.eu.dns
+    127.20.20.2     ipv6.nl.dnscrypt.eu.dns
+
+Save the file (be careful not to delete anything, especially the localhost parts) and reload the web interface - and enjoy the new "Forward Destinations" pie chart.
