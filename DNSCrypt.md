@@ -349,10 +349,10 @@ Just make sure you don't overwrite any legitimate hostnames (e.g. use .local or 
 
 For our setup it could look like this:
 
-    # DNSCrypt Proxys running on this machine
+    # DNSCrypt Proxies running on this machine
     127.10.10.1     dk.dnscrypt.eu.dns
     127.10.10.2     nl.dnscrypt.eu.dns
-    # DNSCrypt Proxys for IPv6
+    # DNSCrypt Proxies for IPv6
     127.20.20.1     ipv6.dk.dnscrypt.eu.dns
     127.20.20.2     ipv6.nl.dnscrypt.eu.dns
 
