@@ -1,9 +1,9 @@
 ####For the Web Admin Changelog [see here](https://github.com/pi-hole/AdminLTE/wiki/Changelog)
 
-#### [2.9.4] - 2016-10-17
+### [2.9.4] - 2016-10-17
 - `[FIX]` - Root auto restart of script had showstopper bug. Fixed. Yeah, Dan...
 
-### [2.9.3] - 2016-10-17
+#### [2.9.3] - 2016-10-17
 - `[FIX]` - Fixed a bash conditional warning in the install script. [#754](https://github.com/pi-hole/pi-hole/pull/754)
 - `[TWEAK]` - `install` command now used to place scripts into their relevant directories. [#749](https://github.com/pi-hole/pi-hole/pull/749)
 - `[TWEAK]` - `${SUDO} variable removed from all scripts
