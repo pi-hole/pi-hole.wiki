@@ -1,5 +1,9 @@
 ####For the Web Admin Changelog [see here](https://github.com/pi-hole/AdminLTE/wiki/Changelog)
 
+### [Development] - Ongoing
+- `[FIX]` - Fix known bug with older lighttpd syntax [#861](https://github.com/pi-hole/pi-hole/pull/861) ([@brontide](https://github.com/brontide))
+- `[TWEAK]` - Change screen detection, sane minimums for whiptail dailogs [#860](https://github.com/pi-hole/pi-hole/pull/860) ([@brontide](https://github.com/brontide))
+
 ### [2.9.4] - 2016-10-17
 - `[FIX]` - Root auto restart of script had showstopper bug. Fixed. Yeah, Dan...
 
@@ -7,10 +11,10 @@
 - `[FIX]` - Fixed a bash conditional warning in the install script. [#754](https://github.com/pi-hole/pi-hole/pull/754)
 - `[TWEAK]` - `install` command now used to place scripts into their relevant directories. [#749](https://github.com/pi-hole/pi-hole/pull/749)
 - `[TWEAK]` - `${SUDO} variable removed from all scripts
-- `[FIX]` - Added mimetype for `.svg` files to fix compatibility issues with chrome[#748](https://github.com/pi-hole/pi-hole/pull/748) (@das7pad)
+- `[FIX]` - Added mimetype for `.svg` files to fix compatibility issues with chrome[#748](https://github.com/pi-hole/pi-hole/pull/748) ([@das7pad](https://github.com/das7pad))
 - `[FIX]` - Fix [#768](https://github.com/pi-hole/pi-hole/issues/768) with [#769](https://github.com/pi-hole/pi-hole/pull/769)
 - `[FIX]` - Move `contributer` file to main repo to fix the dead link in the issue template. [9354799](https://github.com/pi-hole/pi-hole/pull/794/commits/9354799a26b856f9902ff2eff4fe476c62da42bb)
-- `[TWEAK]` - Various fixes for centos installs (@bcambl)
+- `[TWEAK]` - Various fixes for centos installs ([@bcambl](https://github.com/bcambl))
 - `[STABILITY]` - Lots of tweaks to install script to get everything even more stable, and iron out a plethora of bugs [#TooManyToList](https://www.youtube.com/watch?v=_1w2aASUpWQ)
 
 #### [2.9.2] - 2016-10-09
