@@ -3,6 +3,7 @@
 ### [Development] - Ongoing
 - `[FIX]` - Fix known bug with older lighttpd syntax [#861](https://github.com/pi-hole/pi-hole/pull/861) ([@brontide](https://github.com/brontide))
 - `[TWEAK]` - Change screen detection, sane minimums for whiptail dailogs [#860](https://github.com/pi-hole/pi-hole/pull/860) ([@brontide](https://github.com/brontide))
+- `[TWEAK]` - Combine whitelist and blacklist scripts to reduce code duplication [#859](https://github.com/pi-hole/pi-hole/pull/859)
 
 ### [2.9.4] - 2016-10-17
 - `[FIX]` - Root auto restart of script had showstopper bug. Fixed. Yeah, Dan...
