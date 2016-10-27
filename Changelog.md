@@ -5,6 +5,12 @@
 - `[TWEAK]` - Change screen detection, sane minimums for whiptail dailogs [#860](https://github.com/pi-hole/pi-hole/pull/860) ([@brontide](https://github.com/brontide))
 - `[TWEAK]` - Combine whitelist and blacklist scripts to reduce code duplication [#859](https://github.com/pi-hole/pi-hole/pull/859)
 - `[TWEAK]` - Remove `pi.hole` and `<hostname>` from `gravity.list` put them as `address=` in `01-pihole.conf` [#849](https://github.com/pi-hole/pi-hole/pull/849)
+- `[TWEAK]` - Added warnings to the top of files that should not be edited by the user
+- `[NEW]` - Did somebody say On/Off switch? `pihole enable`/`pihole disable` ([@tuplink](https://github.com/tuplink))
+- `[FIX]` - IPv6 entries now actually whitelisted or blacklisted!
+- `[TWEAK]` - Whitelisted entries are removed from blacklist. Blacklisted entries are removed from whitelist.
+- `[FIX]` - Overhaul of update logic, [moved to seperate script](https://github.com/pi-hole/pi-hole/blob/27d6e5d8cf4a47f4eb030cbaf1f729d5eaa5b751/advanced/Scripts/update.sh).
+- `[TWEAK]` - Various bug fixes and stability changes [#](http://mydailyoracle.com/wp-content/uploads/2016/03/Follow-Your-Dreams-mydailyoracle.jpg) 
 
 ### [2.9.4] - 2016-10-17
 - `[FIX]` - Root auto restart of script had showstopper bug. Fixed. Yeah, Dan...
