@@ -10,6 +10,7 @@
 - `[FIX]` - IPv6 entries now actually whitelisted or blacklisted!
 - `[TWEAK]` - Whitelisted entries are removed from blacklist. Blacklisted entries are removed from whitelist.
 - `[FIX]` - Overhaul of update logic, [moved to seperate script](https://github.com/pi-hole/pi-hole/blob/27d6e5d8cf4a47f4eb030cbaf1f729d5eaa5b751/advanced/Scripts/update.sh).
+- `[HOUSEKEEPING]` - Standardised functions in scripts, cleaned up whitespace. [#818](https://github.com/pi-hole/pi-hole/pull/818) [#831](https://github.com/pi-hole/pi-hole/pull/831) ([@airencracken](https://github.com/airencracken))
 - `[TWEAK]` - Various bug fixes and stability changes [#](http://mydailyoracle.com/wp-content/uploads/2016/03/Follow-Your-Dreams-mydailyoracle.jpg) 
 
 ### [2.9.4] - 2016-10-17
