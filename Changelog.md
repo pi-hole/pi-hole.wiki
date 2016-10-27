@@ -12,6 +12,7 @@
 - `[FIX]` - Overhaul of update logic, [moved to seperate script](https://github.com/pi-hole/pi-hole/blob/27d6e5d8cf4a47f4eb030cbaf1f729d5eaa5b751/advanced/Scripts/update.sh).
 - `[HOUSEKEEPING]` - Standardised functions in scripts, cleaned up whitespace. [#818](https://github.com/pi-hole/pi-hole/pull/818) [#831](https://github.com/pi-hole/pi-hole/pull/831) ([@airencracken](https://github.com/airencracken))
 - `[TWEAK]` - Various bug fixes and stability changes [#](http://mydailyoracle.com/wp-content/uploads/2016/03/Follow-Your-Dreams-mydailyoracle.jpg) 
+- `[TWEAK]` - Removed `listen-address` directive from `01-pihole.conf` [#869](https://github.com/pi-hole/pi-hole/pull/869)
 
 ### [2.9.4] - 2016-10-17
 - `[FIX]` - Root auto restart of script had showstopper bug. Fixed. Yeah, Dan...
