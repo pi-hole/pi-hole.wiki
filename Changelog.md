@@ -1,6 +1,6 @@
 ####For the Web Admin Changelog [see here](https://github.com/pi-hole/AdminLTE/wiki/Changelog)
 
-### [Development] - Ongoing
+### [2.9.5] - 2016-10-29
 - `[FIX]` - Fix known bug with older lighttpd syntax [#861](https://github.com/pi-hole/pi-hole/pull/861) ([@brontide](https://github.com/brontide))
 - `[TWEAK]` - Change screen detection, sane minimums for whiptail dailogs [#860](https://github.com/pi-hole/pi-hole/pull/860) ([@brontide](https://github.com/brontide))
 - `[TWEAK]` - Combine whitelist and blacklist scripts to reduce code duplication [#859](https://github.com/pi-hole/pi-hole/pull/859)
