@@ -1,3 +1,5 @@
+## Note: We now support Fedora, RHEL and CentOS via the automated installer. These directions will be left here for historical purposes.
+
 ## Install on CentOS 7 and RPi3
 
 To get pi-hole running on an RPi3 running CentOS 7.x takes a few extra steps.
