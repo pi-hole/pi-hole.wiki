@@ -1,5 +1,5 @@
 
-Many frequently Asked Questions (and their answers) can be found at [pi-hole.net/help](http://pi-hole.net/help). Here are some items that have been asked (and answered) earlier on github.
+Many frequently Asked Questions (and their answers) can be found at our [Discourse site](https://discourse.pi-hole.net/c/faqs). Here are some items that have been asked (and answered) earlier on GitHub.
 
 - [Can I blacklist wildcard domains?](https://github.com/pi-hole/pi-hole/wiki/FAQs#can-i-blacklist-wildcard-domains-672)
 - [Some sites are detecting ad-blocker](./FAQs#some-sites-are-detecting-ad-blocker-348)
@@ -9,7 +9,7 @@ Many frequently Asked Questions (and their answers) can be found at [pi-hole.net
 - [Can I redirect a domain to a different domain?](./FAQs#can-i-redirect-a-domain-to-a-different-domain-333)
 
 ### Can I blacklist wildcard domains? [#672](../../issues/672)
-You can, but not natively (we will be working this into Pi-hole soon!) See [this answer](https://github.com/pi-hole/pi-hole/issues/672#issuecomment-247960864)from @Promofaux in the thread above.
+You can, but not natively (we will be working this into Pi-hole soon!) See [this answer](https://github.com/pi-hole/pi-hole/issues/672#issuecomment-247960864) from @Promofaux in the thread above.
 
 ### Some sites are detecting ad-blocker [#348](../../issues/348)
 This is a pesky one, and not really something that can be changed in pi-hole to get around. 
