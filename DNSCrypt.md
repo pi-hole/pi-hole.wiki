@@ -34,7 +34,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pi-
 
 **Add a dnscrypt user so the DNSCrypt-Proxy won't run as root**
 
-`sudo useradd -r -d /var/dnscrypt -m -s /sbin/nologin dnscrypt`
+`sudo useradd -r -d /var/dnscrypt -m -s /usr/sbin/nologin dnscrypt`
 
 
 **Starts DNSProxy in daemon mode automatically**
