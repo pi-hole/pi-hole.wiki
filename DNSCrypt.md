@@ -314,7 +314,7 @@ To automate this process you can write a simple shell script:
      mv -f "/tmp/dnscrypt-resolvers-$NOW.csv" ./dnscrypt-resolvers.csv
 
      # restart all dnscrypt-proxies
-     systemctl restart dnscrypt-proxy@okturtles.service
+     systemctl restart dnscrypt-proxy@\*
      echo "Resolvers file updated"
      else
      echo "File is null"
