@@ -2,6 +2,7 @@
 
 
 ### [Dev]
+- [`NEW`] - `pihole -t` which is just running `tail -F /var/log/pihole.log` ([#973](https://github.com/pi-hole/pi-hole/pull/973))
 - [`TWEAK`] - Promo defensive tweaks ([#895](https://github.com/pi-hole/pi-hole/pull/895))
 - [`FIX`] - Fixed[#649](https://github.com/pi-hole/pi-hole/issues/649) ([#896](https://github.com/pi-hole/pi-hole/pull/896))
 - [`FIX`] - `chronometer` domain count ([#891](https://github.com/pi-hole/pi-hole/pull/891))
