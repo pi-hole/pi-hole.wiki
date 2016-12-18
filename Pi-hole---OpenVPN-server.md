@@ -65,7 +65,7 @@ Further details can be found in the screenshots provided below:
 ![](http://www.dl6er.de/pi-hole/openVPN/security.png)
 ![](http://www.dl6er.de/pi-hole/openVPN/tls.png)
 
-Your whole network traffic will no securely be transferred to your Pi-hole.
+Your whole network traffic will now securely be transferred to your Pi-hole.
 
 ---
 (Optional) If your server is visible to the world, you might want prevent port 80 from being accessible from the outside. You will still be able to connect to your Pi-hole from within the VPN.
