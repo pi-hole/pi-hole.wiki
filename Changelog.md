@@ -2,6 +2,7 @@
 
 
 ### [Dev]
+- `[FIX]` - Fix missing path information for cron ([#983](https://github.com/pi-hole/pi-hole/pull/983))
 - `[TWEAK]` - Reintroduce showing of hostname when pinging a blocked domain ([#985](https://github.com/pi-hole/pi-hole/pull/985))
 - `[NEW]` - Many background changes to enable new functionality in the WebUI
 - `[NEW]` - `pihole -t` which is just running `tail -F /var/log/pihole.log` ([#973](https://github.com/pi-hole/pi-hole/pull/973))
