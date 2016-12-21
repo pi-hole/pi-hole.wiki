@@ -1,7 +1,7 @@
 ####For the Web Admin Changelog [see here](https://github.com/pi-hole/AdminLTE/wiki/Changelog)
 
 
-### [Dev]
+### [2.10] - 2016-12-21
 - `[FIX]` - Fix missing path information for cron ([#983](https://github.com/pi-hole/pi-hole/pull/983))
 - `[TWEAK]` - Reintroduce showing of hostname when pinging a blocked domain ([#985](https://github.com/pi-hole/pi-hole/pull/985))
 - `[NEW]` - Many background changes to enable new functionality in the WebUI
