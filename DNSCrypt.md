@@ -20,9 +20,9 @@ Please note, I take no responsibility for any breakage or corruption of your Pi-
 
     mkdir -p dnsproxy
     cd dnsproxy
-    wget https://download.dnscrypt.org/dnscrypt-proxy/dnscrypt-proxy-1.7.0.tar.gz
-    tar -xf dnscrypt-proxy-1.7.0.tar.gz
-    cd dnscrypt-proxy-1.7.0
+    wget https://download.dnscrypt.org/dnscrypt-proxy/LATEST.tar.bz2
+    tar -xf LATEST.tar.bz2
+    cd dnscrypt-proxy[tab completion]
     sudo ldconfig
     ./configure --with-systemd
     make
