@@ -4,8 +4,6 @@ Follow these steps to install and enable DNSCrypt on your Pi-hole installation. 
 
 Please note that your Pi-hole will stop working during the installation so keep that in mind if there are other users on your network using the Pi-hole.
 
-At the time of writing the latest version dnscrypt-proxy is 1.7.0 but that may change, please edit the commands according to version.
-
 Please note, I take no responsibility for any breakage or corruption of your Pi-hole installation when following this guide.
 
 ***
@@ -39,7 +37,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pi-
 
 **Starts DNSProxy in daemon mode automatically**
 
-The following 2 files are now located in the dnscrypt-proxy-1.7.0 folder:
+The following 2 files are now located in the dnscrypt-proxy-[version] folder:
 
     dnscrypt-proxy.service and dnscrypt-proxy.socket
 
