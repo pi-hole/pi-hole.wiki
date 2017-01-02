@@ -42,7 +42,14 @@ sudo service openvpn restart
 ```
 ---
 ### Connect from a client
-There are various tutorials available for all operating systems for how to connect to an OpenVPN server. I'll demonstrate the procedure here for Ubuntu Linux (which trivially extends to Linux Mint, etc.)
+There are various tutorials available for all operating systems for how to connect to an OpenVPN server. 
+
+### Android
+Use the official OpenVPN App:
+https://play.google.com/store/apps/details?id=net.openvpn.openvpn
+
+### Other systems
+I'll demonstrate the procedure here for Ubuntu Linux (which trivially extends to Linux Mint, etc.)
 
 1. Install the necessary network-manager plugins
 ```
@@ -71,7 +78,7 @@ Your whole network traffic will now securely be transferred to your Pi-hole.
 ![](http://www.dl6er.de/pi-hole/openVPN/VPNclients.png)
 
 ---
-(Optional) If your server is visible to the world, you might want prevent port 80 from being accessible from the outside. You will still be able to connect to your Pi-hole from within the VPN.
+(Optional) If your server is visible to the world, you might want prevent port 53/80 from being accessible from the outside. You will still be able to connect to your Pi-hole from within the VPN.
 
 Using `iptables`: First, verify that there is no rule that explicitly accepts `http` requests
 ```
@@ -97,13 +104,15 @@ you have to first explicitly delete the first INPUT rule using:
 sudo iptables -D INPUT 1
 ```
 
-Then you can add an explicit rule that allows `http` access from within the VPN
+Then you can add an explicit rule that allows access from within the VPN
 ```
+sudo iptables -A INPUT -i tun0 -p tcp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p tcp --destination-port 80 -j ACCEPT
 ```
 
-And another one that prevents accessing the `http` port from everywhere else
+And another one that prevents access from everywhere else
 ```
+sudo iptables -A INPUT -p tcp --destination-port 53 -j DROP
 sudo iptables -A INPUT -p tcp --destination-port 80 -j DROP
 ```
 
@@ -113,8 +122,10 @@ Chain INPUT (policy ACCEPT)
 num  target     prot opt source               destination         
 1    ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:domain
 2    ACCEPT     udp  --  anywhere             anywhere             udp dpt:domain
-<b>3    ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:http
-4    DROP       tcp  --  anywhere             anywhere             tcp dpt:http</b>
+<b>3    ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:domain
+4    ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:http
+5    DROP       tcp  --  anywhere             anywhere             tcp dpt:domain
+6    DROP       tcp  --  anywhere             anywhere             tcp dpt:http</b>
 
 Chain FORWARD (policy ACCEPT)
 num  target     prot opt source               destination         
