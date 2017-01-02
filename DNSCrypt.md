@@ -279,9 +279,9 @@ This makes sure DNSCrypt is always used and not reset to the DNS servers you pro
 
 **Now you should be using encrypted DNS lookups!**
 
-Check these sites to verify opertation:
+Check these sites to verify that it is operating properly:
 
-Verify DNSSec if chosen provider is DNSSec enabled, [Test DNSSec](https://dnssec.vs.uni-due.de/)
+Verify DNSSEC if chosen provider is DNSSEC enabled, [Test DNSSEC](https://dnssec.vs.uni-due.de/)
 
 Check DNS leaks, [DNS leak test](https://www.dnsleaktest.com/)
 
