@@ -125,16 +125,14 @@ Your configuration should look like
 <pre>
 Chain INPUT (policy ACCEPT)
 num  target     prot opt source               destination         
-1    ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:domain
-2    ACCEPT     udp  --  anywhere             anywhere             udp dpt:domain
-<b>3    ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:domain
-4    ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:http
-5    ACCEPT     udp  --  anywhere             anywhere             tcp dpt:domain
-6    ACCEPT     udp  --  anywhere             anywhere             tcp dpt:http
-7    DROP       tcp  --  anywhere             anywhere             tcp dpt:domain
-8    DROP       tcp  --  anywhere             anywhere             tcp dpt:http
-9    DROP       udp  --  anywhere             anywhere             tcp dpt:domain
-10   DROP       udp  --  anywhere             anywhere             tcp dpt:http</b>
+<b>1    ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:domain
+2    ACCEPT     tcp  --  anywhere             anywhere             tcp dpt:http
+3    ACCEPT     udp  --  anywhere             anywhere             udp dpt:domain
+4    ACCEPT     udp  --  anywhere             anywhere             udp dpt:http
+5    DROP       tcp  --  anywhere             anywhere             tcp dpt:domain
+6    DROP       tcp  --  anywhere             anywhere             tcp dpt:http
+7    DROP       udp  --  anywhere             anywhere             udp dpt:domain
+8    DROP       udp  --  anywhere             anywhere             udp dpt:http</b>
 
 Chain FORWARD (policy ACCEPT)
 num  target     prot opt source               destination         
