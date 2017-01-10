@@ -1,6 +1,11 @@
 # Whitelisting Tips #
 List any tips you've discovered on how to whitelist a particular website.
 
+## Charter Spectrum TV App on Roku ##
+For the streaming TV app, you need to whitelist Google Syndication this in order for it to work:
+
+pihole -w tpc.googlesyndication.com
+
 ## Target's Weekly Ads ##
 My wife has to check Target's weekly ads each Sunday morning.
 
