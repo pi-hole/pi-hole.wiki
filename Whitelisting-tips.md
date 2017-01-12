@@ -28,3 +28,7 @@ Jackbox.tv will not load unless you whitelist google-analytics
 
     pihole -w dl.delivery.mp.microsoft.com
     pihole -w geo-prod.do.dsp.mp.microsoft.com
+
+##Twitter##
+Following links in tweets stops working as it redirects through this domain.
+    pihole -w analytics.twitter.com
