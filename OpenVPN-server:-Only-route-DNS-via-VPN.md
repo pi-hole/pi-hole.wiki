@@ -25,6 +25,8 @@ pi.hole has IPv6 address A:B:C:D:E:F (outside address of your VPN server)
 
 The web interface of your Pi-hole will be visible at `http://10.8.0.1/admin/` (even with the recommended firewall configuration mentioned on another subpage)
 
+![](http://www.dl6er.de/pi-hole/openVPN/VPNdashboard.png)
+
 ---
 ## Troubleshooting
 
