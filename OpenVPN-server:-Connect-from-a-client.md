@@ -1,3 +1,5 @@
+Full article: https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server
+
 ### Connect from a client
 There are various tutorials available for all operating systems for how to connect to an OpenVPN server. 
 
