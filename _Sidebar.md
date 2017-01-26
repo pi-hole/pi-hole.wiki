@@ -1,1 +1,2 @@
-[Pi-hole + OpenVPN server](https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server)
+## [Pi-hole + OpenVPN server](https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server)
+
