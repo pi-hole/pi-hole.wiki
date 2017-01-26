@@ -1,3 +1,5 @@
+Full article: https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server
+
 ### Optional: Firewall configuration (using iptables)
 If your server is visible to the world, you might want prevent port 53/80 from being accessible from the outside. You will still be able to connect to your Pi-hole from within the VPN.
 
