@@ -18,7 +18,7 @@ In this document, we'll assume you have the following from the OpenVPN server's 
 
 **Note: This section is work in progress**
 
-Edit `sudo nano /etc/sysctl.conf`
+Edit `/etc/sysctl.conf`
 ```
 # Uncomment the next line to enable packet forwarding for IPv6
 #  Enabling this option disables Stateless Address Autoconfiguration
