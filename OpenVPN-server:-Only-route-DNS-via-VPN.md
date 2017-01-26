@@ -13,7 +13,7 @@ This works pretty much out of the box with common `client.ovpn` files, but when 
 
 ![](http://www.dl6er.de/pi-hole/openVPN/local.png)
 
-You will also have to set the address of the DNS server manually in your operating system:
+You will also have to set the address of the DNS server manually in your operating system (use the device which actually connects to the internet, e.g. `eth0`):
 
 ![](http://www.dl6er.de/pi-hole/openVPN/manualDNS.png)
 
