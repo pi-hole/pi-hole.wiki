@@ -1,3 +1,5 @@
+Full article: https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server
+
 ### Setup OpenVPN server
 to use your Pi-hole as DNS server
 
