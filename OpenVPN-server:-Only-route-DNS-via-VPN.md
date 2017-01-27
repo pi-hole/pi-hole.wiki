@@ -21,17 +21,32 @@ When using the Network Manager, you will have to do some additional setting on t
 
 ![](http://www.dl6er.de/pi-hole/openVPN/local.png)
 
-You will also have to set the address of the DNS server manually in your operating system (use the device which actually connects to the internet, e.g. `eth0`):
+#### Alternative 1: Disable Network Manager's internal DNS server
+
+Edit `/etc/NetworkManager/NetworkManager.conf`:
+```
+# dns=dnsmasq
+```
+and restart the Network Manager:
+```
+sudo restart network-manager
+```
+
+When connecting your DNS server will now be properly picked up and used by your client.
+
+#### Alternative 2: Set DNS server address of your Pi-hole manually on the main interface
+
+You can also set the address of the DNS server manually (use the device which actually connects to the internet, e.g. `eth0`):
 
 ![](http://www.dl6er.de/pi-hole/openVPN/manualDNS.png)
 
-After doing this, you should see:
+After doing either alternative, you should see:
 ```
 pi.hole has address W.X.Y.Z (outside address of your VPN server)
 pi.hole has IPv6 address A:B:C:D:E:F (outside address of your VPN server)
 ```
 
-The web interface of your Pi-hole will be visible at `http://10.8.0.1/admin/` (even with the recommended firewall configuration mentioned on another subpage)
+The web interface of your Pi-hole will be visible at `http://pi.hole/admin/` (even with the recommended firewall configuration mentioned on another subpage)
 
 ![](http://www.dl6er.de/pi-hole/openVPN/VPNdashboard.png)
 
