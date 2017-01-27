@@ -9,7 +9,15 @@ Edit your `/etc/openvpn/server.conf` and remove (comment) the following line:
 # push "redirect-gateway def1 bypass-dhcp"
 ```
 
-This works pretty much out of the box with common `client.ovpn` files, but when using the Network Manager, you will have to set an additional setting on the client side of things:
+### Using a client config file
+
+This works pretty much out of the box with common `client.ovpn` files, like this provided one: [client.ovpn](http://www.dl6er.de/pi-hole/openVPN/client.ovpn)
+
+Remember to replace the locations of your keys and the address/host name of your server.
+
+### Using the Network Manager
+
+When using the Network Manager, you will have to do some additional setting on the client side of things:
 
 ![](http://www.dl6er.de/pi-hole/openVPN/local.png)
 
