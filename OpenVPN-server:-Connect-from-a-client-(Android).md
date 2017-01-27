@@ -1,7 +1,6 @@
 Full article: https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server
 
-1. Install the official OpenVPN App:
-https://play.google.com/store/apps/details?id=net.openvpn.openvpn
+1. Install the official OpenVPN App from the [App Store](https://play.google.com/store/apps/details?id=net.openvpn.openvpn)
 
 2. Log into your OpenVPN server and use the road warrior installer to create a new certificate for your device:
  ```
