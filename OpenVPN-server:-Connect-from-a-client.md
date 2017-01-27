@@ -5,7 +5,7 @@ There are various tutorials available for all operating systems for how to conne
 
 ### Android
 
-See special page here:
+See special page [here](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Connect-from-a-client-(Android)).
 
 ### Other devices
 I'll demonstrate the procedure here for Ubuntu Linux (which trivially extends to Linux Mint, etc.)
