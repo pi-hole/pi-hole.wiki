@@ -1,3 +1,5 @@
+NOTE: If you're using php5, change all instances of php7.0-fpm to php5-fpm and change /run/php/php7.0-fpm.sock to /var/run/php5-fpm.sock
+
 .  `service lighttpd stop` #stop default lighttpd 
 .  `apt-get -y install nginx php7.0-fpm apache2-utils`  #install necessary packages
 .  `systemctl disable lighttpd`  #disable lighttpd at startup
@@ -48,5 +50,3 @@ server {
 . `chmod -R 755 /var/www/html` #make sure html directory is writable
 . `service php7.0-fpm start` #start php7.0-fpm daemon
 . `service nginx start` #start nginx webserver
-
-NOTE: If you're using php5, change all instances of php7.0-fpm to php5-fpm and change /run/php/php7.0-fpm.sock to /var/run/php5-fpm.sock
