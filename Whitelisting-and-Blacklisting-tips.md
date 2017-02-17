@@ -33,3 +33,13 @@ Jackbox.tv will not load unless you whitelist google-analytics
 Following links in tweets stops working as it redirects through this domain.
 
     pihole -w analytics.twitter.com
+
+# Blacklisting Tips #
+## Washington Post Article count tracker ##
+After a couple of days these blacklist entries prevent the monthly limit count of article views on washingtonpost.com's website.
+
+    pihole -b smetrics.washingtonpost.com
+    pihole -b videotracker.washingtonpost.com
+    pihole -b subscribe.washingtonpost.com
+    pihole -b js.washingtonpost.com
+    pihole -b pwapi.washingtonpost.com
