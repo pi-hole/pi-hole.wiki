@@ -8,7 +8,7 @@ sudo bash openvpn-install.sh
 ```
 ---
 ### Install Pi-hole
-Chose `tun0` as networking interface. If `tun0` isn't available, the installation of the OpenVPN server failed.
+Chose `eth00` as networking interface.
 ```bash
 curl -L https://install.pi-hole.net | bash
 ```
