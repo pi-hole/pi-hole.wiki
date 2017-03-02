@@ -37,6 +37,7 @@ Look for the `remote` line and adjust it accordingly (remove IP address, add hos
 ```
 remote home.mydomain.de 1194
 ```
+This change has to be repeated in each client config file (`*.conf`) that you have been created up till now.
 
 If you have set up a DDNS domain for your IP address, you will likely need to add a host-record to Pi-hole's settings. If you don't do this, clients (like the Android OpenVPN client) will not able to connect to the VPN server when *inside the internal network* (while it will work from outside).
 
