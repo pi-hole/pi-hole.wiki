@@ -7,7 +7,7 @@ There are various tutorials available for all operating systems for how to conne
 
 See special page [here](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Connect-from-a-client-(Android)).
 
-### Other devices
+### Linux
 I'll demonstrate the procedure here for Ubuntu Linux (which trivially extends to Linux Mint, etc.)
 
 1. Install the necessary network-manager plugins
@@ -35,3 +35,7 @@ Further details can be found in the screenshots provided below:
 
 Your whole network traffic will now securely be transferred to your Pi-hole.
 ![](http://www.dl6er.de/pi-hole/openVPN/VPNclients.png)
+
+### Windows
+
+You will have to install additional software. See https://openvpn.net/index.php/open-source/downloads.html
