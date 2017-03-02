@@ -28,9 +28,17 @@ Finally, restart your OpenVPN server.
 sudo service openvpn restart
 ```
 
-### Configure NAT redirection
+### Optional: Set up DDNS host name
+If you operate your Pi-hole + OpenVPN at home, it is very likely that you are sitting behind a NAT / dynamically changing IP address. In this case, you should set up a dynamic DNS record, which allows you to reach your server. You can exchange the address that has been configured during the setup of OpenVPN like this:
+```
+sudo nano /etc/openvpn/client-common.txt
+```
+Look for the `remote` line and adjust it accordingly (remove IP address, add host name), e.g.
+```
+remote home.mydomain.de 1194
+```
 
-If you have set up a DDNS domain for your IP address, you will need to add a host-record to Pi-hole's settings. If you don't do this, clients (like the Android OpenVPN client) will not able to connect to the VPN server when *inside the internal network* (while it will work from outside).
+If you have set up a DDNS domain for your IP address, you will likely need to add a host-record to Pi-hole's settings. If you don't do this, clients (like the Android OpenVPN client) will not able to connect to the VPN server when *inside the internal network* (while it will work from outside).
 
 ```plain
 pi@raspberrypi:~# pihole -a hostrecord home.mydomain.de 192.168.1.10
