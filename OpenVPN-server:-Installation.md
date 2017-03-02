@@ -17,7 +17,7 @@ curl -L https://install.pi-hole.net | bash
 
 You have to generate an individual certificate for each client. This can be done very conveniently like shown below:
 <pre>
-sudo bash openvpn-install.sh
+<b>sudo bash openvpn-install.sh</b>
 
 Looks like OpenVPN is already installed
 
