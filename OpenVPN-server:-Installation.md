@@ -13,6 +13,8 @@ Chose `tun0` as networking interface. If `tun0` isn't available, the installatio
 curl -L https://install.pi-hole.net | bash
 ```
 
+---
+
 ### Optional: Add more client certificates
 
 You have to generate an individual certificate for each client. This can be done very conveniently like shown below:
