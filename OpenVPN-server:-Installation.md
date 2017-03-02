@@ -6,6 +6,7 @@ Using the quick OpenVPN "road warrior" installer. It should be fine using the su
 wget https://git.io/vpn -O openvpn-install.sh
 sudo bash openvpn-install.sh
 ```
+It has been shown to be advantageous to use protocol TCP for the VPN.
 ---
 ### Install Pi-hole
 Chose `tun0` as networking interface. If `tun0` isn't available, the installation of the OpenVPN server failed.
