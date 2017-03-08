@@ -11,7 +11,7 @@ Once your RPi3 is up and running CentOS 7.x you'll notice that there is no EPEL 
 Setup an rpmbuild environment [RPM Build](https://wiki.centos.org/HowTos/SetupRpmBuildEnvironment) 
 
 Download source rpms:    
-[lighttpd-srpm](https://dl.fedoraproject.org/pub/epel/7/SRPMS/l/lighttpd-1.4.44-1.1.el7.src.rpm)    
+[lighttpd-srpm](https://dl.fedoraproject.org/pub/epel/7/SRPMS/l/lighttpd-1.4.45-1.el7.src.rpm)    
 [spawn-fcgi-srpm](https://dl.fedoraproject.org/pub/epel/7/SRPMS/s/spawn-fcgi-1.6.3-5.el7.src.rpm)
 
 Build install rpms from both of those srpms.  You'll need to install lighttpd lighttpd-fastcgi and spawn-fcgi.
