@@ -50,3 +50,4 @@ server {
 . `chmod -R 755 /var/www/html` #make sure html directory is writable
 . `service php7.0-fpm start` #start php7.0-fpm daemon
 . `service nginx start` #start nginx webserver
+. If you want to use your custom domain to access admin page (e.g.: `http://mydomain.internal/admin/settings.php` instead of `http://pi.hole/admin/settings.php`), make sure `mydomain.internal` is assigned to `server_name` in `/etc/nginx/sites-available/default`. E.g.: `server_name mydomain.internal;`
