@@ -35,7 +35,15 @@ sudo iptables -A INPUT -i tun0 -p udp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p udp --destination-port 80 -j ACCEPT
 ```
 
-And another one that prevents access from everywhere else
+Optional: If you want to allow access to the Pi-hole from within the VPN *and* from the local network, you will have to explicitly allow your local network as well (assuming the local network is within the address space 192.168.**178**.1 - 192.168.**178**.254):
+<pre>
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 53 -j ACCEPT
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 80 -j ACCEPT
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p udp --destination-port 53 -j ACCEPT
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p udp --destination-port 80 -j ACCEPT
+</pre>
+
+And finally, prevent access from anywhere else
 ```
 sudo iptables -A INPUT -p tcp --destination-port 53 -j DROP
 sudo iptables -A INPUT -p tcp --destination-port 80 -j DROP
@@ -100,3 +108,5 @@ target     prot opt source               destination
 Chain OUTPUT (policy ACCEPT)
 target     prot opt source               destination
 ```
+
+This does not include the optionally set local network configuration.
