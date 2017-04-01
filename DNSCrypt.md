@@ -98,7 +98,7 @@ and the Also=dnscrypt-proxy.socket in line 9 to
     Also=dnscrypt-proxy@dnscrypt.eu-dk-ipv6.socket
     Also=dnscrypt-proxy@dnscrypt.eu-nl-ipv6.socket
 
-and at the end change
+and at the end change **_(as of the latest DNSCrypt 1.9.4, these entries do not exist so the following "to" entries need to be added manually. 1.9.4 seems to reference a template file /usr/local/etc/dnscrypt-proxy.conf which will also need to be adjust below on the ExecStart= line )_**
 
           --resolver-name=<resolver name> \
           --user=<user name to run the service as>
