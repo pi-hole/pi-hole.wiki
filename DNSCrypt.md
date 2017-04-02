@@ -223,7 +223,7 @@ For further checks you can run:
 
 **If the sockets come up Inactive(dead)**
 
-On some configurations the above "enable" command will create the individual sockets and define the services, but not actually enable the services. This will mainly occur if the default.target does not match the service target. To remedy the situation, enable the various services individually:
+On some configurations the above "enable" command will create the individual sockets and define the services, but not actually enable the services. This will mainly occur if the default.target does not match the service target. To remediate, enable the various services individually:
 
 `sudo systemctl enable dnscrypt-proxy@dnscrypt.eu-dk.service`
 
