@@ -9,7 +9,7 @@ Many frequently Asked Questions (and their answers) can be found at our [Discour
 - [Can I redirect a domain to a different domain?](./FAQs#can-i-redirect-a-domain-to-a-different-domain-333)
 
 ### Can I blacklist wildcard domains? [#672](../issues/672)
-You can, but not natively (we will be working this into Pi-hole soon!) See [this answer](https://github.com/pi-hole/pi-hole/issues/672#issuecomment-247960864) from @Promofaux in the thread above.
+This has been implemented as a native feature. You can use the web interface (blacklist page), or the command `pihole -wild <domain to block>`
 
 ### Some sites are detecting ad-blocker [#348](../issues/348)
 This is a pesky one, and not really something that can be changed in pi-hole to get around. 
