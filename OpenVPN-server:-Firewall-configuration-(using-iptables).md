@@ -27,12 +27,15 @@ you have to first explicitly delete the first INPUT rule using:
 sudo iptables -D INPUT 1
 ```
 
-Then you can add an explicit rule that allows access from within the VPN
+We recommend that you empty out the firewall so you have full control over its setup.
+
+You can add an explicit rule that allows access from within the VPN
 ```
 sudo iptables -A INPUT -i tun0 -p tcp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p tcp --destination-port 80 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p udp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p udp --destination-port 80 -j ACCEPT
+sudo iptables -A INPUT -i tun0 -p tcp --destination-port 22 -j ACCEPT
 ```
 
 Optional: If you want to allow access to the Pi-hole from within the VPN *and* from the local network, you will have to explicitly allow your local network as well (assuming the local network is within the address space 192.168.**178**.1 - 192.168.**178**.254):
@@ -41,35 +44,35 @@ sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 53 -
 sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 80 -j ACCEPT
 sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p udp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p udp --destination-port 80 -j ACCEPT
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 22 -j ACCEPT
 </pre>
 See also [this](https://discourse.pi-hole.net/t/pihole-vpn-with-iptables/2384) thread on Discourse.
 
-And finally, prevent access from anywhere else
+The next crucial setting is to explicitly allow TCP/IP to do "three way handshakes":
 ```
-sudo iptables -A INPUT -p tcp --destination-port 53 -j DROP
-sudo iptables -A INPUT -p tcp --destination-port 80 -j DROP
-sudo iptables -A INPUT -p udp --destination-port 53 -j DROP
-sudo iptables -A INPUT -p udp --destination-port 80 -j DROP
+sudo iptables -I INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
+```
+
+Finally, prevent access from anywhere else (i.e. if no rule has matched up to this point):
+```
+sudo iptables -P INPUT DROP
 ```
 
 Your configuration should look like
 <pre>
 sudo iptables -L -v --line-numbers
-Chain INPUT (policy ACCEPT 104 packets, 8691 bytes)
+Chain INPUT (<b>policy DROP</b> ...)
 num   pkts bytes target     prot opt in     out     source               destination         
 1        0     0 ACCEPT     tcp  --  <b>tun0</b>   any     anywhere             anywhere             tcp dpt:domain
 2        0     0 ACCEPT     tcp  --  <b>tun0</b>   any     anywhere             anywhere             tcp dpt:http
 3        0     0 ACCEPT     udp  --  <b>tun0</b>   any     anywhere             anywhere             udp dpt:domain
 4        0     0 ACCEPT     udp  --  <b>tun0</b>   any     anywhere             anywhere             udp dpt:http
-5        0     0 DROP       tcp  --  <b>any</b>    any     anywhere             anywhere             tcp dpt:domain
-6        0     0 DROP       tcp  --  <b>any</b>    any     anywhere             anywhere             tcp dpt:http
-7        0     0 DROP       udp  --  <b>any</b>    any     anywhere             anywhere             udp dpt:domain
-8        0     0 DROP       udp  --  <b>any</b>    any     anywhere             anywhere             udp dpt:http
+5        0     0 ACCEPT     all  --  <b>any</b>    any     anywhere             anywhere             state RELATED,ESTABLISHED
 
-Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+Chain FORWARD (policy ACCEPT ...)
 num   pkts bytes target     prot opt in     out     source               destination         
 
-Chain OUTPUT (policy ACCEPT 83 packets, 11305 bytes)
+Chain OUTPUT (policy ACCEPT ...)
 num   pkts bytes target     prot opt in     out     source               destination
 </pre>
 while there might be other rules in your table. Note that the order of the list entries matters!
