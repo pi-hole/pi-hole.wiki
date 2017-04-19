@@ -53,7 +53,7 @@ The next crucial setting is to explicitly allow TCP/IP to do "three way handshak
 sudo iptables -I INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
 ```
 
-Also, we want to allow any loopback traffic, i.e. the Pi is allowed to talk to itself without any limitations
+Also, we want to allow any loopback traffic, i.e. the Pi is allowed to talk to itself without any limitations using `127.0.0.0/8`:
 ```
 sudo iptables -I INPUT -i lo -j ACCEPT
 ```
@@ -93,30 +93,29 @@ sudo ip6tables -A INPUT -i tun0 -p tcp --destination-port 53 -j ACCEPT
 sudo ip6tables -A INPUT -i tun0 -p tcp --destination-port 80 -j ACCEPT
 sudo ip6tables -A INPUT -i tun0 -p udp --destination-port 53 -j ACCEPT
 sudo ip6tables -A INPUT -i tun0 -p udp --destination-port 80 -j ACCEPT
-sudo ip6tables -A INPUT -p tcp --destination-port 53 -j DROP
-sudo ip6tables -A INPUT -p tcp --destination-port 80 -j DROP
-sudo ip6tables -A INPUT -p udp --destination-port 53 -j DROP
-sudo ip6tables -A INPUT -p udp --destination-port 80 -j DROP
+sudo ip6tables -A INPUT -i tun0 -p udp --destination-port 22 -j ACCEPT
+sudo ip6tables -I INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
+sudo ip6tables -I INPUT -i lo -j ACCEPT
+sudo ip6tables -P INPUT DROP
 ```
 
 ```
-sudo ip6tables -L
-Chain INPUT (policy ACCEPT)
-target     prot opt source               destination         
-ACCEPT     tcp      anywhere             anywhere             tcp dpt:domain
-ACCEPT     tcp      anywhere             anywhere             tcp dpt:http
-ACCEPT     udp      anywhere             anywhere             udp dpt:domain
-ACCEPT     udp      anywhere             anywhere             udp dpt:http
-DROP       tcp      anywhere             anywhere             tcp dpt:domain
-DROP       tcp      anywhere             anywhere             tcp dpt:http
-DROP       udp      anywhere             anywhere             udp dpt:domain
-DROP       udp      anywhere             anywhere             udp dpt:http
+sudo ip6tables -L -v
+Chain INPUT (policy DROP 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     all      lo     any     anywhere             anywhere            
+    0     0 ACCEPT     all      any    any     anywhere             anywhere             state RELATED,ESTABLISHED
+    0     0 ACCEPT     tcp      tun0   any     anywhere             anywhere             tcp dpt:domain
+    0     0 ACCEPT     tcp      tun0   any     anywhere             anywhere             tcp dpt:http
+    0     0 ACCEPT     udp      tun0   any     anywhere             anywhere             udp dpt:domain
+    0     0 ACCEPT     udp      tun0   any     anywhere             anywhere             udp dpt:http
+    0     0 ACCEPT     udp      tun0   any     anywhere             anywhere             udp dpt:ssh
 
-Chain FORWARD (policy ACCEPT)
-target     prot opt source               destination         
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
 
-Chain OUTPUT (policy ACCEPT)
-target     prot opt source               destination
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination
 ```
 
 This does not include the optionally set local network configuration.
