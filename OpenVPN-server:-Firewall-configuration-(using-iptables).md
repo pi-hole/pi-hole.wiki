@@ -53,6 +53,11 @@ The next crucial setting is to explicitly allow TCP/IP to do "three way handshak
 sudo iptables -I INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
 ```
 
+Also, we want to allow any loopback traffic, i.e. the Pi is allowed to talk to itself without any limitations
+```
+sudo iptables -I INPUT -i lo -j ACCEPT
+```
+
 Finally, prevent access from anywhere else (i.e. if no rule has matched up to this point):
 ```
 sudo iptables -P INPUT DROP
@@ -63,11 +68,12 @@ Your configuration should look like
 sudo iptables -L -v --line-numbers
 Chain INPUT (<b>policy DROP</b> ...)
 num   pkts bytes target     prot opt in     out     source               destination         
-1        0     0 ACCEPT     tcp  --  <b>tun0</b>   any     anywhere             anywhere             tcp dpt:domain
-2        0     0 ACCEPT     tcp  --  <b>tun0</b>   any     anywhere             anywhere             tcp dpt:http
-3        0     0 ACCEPT     udp  --  <b>tun0</b>   any     anywhere             anywhere             udp dpt:domain
-4        0     0 ACCEPT     udp  --  <b>tun0</b>   any     anywhere             anywhere             udp dpt:http
-5        0     0 ACCEPT     all  --  <b>any</b>    any     anywhere             anywhere             state RELATED,ESTABLISHED
+1        0     0 ACCEPT     all  --  lo     any     anywhere             anywhere
+2        0     0 ACCEPT     tcp  --  <b>tun0</b>   any     anywhere             anywhere             tcp dpt:domain
+3        0     0 ACCEPT     tcp  --  <b>tun0</b>   any     anywhere             anywhere             tcp dpt:http
+4        0     0 ACCEPT     udp  --  <b>tun0</b>   any     anywhere             anywhere             udp dpt:domain
+5        0     0 ACCEPT     udp  --  <b>tun0</b>   any     anywhere             anywhere             udp dpt:http
+6        0     0 ACCEPT     all  --  <b>any</b>    any     anywhere             anywhere             state RELATED,ESTABLISHED
 
 Chain FORWARD (policy ACCEPT ...)
 num   pkts bytes target     prot opt in     out     source               destination         
