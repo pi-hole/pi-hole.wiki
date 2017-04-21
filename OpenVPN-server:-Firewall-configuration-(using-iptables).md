@@ -36,9 +36,11 @@ sudo iptables -A INPUT -i tun0 -p tcp --destination-port 80 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p udp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p udp --destination-port 80 -j ACCEPT
 ```
-and enable SSH access from anywhere
+and enable SSH and VPN access from anywhere
 ```
 sudo iptables -A INPUT -p tcp --destination-port 22 -j ACCEPT
+sudo iptables -A INPUT -p tcp --destination-port 1194 -j ACCEPT
+sudo iptables -A INPUT -p udp --destination-port 1194 -j ACCEPT
 ```
 
 The next crucial setting is to explicitly allow TCP/IP to do "three way handshakes":
