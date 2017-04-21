@@ -41,16 +41,6 @@ and enable SSH access from anywhere
 sudo iptables -A INPUT -p tcp --destination-port 22 -j ACCEPT
 ```
 
-Optional: If you want to allow access to the Pi-hole from within the VPN *and* from the local network, you will have to explicitly allow your local network as well (assuming the local network is within the address space 192.168.**178**.1 - 192.168.**178**.254):
-<pre>
-sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 53 -j ACCEPT
-sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 80 -j ACCEPT
-sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p udp --destination-port 53 -j ACCEPT
-sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p udp --destination-port 80 -j ACCEPT
-sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 22 -j ACCEPT
-</pre>
-See also [this](https://discourse.pi-hole.net/t/pihole-vpn-with-iptables/2384) thread on Discourse.
-
 The next crucial setting is to explicitly allow TCP/IP to do "three way handshakes":
 ```
 sudo iptables -I INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
@@ -85,6 +75,17 @@ Chain OUTPUT (policy ACCEPT ...)
 num   pkts bytes target     prot opt in     out     source               destination
 </pre>
 while there might be other rules in your table. Note that the order of the list entries matters!
+
+
+Optional: If you want to allow access to the Pi-hole from within the VPN *and* from the local network, you will have to explicitly allow your local network as well (assuming the local network is within the address space 192.168.**178**.1 - 192.168.**178**.254):
+<pre>
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 53 -j ACCEPT
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 80 -j ACCEPT
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p udp --destination-port 53 -j ACCEPT
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p udp --destination-port 80 -j ACCEPT
+sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 22 -j ACCEPT
+</pre>
+See also [this](https://discourse.pi-hole.net/t/pihole-vpn-with-iptables/2384) thread on Discourse.
 
 ---
 ### Optional: IPv6
