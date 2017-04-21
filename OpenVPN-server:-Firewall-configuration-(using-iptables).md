@@ -35,7 +35,10 @@ sudo iptables -A INPUT -i tun0 -p tcp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p tcp --destination-port 80 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p udp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p udp --destination-port 80 -j ACCEPT
-sudo iptables -A INPUT -i tun0 -p tcp --destination-port 22 -j ACCEPT
+```
+and enable SSH access from anywhere
+```
+sudo iptables -A INPUT -p tcp --destination-port 22 -j ACCEPT
 ```
 
 Optional: If you want to allow access to the Pi-hole from within the VPN *and* from the local network, you will have to explicitly allow your local network as well (assuming the local network is within the address space 192.168.**178**.1 - 192.168.**178**.254):
