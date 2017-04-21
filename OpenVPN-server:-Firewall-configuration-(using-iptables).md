@@ -56,27 +56,6 @@ Finally, prevent access from anywhere else (i.e. if no rule has matched up to th
 sudo iptables -P INPUT DROP
 ```
 
-Your configuration should look like
-<pre>
-sudo iptables -L -v --line-numbers
-Chain INPUT (<b>policy DROP</b> ...)
-num   pkts bytes target     prot opt in     out     source               destination         
-1        0     0 ACCEPT     all  --  lo     any     anywhere             anywhere
-2        0     0 ACCEPT     tcp  --  <b>tun0</b>   any     anywhere             anywhere             tcp dpt:domain
-3        0     0 ACCEPT     tcp  --  <b>tun0</b>   any     anywhere             anywhere             tcp dpt:http
-4        0     0 ACCEPT     udp  --  <b>tun0</b>   any     anywhere             anywhere             udp dpt:domain
-5        0     0 ACCEPT     udp  --  <b>tun0</b>   any     anywhere             anywhere             udp dpt:http
-6        0     0 ACCEPT     all  --  <b>any</b>    any     anywhere             anywhere             state RELATED,ESTABLISHED
-
-Chain FORWARD (policy ACCEPT ...)
-num   pkts bytes target     prot opt in     out     source               destination         
-
-Chain OUTPUT (policy ACCEPT ...)
-num   pkts bytes target     prot opt in     out     source               destination
-</pre>
-while there might be other rules in your table. Note that the order of the list entries matters!
-
-
 Optional: If you want to allow access to the Pi-hole from within the VPN *and* from the local network, you will have to explicitly allow your local network as well (assuming the local network is within the address space 192.168.**178**.1 - 192.168.**178**.254):
 <pre>
 sudo iptables -A INPUT -s 192.168.<b>178</b>.0/24 -p tcp --destination-port 53 -j ACCEPT
@@ -97,7 +76,7 @@ sudo ip6tables -A INPUT -i tun0 -p tcp --destination-port 53 -j ACCEPT
 sudo ip6tables -A INPUT -i tun0 -p tcp --destination-port 80 -j ACCEPT
 sudo ip6tables -A INPUT -i tun0 -p udp --destination-port 53 -j ACCEPT
 sudo ip6tables -A INPUT -i tun0 -p udp --destination-port 80 -j ACCEPT
-sudo ip6tables -A INPUT -i tun0 -p udp --destination-port 22 -j ACCEPT
+sudo ip6tables -A INPUT -p udp --destination-port 22 -j ACCEPT
 sudo ip6tables -I INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
 sudo ip6tables -I INPUT -i lo -j ACCEPT
 sudo ip6tables -P INPUT DROP
