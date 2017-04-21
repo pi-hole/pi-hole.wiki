@@ -81,24 +81,3 @@ sudo ip6tables -I INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
 sudo ip6tables -I INPUT -i lo -j ACCEPT
 sudo ip6tables -P INPUT DROP
 ```
-
-```
-sudo ip6tables -L -v
-Chain INPUT (policy DROP 0 packets, 0 bytes)
- pkts bytes target     prot opt in     out     source               destination         
-    0     0 ACCEPT     all      lo     any     anywhere             anywhere            
-    0     0 ACCEPT     all      any    any     anywhere             anywhere             state RELATED,ESTABLISHED
-    0     0 ACCEPT     tcp      tun0   any     anywhere             anywhere             tcp dpt:domain
-    0     0 ACCEPT     tcp      tun0   any     anywhere             anywhere             tcp dpt:http
-    0     0 ACCEPT     udp      tun0   any     anywhere             anywhere             udp dpt:domain
-    0     0 ACCEPT     udp      tun0   any     anywhere             anywhere             udp dpt:http
-    0     0 ACCEPT     udp      tun0   any     anywhere             anywhere             udp dpt:ssh
-
-Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
- pkts bytes target     prot opt in     out     source               destination         
-
-Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
- pkts bytes target     prot opt in     out     source               destination
-```
-
-This does not include the optionally set local network configuration.
