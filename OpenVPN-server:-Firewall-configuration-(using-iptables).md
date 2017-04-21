@@ -79,6 +79,8 @@ sudo ip6tables -A INPUT -i tun0 -p tcp --destination-port 80 -j ACCEPT
 sudo ip6tables -A INPUT -i tun0 -p udp --destination-port 53 -j ACCEPT
 sudo ip6tables -A INPUT -i tun0 -p udp --destination-port 80 -j ACCEPT
 sudo ip6tables -A INPUT -p udp --destination-port 22 -j ACCEPT
+sudo ip6tables -A INPUT -p tcp --destination-port 1194 -j ACCEPT
+sudo ip6tables -A INPUT -p udp --destination-port 1194 -j ACCEPT
 sudo ip6tables -I INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
 sudo ip6tables -I INPUT -i lo -j ACCEPT
 sudo ip6tables -P INPUT DROP
