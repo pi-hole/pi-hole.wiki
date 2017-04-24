@@ -31,18 +31,18 @@ We recommend that you empty out the firewall so you have full control over its s
 
 For setting up your firewall in conjunction with your VPN you have **TWO** options:
 
-Option 1: Explicitly allow what can be accessed from within the VPN:
+Option 1: Allow everything within your VPN:
+```
+sudo iptables -I INPUT -i tun0 -j ACCEPT
+```
+or
+
+Option 2: Explicitly allow what can be accessed from within the VPN:
 ```
 sudo iptables -A INPUT -i tun0 -p tcp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p udp --destination-port 53 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p tcp --destination-port 80 -j ACCEPT
 sudo iptables -A INPUT -i tun0 -p udp --destination-port 80 -j ACCEPT
-```
-or
-
-Option 2: Allow everything within your VPN:
-```
-sudo iptables -I INPUT -i tun0 -j ACCEPT
 ```
 
 Obviously, it is important to enable SSH and VPN access from anywhere
