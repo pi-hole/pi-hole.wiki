@@ -1,7 +1,8 @@
 ## Pi-hole's Default Block Lists
 
 >**UPDATE:** As of version 3.0, adlist management can now be done via the web UI, you no longer need to touch the command line for this!
-![](http://imgur.com/a/Jgis3)
+>
+>![](https://i.imgur.com/YD2k12x.png)
 
 
 By default, when `pihole -g` pulls in lists of domains to block, we combine several lists, which are defined in [`/etc/pihole/adlists.list`](https://github.com/pi-hole/pi-hole/blob/master/adlists.list):
