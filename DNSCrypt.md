@@ -159,7 +159,7 @@ I for myself decided against it.
 
 copy all related files to the systemd folder:
 
-`sudo cp ./dnscrypt-proxy@* /lib/systemd/system/`
+`sudo cp ./dnscrypt-proxy@* /etc/systemd/system/`
 
 
 and activate it:
