@@ -30,7 +30,7 @@ sudo service openvpn restart
 
 ---
 
-If you don't run in a home environment (with devices protected and shielded by a router), but in a datacenter, your Pi-hole web interface and DNS server may still be available from the public Internet. If this is the case, we strongly advise to continue with our [detailed instructions on how to configure your Firewall](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Firewall-configuration-(using-iptables))
+If you don't run in a home environment (with devices protected and shielded by a router), but in a datacenter, your Pi-hole web interface and DNS server may still be available from the public Internet. If this is the case, we strongly advise to continue with our [detailed instructions on how to configure your Firewall](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Firewall-configuration-(using-iptables)).
 
 ---
 
