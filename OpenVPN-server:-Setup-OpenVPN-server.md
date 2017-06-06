@@ -28,6 +28,12 @@ Finally, restart your OpenVPN server.
 sudo service openvpn restart
 ```
 
+---
+
+If you don't run in a home environment (with devices protected and shielded by a router), but in a datacenter, your Pi-hole web interface and DNS server may still be available from the public Internet. If this is the case, we strongly advise to continue with our [detailed instructions on how to configure your Firewall](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Firewall-configuration-(using-iptables))
+
+---
+
 ### Optional: Set up DDNS host name
 If you operate your Pi-hole + OpenVPN at home, it is very likely that you are sitting behind a NAT / dynamically changing IP address. In this case, you should set up a dynamic DNS record, which allows you to reach your server. You can exchange the address that has been configured during the setup of OpenVPN like this:
 ```
