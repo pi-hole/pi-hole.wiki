@@ -17,4 +17,4 @@ curl -sSL https://install.pi-hole.net | bash
 
 ---
 
-After you installed OpenVPN and Pi-hole you should continue with [configuring OpenVPN to use the Pi-hole DNS server](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Setup-server)!
+After you installed OpenVPN and Pi-hole you should continue with [configuring OpenVPN to use the Pi-hole DNS server](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Setup-OpenVPN-server)!
