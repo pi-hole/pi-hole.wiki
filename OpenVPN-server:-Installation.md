@@ -8,7 +8,7 @@ sudo bash openvpn-install.sh
 ```
 It will ask you a few questions before starting the setup:
 
-1. IPv4 address: <Your Pi's IP Address>
+1. IPv4 address: Your Pi's IP Address
 
 2. What port do you want OpenVPN listening to?
       1) UDP (Recommended) 2) TCP
@@ -21,7 +21,7 @@ It will ask you a few questions before starting the setup:
 
 If your server is NATed (e.g. LowEndSpirit), I need to know the external IP
 If that's not the case, just ignore this and leave the next field blank
-External IP: <<Provide your External IP>>
+External IP: Provide your External IP
       
 ---
 ### Install Pi-hole
