@@ -1,7 +1,7 @@
 Full article: https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server
 
 ## Setup OpenVPN server
-### Configure DNS server setttings
+### Configure DNS server settings
 to use your Pi-hole as DNS server
 
 First, get the IP of your `tun0` interface:
