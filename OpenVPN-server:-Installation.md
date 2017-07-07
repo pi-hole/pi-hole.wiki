@@ -25,7 +25,7 @@ External IP: Provide your External IP
       
 ---
 ### Install Pi-hole
-Chose `tun0` as networking interface during the install.  If `tun0` isn't available, the installation of the OpenVPN server failed.
+Choose `tun0` as networking interface during the install.  If `tun0` isn't available, the installation of the OpenVPN server failed.
 ```bash
 curl -sSL https://install.pi-hole.net | bash
 ```
