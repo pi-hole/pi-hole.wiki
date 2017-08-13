@@ -1,9 +1,9 @@
-###What to Whitelist or Blacklist
+### What to Whitelist or Blacklist
 
 [This extension for Google Chrome](https://chrome.google.com/webstore/detail/whitelist-assistant-by-dn/fdmpekabnlekabjlimjkfmdjajnddgpc) can help you in finding out which domains you need to whitelist.
 
 
-###How to Whitelist or Blacklist
+### How to Whitelist or Blacklist
 
 There are scripts to aid users in adding or removing domains to the whitelist or blacklist. 
 
@@ -39,7 +39,7 @@ Each script accepts the following parameters:
 Domains passed are parsed by the script to ensure they are valid domains. If a domain is invalid it will be ignored.
 
 
-#####Example `pihole -w` usages
+##### Example `pihole -w` usages
 
 <table>
   <tbody>
@@ -61,7 +61,7 @@ Domains passed are parsed by the script to ensure they are valid domains. If a d
 To remove domains from the whitelist:
 Add `-d` as an additional argument (e.g `pihole -w -d domain1 [domain2...]`)
 
-#####Example `pihole -b` usages
+##### Example `pihole -b` usages
 <table>
   <tbody>
       <tr>
