@@ -18,16 +18,9 @@ server {
 
         index pihole/index.php index.php index.html index.htm;
 
-        rewrite .+?(png|gif|jpe?g|svg)$ /empty_gif last; # redirect image requests
-
-        location /empty_gif { # serving 1 pixel gif 
-                access_log off;
-                empty_gif;
-        }
-
         location / {
                 expires max;
-                try_files $uri $uri/ =204;
+                try_files $uri $uri/ =404;
         }
 
         location ~ \.php$ {
