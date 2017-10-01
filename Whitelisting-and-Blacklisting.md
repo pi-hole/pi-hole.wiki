@@ -23,11 +23,11 @@ Each script accepts the following parameters:
       </tr>     
       <tr>
          <th><code>-nr</code></th>
-         <td>Add or removed domains, but don't reload dnsmasq</td>
+         <td>Update blacklist without refreshing dnsmasq</td>
       </tr>
       <tr>
          <th><code>-f</code></th>
-         <td>Force dnsmasq to reload even if the script did not detect any changes to the list</td>
+         <td>Force delete cached blocklist content</td>
       </tr>
       <tr>
          <th><code>-q</code></th>
