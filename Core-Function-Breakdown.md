@@ -22,7 +22,7 @@ Pi-hole makes use of many commands, and here we will break down those required t
 [Gravity](#gravity) | `pihole updateGravity`
 [Logging](#logging) | `pihole logging`
 [Query](#query) | `pihole query`
-[Update](#udpate) | `pihole updatePihole`
+[Update](#update) | `pihole updatePihole`
 [Version](#version) | `pihole version`
 [Uninstall](#uninstall) | `pihole uninstall`
 [Status](#status) | `pihole status`
@@ -42,26 +42,26 @@ The core script of Pi-hole provides the ability to tie many DNS related function
 ### Whitelisting, Blacklisting and Wildcards
 | | |
  -------------- | --------------
-Help Command    | `pihole -w --help`, `pihole -b --help`, `pihole -wild --help` 
-Script Location | [`/opt/pihole/list.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/list.sh)                          
-Example Usage   | `pihole -wild example.com example2.net`             
+Help Command    | `pihole -w --help`, `pihole -b --help`, `pihole -wild --help`
+Script Location | [`/opt/pihole/list.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/list.sh)
+Example Usage   | [`pihole -wild example.com example2.net`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#white-black-list)
 
 Administrators need to be able to manually add and remove domains for various purposes, and these commands serve that purpose.
 
+**Basic Script Process**:
 * Each domain is validated using regex, to ensure invalid domains and IDNs are not added
 * A whitelisted domain gets added or removed from `/etc/pihole/whitelist.txt`
-  * `gravity.sh` is then called to restart the DNS server
 * A blacklisted domain gets added or removed from `/etc/pihole/blacklist.txt`
-  * `gravity.sh` is then called to consolidate an updated copy of `gravity.list`, and the DNS server is reloaded
+  * On either list type, `gravity.sh` is then called to consolidate an updated copy of `gravity.list`, and the DNS server is reloaded
 * A wildcard domain gets added or removed from `/etc/dnsmasq.d/03-pihole-wildcard.conf`
-  * `gravity.sh` is then called to consolidate an updated copy of `gravity.list`, and the DNS server is reloaded
+  * `gravity.sh` is then called to restart the DNS server
 
 ### Debugger
 | | |
  -------------- | --------------
 Help Command    | N/A
 Script Location | [`/opt/pihole/piholeDebug.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/piholeDebug.sh)
-Example Usage   | `pihole debug`
+Example Usage   | [`pihole debug`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#debug)
 
 The Pi-hole debugger will attempt to diagnose any issues, and link to an FAQ with instructions as to how an admin can rectify the issue. Once the debugger has finished, the admin has the option to upload the generated log to the [Pi-hole developers](https://github.com/orgs/pi-hole/teams/debug/members), who can help with diagnosing and rectifying persistent issues.
 
@@ -70,9 +70,9 @@ The Pi-hole debugger will attempt to diagnose any issues, and link to an FAQ wit
  -------------- | --------------
 Help Command    | N/A
 Script Location | [`/opt/pihole/piholeLogFlush.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/piholeLogFlush.sh)
-Example Usage   | `pihole flush`
+Example Usage   | [`pihole flush`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#flushing-the-log)
 
-When invoked manually, this command will allow you to empty Pi-hole's log, which is located at `/var/log/pihole.log`. The command also serves to rotate the log daily, if the application `logrotate` is installed.
+When invoked manually, this command will allow you to empty Pi-hole's log, which is located at `/var/log/pihole.log`. The command also serves to rotate the log daily, if the `logrotate` application is installed.
 
 ### Reconfigure
 | | |
@@ -81,19 +81,22 @@ Help Command    | N/A
 Script Location | [`/etc/.pihole/automated install/basic-install.sh`](https://github.com/pi-hole/pi-hole/blob/master/automated%20install/basic-install.sh)
 Example Usage   | `pihole reconfigure`
 
-There are times where the administrator will need to repair or reconfigure the Pi-hole installation, which is performed via this command. It will re-run [`basic-install.sh`](https://github.com/pi-hole/pi-hole/blob/master/automated%20install/basic-install.sh):
+There are times where the administrator will need to repair or reconfigure the Pi-hole installation, which is performed via this command.
 
-* Reconfigure will run through the first-time installation prompts, asking for upstream DNS provider, IP protocols, etc
-* Repair will retain your existing settings, and will attempt to repair any scripts or dependencies as necessary
+**Basic Script Process**:
+* [`basic-install.sh`](https://github.com/pi-hole/pi-hole/blob/master/automated%20install/basic-install.sh) will be run
+  * **Reconfigure** will run through the first-time installation prompts, asking for upstream DNS provider, IP protocols, etc
+  * **Repair** will retain your existing settings, and will attempt to repair any scripts or dependencies as necessary
+* The rest of `basic-install.sh` will then run as appropriate
 
 ### Tail
 | | |
  -------------- | --------------
 Help Command    | N/A
 Script Location | [`/usr/local/bin/pihole`](https://github.com/pi-hole/pi-hole/blob/master/pihole)
-Example Usage   | `pihole tail`
+Example Usage   | [`pihole tail`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#tailing-the-log)
 
-This command will allow you to view the live Pi-hole log, granting an admin in-depth visibility of how the DNS server is currently working.
+Since Pi-hole will log DNS queries by default, using this command to watch the log in real-time can be useful for debugging a problematic site, or even just for sheer curiosities sake.
 
 ### Admin
 | | |
@@ -109,50 +112,39 @@ Detailed information on this is [found here](#web-script).
  -------------- | --------------
 Help Command    | `pihole -c --help`
 Script Location | [`/opt/pihole/chronometer.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/chronometer.sh)
-Example Usage   | `pihole -c -e`
+Example Usage   | [`pihole -c -e`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#chronometer)
 
-Chronometer allows you to view real-time stats via `ssh` or on an LCD screen attached directly to your hardware. The script is capable of detecting the size of your screen, and adjusting output to try and best suit it. Some of the things it is capable of showing include:
+Chronometer is a console dashboard of real-time stats, which can be displayed via `ssh` or on an LCD screen attached directly to your hardware. The script is capable of detecting the size of your screen, and adjusting output to try and best suit it.
 
- * Hostname
- * Uptime
- * Task Load
- * CPU Usage
- * RAM Usage
- * HDD Usage
- * LAN Address
- * Pi-hole Status
- * Ads blocked today
- * Recently blocked
- * Top Advertiser
- * Top Domain
- * Top Client
- 
+<a href="https://assets.pi-hole.net/static/chrono1.jpg"><img src="https://assets.pi-hole.net/static/chrono1.jpg" width="445" height="350"/></a>
+<br/><sub><a href="https://www.reddit.com/r/pihole/comments/6ldjna/pihole_setup_went_so_well_at_home_for_the_1st/">Image courtesy of /u/super_nicktendo22</a></sub>
+
 ### Gravity
 | | |
  -------------- | --------------
 Help Command    | N/A
 Script Location | [`/opt/pihole/gravity.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/gravity.sh)
-Example Usage   | `pihole -g`
+Example Usage   | [`pihole -g`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#gravity)
 
-Gravity is one of the single most important scripts of Pi-hole. It retrieves all specified blocklists, and consolidates them into one unique list for the built-in DNS server to use. It also serves to complete the process of manual whitelisting, blacklisting and wildcard updates.
+Gravity is one of the most important scripts of Pi-hole. Its main purpose is to retrieve blocklists, and then consolidate them into one unique list for the built-in DNS server to use, but it also serves to complete the process of manual whitelisting, blacklisting and wildcard update. It is run automatically each week, but it can be invoked manually at any time.
 
+**Basic Script Process**:
 * It will determine Internet connectivity, and give time for `dnsmasq` to be resolvable on low-end systems if has just been restarted
 * It extracts all URLs and domains from `/etc/pihole/adlists.list`
-* It runs through each URL, downloading it if the remote file is different from the local version
+* It runs through each URL, downloading it if necessary
+  * `curl` checks the servers `Last-Modified` header to ensure it is getting a newer version
 * It will attempt to parse the file into a domains-only format if necessary
 * Lists are merged, comments removed, sorted uniquely and stored as `list.preEventHorizon`
 * Whitelisted entries within `/etc/pihole/whitelist.txt` are removed from `list.preEventHorizon` and saved into a temporary file
 * Blacklisted, "localhost" and temporary file entries are added as seperate `.list` files
 * Gravity cleans up temporary content and reloads the DNS server
 
-When manual whitelisting, blacklisting and wildcard updates are run, downloading of updated blocklist content is skipped.
-
 ### Logging
 | | |
  -------------- | --------------
 Help Command    | `pihole logging --help`
 Script Location | [`/usr/local/bin/pihole`](https://github.com/pi-hole/pi-hole/blob/master/pihole) 
-Example Usage   | `pihole loggging off`
+Example Usage   | [`pihole loggging off`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#logging)
 
 This command specifies whether the Pi-hole log should be used, by commenting out `log-queries` within `/etc/dnsmasq.d/01-pihole.conf`
  
@@ -161,10 +153,18 @@ This command specifies whether the Pi-hole log should be used, by commenting out
  --------------- | ---------------
 Help Command    | `pihole query --help`
 Script Location | [`/usr/local/bin/pihole`](https://github.com/pi-hole/pi-hole/blob/master/pihole) 
-Example Usage   | `pihole -q -exact -adlist example.domain.com`
+Example Usage   | [`pihole -q -exact -adlist example.domain.com`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#adlist-query)
 
-This command will query your whitelist, blacklist, wildcards and adlists for a specified domain. Using `idn`, it's capable of converting [Internationalized domain names](https://en.wikipedia.org/wiki/Internationalized_domain_name) into punycode, ensuring that sites with obscure characters can be searched.
- 
+This command will query your whitelist, blacklist, wildcards and adlists for a specified domain.
+
+**Basic Script Process**:
+* User-specified options are handled
+* Using `idn`, it will convert Internationalized domain names](https://en.wikipedia.org/wiki/Internationalized_domain_name) into punycode
+* The whitelist and the blacklist are searched (`/etc/pihole/*list`)
+* The possible wildcard matches are then searched  (`/etc/dnsmasq.d/03-pihole-wildcard.conf`)
+* The adlists are then searched (`/etc/pihole/list.*.domains`)
+* Output is determined by the specified options, ensuring that a file name is only printed once
+
 ### Update
 | | |
  -------------- | --------------
@@ -173,6 +173,11 @@ Script Location | [`/opt/pihole/update.sh`](https://github.com/pi-hole/pi-hole/b
 Example Usage   | `pihole -up`
 
 Check Pi-hole Core, Web Interface and FTL repositories to determine what upgrade (if any) is required. It will then automatically update and reinstall if necessary.
+
+**Basic Script Process**:
+* Script determines if updates are available by querying GitHub
+* Updated files are downloaded to the local filesystem using `git`
+* [`basic-install.sh`](https://github.com/pi-hole/pi-hole/blob/master/automated%20install/basic-install.sh) is run
 
 ### Version
 | | |
@@ -188,7 +193,7 @@ Shows installed versions of Pi-hole, Web Interface & FTL. Also provides options 
  -------------- | --------------
 Help Command    | N/A
 Script Location | [`/etc/.pihole/automated install/uninstall.sh`](https://github.com/pi-hole/pi-hole/blob/master/automated%20install/uninstall.sh)
-Example Usage   | `pihole uninstall`
+Example Usage   | [`pihole uninstall`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#uninstall)
 
 Uninstall Pi-hole from your system, giving the option to remove each dependency individually.
 
@@ -197,7 +202,7 @@ Uninstall Pi-hole from your system, giving the option to remove each dependency 
  -------------- | --------------
 Help Command    | N/A
 Script Location | [`/usr/local/bin/pihole`](https://github.com/pi-hole/pi-hole/blob/master/pihole) 
-Example Usage   | `pihole status`
+Example Usage   | [`pihole status`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#status)
 
 Display the running status of Pi-hole's DNS and blocking services.
 
@@ -206,16 +211,16 @@ Display the running status of Pi-hole's DNS and blocking services.
  -------------- | --------------
 Help Command    | `pihole disable --help`
 Script Location | [`/usr/local/bin/pihole`](https://github.com/pi-hole/pi-hole/blob/master/pihole) 
-Example Usage   | `pihole disable 5m`
+Example Usage   | [`pihole disable 5m`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#toggle)
 
-Toggle Pi-hole's ability to block unwanted domains. The disable option has the ability to set a specified time before blocking is automatically re-enabled.
+Toggle Pi-hole's ability to block unwanted domains. The disable option has the option to set a specified time before blocking is automatically re-enabled.
 
 ### Restart DNS
 | | |
  -------------- | --------------
 Help Command    | N/A
 Script Location | [`/usr/local/bin/pihole`](https://github.com/pi-hole/pi-hole/blob/master/pihole) 
-Example Usage   | `pihole restartdns`
+Example Usage   | [`pihole restartdns`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#restartdns)
 
 Restart Pi-hole's DNS service.
 
@@ -224,9 +229,9 @@ Restart Pi-hole's DNS service.
  -------------- | --------------
 Help Command    | `pihole checkout --help`
 Script Location | [`/opt/pihole/piholeCheckout.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/piholeCheckout.sh) 
-Example Usage   | `pihole checkout dev`
+Example Usage   | [`pihole checkout dev`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#checkout)
 
-Switch Pi-hole subsystems to a different GitHub branch. An admin can specify repositories (core/web/ftl) as well as branches (master/dev/etc).
+Switch Pi-hole subsystems to a different GitHub branch. An admin can specify repositories as well as branches.
 
 ---
 
@@ -234,7 +239,7 @@ Switch Pi-hole subsystems to a different GitHub branch. An admin can specify rep
 
 | Feature | Invocation |
  -------------- | --------------
-[Web Script](#Web-script) | `pihole -a`
+[Web Script](#web-script) | `pihole -a`
 [Password](#password) | `pihole -a password` 
 [Temperature Unit](#temperature-unit) | `pihole -a celsius`, `pihole -a fahrenheit`, `pihole -a kelvin`
 [Host Record](#host-record) | `pihole -a hostrecord`
@@ -255,7 +260,7 @@ Set options for the Web Interface. This script is used to tie in all Web Interfa
  -------------- | --------------
 Help Command    | N/A
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
-Example Usage   | `pihole -a -p secretpassword`
+Example Usage   | [`pihole -a -p secretpassword`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#web-password)
 
 Set Web Interface password. Password can be entered as an option (e.g: `pihole -a -p secretpassword`), or seperately as to not display on screen (e.g: `pihole -a -p`).
 
@@ -264,9 +269,9 @@ Set Web Interface password. Password can be entered as an option (e.g: `pihole -
  -------------- | --------------
 Help Command    | N/A
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
-Example Usage   | `pihole -a -c`
+Example Usage   | [`pihole -a -c`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#temp-unit)
 
-Set specified temperature unit as preferred type. Will affect the Web Interface, as well as Chronometer.
+Set specified temperature unit as preferred type. This preference will affect the Web Interface, as well as Chronometer.
 
 ### Host Record
 | | |
@@ -284,13 +289,13 @@ Help Command    | N/A
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
 Example Usage   | `pihole -a email admin@domain.com`
 
-Set an administrative contact address for the Block Page. If a user comes across the Block Page, this feature will allow them to contact an administrator over the matter.
+Set an administrative contact address for the Block Page. This will create a hyperlink on the Block Page to the specified email address.
 
 ### Interface
 | | |
  -------------- | --------------
 Help Command    | `pihole -a interface --help`
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
-Example Usage   | `pihole -a interface local`
+Example Usage   | [`pihole -a interface local`](https://discourse.pi-hole.net/t/the-pihole-command-with-examples/738#interface)
 
-Specify interface listening behavior for `dnsmasq`, potentially allowing an admin to run an open DNS resolver.
+Specify interface listening behavior for `dnsmasq`. When using `pihole -a interface all`, please ensure you use a firewall to prevent your Pi-hole from becoming an unwitting host to [DNS amplification attackers](https://duckduckgo.com/?q=dns+amplification+attack). You may want to consider running [OpenVPN](https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server) to grant your mobile devices access to the Pi-hole.
