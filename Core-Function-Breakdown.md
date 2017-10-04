@@ -98,7 +98,7 @@ This command will allow you to view the live Pi-hole log, granting an admin in-d
 ### Admin
 | | |
  -------------- | --------------
-Help Command    | pihole -a --help
+Help Command    | `pihole -a --help`
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
 Example Usage   | `pihole -a -p secretpassword`
 
@@ -107,7 +107,7 @@ Detailed information on this is [found here](#web-script).
 ### Chronometer
 | | |
  -------------- | --------------
-Help Command    | pihole -c --help
+Help Command    | `pihole -c --help`
 Script Location | [`/opt/pihole/chronometer.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/chronometer.sh)
 Example Usage   | `pihole -c -e`
 
@@ -244,7 +244,7 @@ Switch Pi-hole subsystems to a different GitHub branch. An admin can specify rep
 ### Web Script
 | | |
  -------------- | --------------
-Help Command    | pihole -a --help
+Help Command    | `pihole -a --help`
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
 Example Usage   | `pihole -a -p secretpassword`
 
@@ -271,7 +271,7 @@ Set specified temperature unit as preferred type. Will affect the Web Interface,
 ### Host Record
 | | |
  -------------- | --------------
-Help Command    | `pihole -a hostrecord --help
+Help Command    | `pihole -a hostrecord --help`
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
 Example Usage   | `pihole -a hostrecord home.domain.com 192.168.1.1`
 
