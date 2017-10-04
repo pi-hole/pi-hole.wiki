@@ -37,7 +37,7 @@ Help Command    | `pihole --help`
 Script Location | [`/usr/local/bin/pihole`](https://github.com/pi-hole/pi-hole/blob/master/pihole) 
 Example Usage   | `pihole -b advertiser.example.com`
 
-The core script of Pi-hole provide the ability to be able to tie many DNS related functions into a simple and user friendly management system, so that one may easily block unwanted content such as advertisements. For both the Command Line Interface (CLI) and Web Interface, we achieve this through the `pihole` command, which helps minimise code duplication and maintenance. This "wrapper" elevates the current user (whether it be your own user account, or `www-data`) using `sudo`, but restricts the elevation to solely what can be called through the wrapper.
+The core script of Pi-hole provides the ability to tie many DNS related functions into a simple and user friendly management system, so that one may easily block unwanted content such as advertisements. For both the Command Line Interface (CLI) and Web Interface, we achieve this through the `pihole` command (this helps minimise code duplication, and allows users to read exactly what's happening using `bash` scripting). This "wrapper" elevates the current user (whether it be your own user account, or `www-data`) using `sudo`, but restricts the elevation to solely what can be called through the wrapper.
 
 ### Whitelisting, Blacklisting and Wildcards
 | | |
@@ -46,7 +46,7 @@ Help Command    | `pihole -w --help`, `pihole -b --help`, `pihole -wild --help`
 Script Location | [`/opt/pihole/list.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/list.sh)                          
 Example Usage   | `pihole -wild example.com example2.net`             
 
-Administrators need to be able to manually add and remove domains for various purposes, and these three commands serve that purpose.
+Administrators need to be able to manually add and remove domains for various purposes, and these commands serve that purpose.
 
 * Each domain is validated using regex, to ensure invalid domains and IDNs are not added
 * A whitelisted domain gets added or removed from `/etc/pihole/whitelist.txt`
@@ -63,7 +63,7 @@ Help Command    | N/A
 Script Location | [`/opt/pihole/piholeDebug.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/piholeDebug.sh)
 Example Usage   | `pihole debug`
 
-The Pi-hole debugger will attempt to diagnose any issues, and link to an FAQ with instructions as to how an admin can rectify the issue. Once the debugger has finished, the admin have the option to upload the generated log to the developers, who can help diagnose and rectify any persistent issues.
+The Pi-hole debugger will attempt to diagnose any issues, and link to an FAQ with instructions as to how an admin can rectify the issue. Once the debugger has finished, the admin has the option to upload the generated log to the [Pi-hole developers](https://github.com/orgs/pi-hole/teams/debug/members), who can help with diagnosing and rectifying persistent issues.
 
 ### Log Flush
 | | |
@@ -72,7 +72,7 @@ Help Command    | N/A
 Script Location | [`/opt/pihole/piholeLogFlush.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/piholeLogFlush.sh)
 Example Usage   | `pihole flush`
 
-This command will allow you to empty Pi-hole's log, which is located at `/var/log/pihole.log` (when invoked manually). It also serves to rotate the log daily, if the application `logrotate` is installed.
+When invoked manually, this command will allow you to empty Pi-hole's log, which is located at `/var/log/pihole.log`. The command also serves to rotate the log daily, if the application `logrotate` is installed.
 
 ### Reconfigure
 | | |
@@ -81,7 +81,7 @@ Help Command    | N/A
 Script Location | [`/etc/.pihole/automated install/basic-install.sh`](https://github.com/pi-hole/pi-hole/blob/master/automated%20install/basic-install.sh)
 Example Usage   | `pihole reconfigure`
 
-There are times where the administrator will need to repair or reconfigure the Pi-hole installation, and that is performed via this command. It will re-run the first time installation script:
+There are times where the administrator will need to repair or reconfigure the Pi-hole installation, which is performed via this command. It will re-run [`basic-install.sh`](https://github.com/pi-hole/pi-hole/blob/master/automated%20install/basic-install.sh):
 
 * Reconfigure will run through the first-time installation prompts, asking for upstream DNS provider, IP protocols, etc
 * Repair will retain your existing settings, and will attempt to repair any scripts or dependencies as necessary
@@ -145,7 +145,7 @@ Gravity is one of the single most important scripts of Pi-hole. It retrieves all
 * Blacklisted, "localhost" and temporary file entries are added as seperate `.list` files
 * Gravity cleans up temporary content and reloads the DNS server
 
-When manual whitelisting, blacklisting and wildcard updates are performed, downloading of updated blocklist content is skipped.
+When manual whitelisting, blacklisting and wildcard updates are run, downloading of updated blocklist content is skipped.
 
 ### Logging
 | | |
@@ -199,7 +199,7 @@ Help Command    | N/A
 Script Location | [`/usr/local/bin/pihole`](https://github.com/pi-hole/pi-hole/blob/master/pihole) 
 Example Usage   | `pihole status`
 
-Display the running status of Pi-hole subsystems.
+Display the running status of Pi-hole's DNS and blocking services.
 
 ### Enable & Disable
 | | |
@@ -217,7 +217,7 @@ Help Command    | N/A
 Script Location | [`/usr/local/bin/pihole`](https://github.com/pi-hole/pi-hole/blob/master/pihole) 
 Example Usage   | `pihole restartdns`
 
-Restart Pi-hole's DNS server.
+Restart Pi-hole's DNS service.
 
 ### Checkout
 | | |
@@ -226,7 +226,7 @@ Help Command    | `pihole checkout --help`
 Script Location | [`/opt/pihole/piholeCheckout.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/piholeCheckout.sh) 
 Example Usage   | `pihole checkout dev`
 
-Switch Pi-hole subsystems to a different Github branch. An admin can specify repositories (core/web/ftl) as well as branches (master/dev/etc).
+Switch Pi-hole subsystems to a different GitHub branch. An admin can specify repositories (core/web/ftl) as well as branches (master/dev/etc).
 
 ---
 
@@ -248,7 +248,7 @@ Help Command    | pihole -a --help
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
 Example Usage   | `pihole -a -p secretpassword`
 
-Set options for the Web Interface. This script is used to tie in all Web Interface features which aren't already covered by the [Core Script](#core-script).
+Set options for the Web Interface. This script is used to tie in all Web Interface features which are not already covered by the [Core Script](#core-script).
 
 ### Password
 | | |
