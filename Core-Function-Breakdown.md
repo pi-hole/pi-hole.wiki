@@ -9,7 +9,7 @@ Pi-hole makes use of many commands, and here we will break down those required t
 
 ## Pi-hole Core
 
-| Command | Invocation |
+| Feature | Invocation |
  -------------- | --------------
 [Core](#core-script) | `pihole`
 [Whitelisting, Blacklisting and Wildcards](#whitelisting-blacklisting-and-wildcards) | `pihole -w`, `pihole -b`, `pihole -wild` 
@@ -232,7 +232,7 @@ Switch Pi-hole subsystems to a different GitHub branch. An admin can specify rep
 
 ## Pi-hole Web
 
-| Command | Invocation |
+| Feature | Invocation |
  -------------- | --------------
 [Web Script](#Web-script) | `pihole -a`
 [Password](#password) | `pihole -a password` 
@@ -293,4 +293,4 @@ Help Command    | `pihole -a interface --help`
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
 Example Usage   | `pihole -a interface local`
 
-Specify dnsmasq's interface listening behavior, potentially allowing an admin to run an open DNS resolver.
+Specify interface listening behavior for `dnsmasq`, potentially allowing an admin to run an open DNS resolver.
