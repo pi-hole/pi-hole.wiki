@@ -1,4 +1,3 @@
-# Core Function Breakdown
 Pi-hole makes use of many commands, and here we will break down those required to administer the program via the Command Line Interface.
 
 | Index | Invocation |
