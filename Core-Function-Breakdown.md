@@ -102,7 +102,7 @@ Help Command    | pihole -a --help
 Script Location | [`/opt/pihole/webpage.sh`](https://github.com/pi-hole/pi-hole/blob/master/advanced/Scripts/webpage.sh)
 Example Usage   | `pihole -a -p secretpassword`
 
-Detailed information on this is [found here](#admin-script).
+Detailed information on this is [found here](#web-script).
 
 ### Chronometer
 | | |
