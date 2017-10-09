@@ -1,7 +1,7 @@
 NOTE: If you're using php5, change all instances of `php7.0-fpm` to `php5-fpm` and change `/run/php/php7.0-fpm.sock` to `/var/run/php5-fpm.sock`
 
 .  `service lighttpd stop` #stop default lighttpd 
-.  `apt-get -y install nginx php7.0-fpm apache2-utils`  #install necessary packages
+.  `apt-get -y install nginx php7.0-fpm php7.0-zip apache2-utils`  #install necessary packages
 .  `systemctl disable lighttpd`  #disable lighttpd at startup
 .  `systemctl enable php7.0-fpm` #enable php7.0-fpm at startup
 .  `systemctl enable nginx` #enable nginx at startup
