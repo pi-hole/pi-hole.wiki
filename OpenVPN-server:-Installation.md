@@ -11,8 +11,9 @@ It will ask you a few questions before starting the setup:
 1. IPv4 address: Your Pi's IP Address
 
 2. What port do you want OpenVPN listening to?
-      1) UDP (Recommended) 2) TCP
-      It has been shown to be advantageous to use protocol TCP for the VPN
+
+> * UDP - fast **recommended** (unless you experience connection problems)
+> * TCP - reliable
 
 3. DNS to use with the VPN
       Use your PiHole's DNS (Current system resolvers)
