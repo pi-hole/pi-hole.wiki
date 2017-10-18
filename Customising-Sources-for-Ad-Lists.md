@@ -5,7 +5,7 @@
 >![](https://i.imgur.com/YD2k12x.png)
 
 
-By default, when `pihole -g` pulls in lists of domains to block, we combine several lists, which are defined in [`/etc/pihole/adlists.list`](https://github.com/pi-hole/pi-hole/blob/master/adlists.list):
+By default, when `pihole -g` pulls in lists of domains to block, we combine several lists, which are defined in [`/etc/pihole/adlists.list`](https://github.com/pi-hole/pi-hole/blob/master/adlists.default):
 
 ```text
 # The below list amalgamates several lists we used previously.
