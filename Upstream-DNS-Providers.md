@@ -27,6 +27,8 @@ Built-in features include a phishing filter, this is the OpenDNS version the Pi-
 OpenDNS also provides the *OpenDNS FamilyShield (free)* option. The service blocks pornographic content, including our “Pornography,” “Tasteless,” and “Sexuality” categories, in addition to proxies and anonymizers (which can render filtering useless). It also blocks phishing and some malware.
 * 208.67.222.123
 * 208.67.220.123
+* 0000:0000:0000:0000:0000:ffff:d043:de7b (ipv6)
+* 0000:0000:0000:0000:0000:ffff:d043:dc7b (ipv6)
  
 [More information on OpenDNS FamilyShield](https://store.opendns.com/setup/#/familyshield) + [OpenDNS FamilyShield introduction Blog](https://blog.opendns.com/2010/06/23/introducing-familyshield-parental-controls/)
 
