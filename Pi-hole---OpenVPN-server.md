@@ -1,3 +1,5 @@
+>#### This tutorial is tailored for setting up openVPN on a cloud-hosted virtual server (such as DigitalOcean). If you wish to have this working on your home network, you will need to tailor pi-hole to listen on `eth0` (or similar), which we explain in [this section of the tutorial](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Dual-operation:-LAN-&-VPN-at-the-same-time)
+
 This tutorial walks you through the installation of Pi-hole combined with an VPN server for secure access from remote clients. Via this VPN you cannot only access your admin interface remotely, but also use the DNS server and hence the full filtering capabilities of your Pi-hole from everywhere around the globe. Another plus is that your internet traffic will always be fully encrypted, so surfing on an unencrypted WiFi (like on airports or hotels) becomes a significant boost in terms of security.
 
 If you don't want a full-tunnel, we provide a wiki of how to set up your server to *exclusively* route DNS traffic, but nothing else via the VPN.
