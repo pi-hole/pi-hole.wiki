@@ -31,3 +31,7 @@ If you want a recognizable hostname for the Tor DNS in your pihole GUI edit `/et
 ```
 127.0.10.1     tor.dns.local
 ```
+
+# Test whether it works
+
+To see which DNS servers you're using, you can use a DNS Server Leak Test. Some of them don't work with DNS over Tor, [this one](https://www.expressvpn.com/dns-leak-test) does work tho. Relevant is the right column were it says `DNS SERVERS DETECTED`. Those should be random DNS Servers. The left column is advertising and not relevant.
