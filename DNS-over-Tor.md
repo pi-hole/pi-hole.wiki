@@ -42,4 +42,4 @@ To see which DNS servers you're using, you can use a DNS Server Leak Test. Some 
   This port only handles A, AAAA, and PTR requests
   ```
 
-* Don't define other regular Upstream DNS Servers than the Tor if you want to avoid that your pihole makes plaintext DNS requests.
+* Don't define other regular Upstream DNS Servers than the Tor one if you want to avoid that your pihole makes plaintext DNS requests.
