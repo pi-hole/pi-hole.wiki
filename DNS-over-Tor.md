@@ -41,3 +41,5 @@ From the [Tor Manual](https://www.torproject.org/docs/tor-manual.html.en) regard
 ```
 This port only handles A, AAAA, and PTR requests
 ```
+
+Don't define other regular Upstream DNS Servers than the Tor if you want to avoid that your pihole makes plaintext DNS requests.
