@@ -6,7 +6,7 @@ Also keep in mind that your ISP or an Adversary still can collect what Websites 
 
 # Setup
 
-Should work on most recent Debian derivatives (raspbian, Ubuntu).
+Should work on most recent Debian derivatives (raspbian, Ubuntu). Alternatively you can follow a Tor Installation Guide for your Host System.
 
 ```
 sudo apt install tor
