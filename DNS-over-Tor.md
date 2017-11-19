@@ -44,4 +44,4 @@ To see which DNS servers you're using, you can use a DNS Server Leak Test. Some 
 
 * Don't define other regular Upstream DNS Servers than the Tor one if you want to avoid that your pihole makes plaintext DNS requests.
 
-* Since you're constantly using new DNS Servers that are located all over the world it might happen that sometimes hostname resolving is slow or might not work at all for certain domains. In this cases you have to wait some minutes until you switch to another Tor circuit and hence use new DNS servers again. In my tests this rarely happened but YMMV.
+* Since you're constantly using new DNS Servers that are located all over the world it might happen that sometimes hostname resolving is slow or might not work at all for certain domains. In this cases you have to wait some minutes until you switch to another Tor circuit and hence use new DNS servers again. Since switching to DNS over Tor this happened rarely for me but YMMV.
