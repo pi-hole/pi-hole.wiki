@@ -46,4 +46,6 @@ To see which DNS servers you're using, you can use a DNS Server Leak Test. Some 
 
 * You're constantly using new DNS Servers that are located all over the world, so it might happen that sometimes hostname resolving is slow or might not work at all for certain domains. In this cases you have to wait some minutes until you switch to another Tor circuit or configure Tor to accept control connections and send a command that tells Tor to [switch circuits immediately](https://superuser.com/a/139018). Since I've been using DNS over Tor this was rarely necessary for me but YMMV.
 
+* DNS over Tor supports IPv6 - just make sure you configured your pihole to support IPv6 and it should work out of the box. To check whether IPv6 is resolved correctly you can run `dig example.com aaaa` (Linux) or `nslookup -q=aaaa example.com` on your client.
+
 * If you got spare resources consider [running a Tor Relay](https://www.torproject.org/docs/tor-doc-relay.html.en) (or [Exit](https://blog.torproject.org/tips-running-exit-node)) Node to contribute back to the Tor Network. The default installation doesn't do either of these.
