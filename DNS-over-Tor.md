@@ -68,6 +68,15 @@ To see which DNS servers you're using, you can use a DNS Server Leak Test. Some 
 
 * A lot of the Exit Nodes configure their DNS Server to support DNSSEC. You can [test here](https://dnssec.vs.uni-due.de/) whether DNSSEC is enabled for your current DNS Servers.
 
+  If you want to test again by refreshing the site, please be aware of the notes on the site:
+  ```
+  To re-run the above test, you also need to:
+
+    Flush the DNS cache of your OS (Windows: ipconfig /flushdns)
+    Restart browser or clear browser cache
+  ```
+  Flushing Browser/DNS Cache here means restarting pihole (DNS Server), restarting the browser and ideally opening the site in private/incognito mode.
+
 ## Contribute to the Tor project
 
 * If you got spare resources consider [running a Tor Relay](https://www.torproject.org/docs/tor-doc-relay.html.en) (or [Exit](https://blog.torproject.org/tips-running-exit-node)) Node to contribute back to the Tor Network. The default installation doesn't do either of these. And/Or consider [donating](https://donate.torproject.org).
