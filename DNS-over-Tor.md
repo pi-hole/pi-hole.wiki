@@ -66,7 +66,7 @@ To see which DNS servers you're using, you can use a DNS Server Leak Test. Some 
 
 ## DNSSEC
 
-A lot of the Exit Nodes configure their DNS Server to support DNSSEC. You can [test here](https://dnssec.vs.uni-due.de/) whether DNSSEC is enabled for your current DNS Servers.
+* A lot of the Exit Nodes configure their DNS Server to support DNSSEC. You can [test here](https://dnssec.vs.uni-due.de/) whether DNSSEC is enabled for your current DNS Servers.
 
 ## Contribute to the Tor project
 
