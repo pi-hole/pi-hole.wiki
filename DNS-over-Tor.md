@@ -76,6 +76,10 @@ If you use a Proxy Add-on/Extension you can also e.g. route everything per defau
 ## Access .onion addresses
 If you want to access .onion addresses with this kind of setup you have to activate [Transparent Access to Tor Hidden Services](https://www.grepular.com/Transparent_Access_to_Tor_Hidden_Services) on the pihole host.
 
+
+***
+
+
 # Notes
 
 ## General
