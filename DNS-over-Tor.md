@@ -79,11 +79,34 @@ If you want to access .onion addresses with this kind of setup you have to activ
 
 * Don't define other regular Upstream DNS Servers than the Tor one if you want to avoid that your pihole makes plaintext DNS requests.
 
-## Performance
+## Performance, Reliability and Timeouts
 
 * You're constantly using new DNS Servers that are located all over the world, so it might happen that sometimes hostname resolving is slow or might not work at all for certain domains. In this cases you have to wait some minutes until you switch to another Tor circuit or configure Tor to accept control connections and send a command that tells Tor to [switch circuits immediately](https://superuser.com/a/139018). Since I've been using DNS over Tor this was rarely necessary for me but YMMV.
 
   You could set `ExitNodes` in your torrc to a specific set of Exit nodes that are reliable for you or use only Exit nodes in a [specific country](http://www.b3rn3d.com/blog/2014/03/05/tor-country-codes/) (on Debian derivatives you need to have the `tor-geoipdb` package installed for that to work) and thus avoid problems with DNS lookups to some extend. But keep in mind that this approach increases the correlation attack vulnerability if you only have a small amount of `ExitNodes` set or your selected country/s has/have few Exit nodes. If your goal is only to slightly increase security and maintain performance and reliability, this approach might be for you. It is not recommended.
+
+### Ok, but please just tell me how to avoid timeouts
+
+* So you've read about [Performance, Reliability and Timeouts](#performance-reliability-and-timeouts) and just want a quick solution. Not recommended, but here you go:
+
+  Navigate to [atlas.torproject.org Top Relays](https://atlas.torproject.org/#toprelays). Click on two Relays out of the list that are in your country or in a country near you. Make sure the relay has Port `53` in his `IPv4 Exit Policy Summary` (and/or `IPv6 Exit Policy Summary` if you want to resolve IPv6 AAAA queries). As root copy the `Fingerprint` (Top Right under Relay Details) of those two Relays to the end of your `/etc/tor/torrc` file on the pihole host in the following format:
+
+  ```
+  ExitNodes Fingerprint1,Fingerprint2
+  StrictNodes 1
+  ```
+
+  Save the changes.
+
+  Restart Tor
+  ```
+  sudo service tor restart
+  ```
+
+  If DNS requests stop resolving at all, you might need to repeat this procedure because the Relays you chosen might've went down.
+
+  **Note:** Using this approach you put strain on single Tor Relays. It's not nice and not recommended.
+
 
 ## IPv6
 
