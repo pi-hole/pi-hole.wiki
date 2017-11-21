@@ -52,7 +52,7 @@ Edit `/etc/tor/torrc` on your pihole as root, include the following line at the 
 SocksPort 0.0.0.0:9050
 ```
 
-**Note:** Make sure only your LAN devices can access your pihole on port 9050.
+**Note:** Only your LAN devices should be able to access your pihole on port 9050.
 
 Restart Tor
 ```
