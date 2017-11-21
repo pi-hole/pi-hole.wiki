@@ -41,6 +41,10 @@ sudo pihole restartdns
 
 To see which DNS servers you're using, you can use a DNS Server Leak Test. Some of them don't work with DNS over Tor, [this one](https://dns-leak.com/) does work tho. It should show random DNS Servers. Tor rotates the circuit approximately every 10minutes in default configuration - so it might take 10minutes for you to see a new set of random DNS servers in the Leak Test.
 
+
+***
+
+
 # Route Browser Traffic over Tor
 
 To enhance your privacy you might want to route all or part of your Browser Traffic over Tor.
