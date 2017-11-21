@@ -46,6 +46,19 @@ To see which DNS servers you're using, you can use a DNS Server Leak Test. Some 
 ## Tor Browser
 The easiest and most reliable solution would be to use the [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en). Though that won't use your pihole DNS Server out of the box. You can however disable `Proxy DNS when using SOCKS v5` in Tor Browsers Preferences -> Advanced -> Network -> Settings and [make sure](#test-whether-it-works) to point your system to use pihole with DNS over Tor activated.
 
+## Your Browser
+Edit `/etc/tor/torrc` on your pihole as root, include the following line at the end and save the changes
+```
+SocksPort 0.0.0.0:9050
+```
+
+Restart Tor
+```
+sudo service tor restart
+```
+
+Point your browser to use your pihole IP or Hostname (e.g. `pi.hole`) and `Port 9050` as Socks5 Proxy. Do not enable `Proxy DNS when using SOCKS v5` and [make sure](#test-whether-it-works) to point your system to use pihole with DNS over Tor activated
+
 ## Access .onion addresses
 If you want to access .onion addresses with this kind of setup you have to activate [Transparent Access to Tor Hidden Services](https://www.grepular.com/Transparent_Access_to_Tor_Hidden_Services) on the pihole host.
 
