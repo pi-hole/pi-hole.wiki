@@ -105,7 +105,7 @@ If you want to access .onion addresses with this kind of setup you have to activ
 
   If DNS requests stop resolving at all, you might need to repeat this procedure because the Relays you chosen might've went down.
 
-  **Note:** Using this approach you put strain on single Tor Relays and increase your security vulnerability. It's not nice and not recommended.
+  **Note:** Using this approach you put strain on single Tor Relays and increase your security vulnerability. It's not nice and not recommended. Also be aware that this change also affects which Exit Nodes are used if you [Route Your Browser Traffic](#your-browser) over the pihole host Tor SocksPort.
 
 
 ## IPv6
