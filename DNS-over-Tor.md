@@ -23,16 +23,18 @@ Restart Tor
 sudo service tor restart
 ```
 
-Change your pihole upstream DNS server to use `127.0.10.1` in the pihole WebGUI (Settings) under "Upstream DNS Servers" and click "Save". **Note:** It's currently not possible to change the Upstream DNS Server directly in the `/etc/pihole/setupVars.conf` file, the pihole DNS Server won't pick up the change.
+Change your pihole upstream DNS server to use `127.0.10.1` in the pihole WebGUI (Settings) under "Upstream DNS Servers" and click "Save".
 
-If you want a recognizable hostname for the Tor DNS in your pihole GUI edit `/etc/hosts` as root, include the following line at the end and save the changes
+**Note:** It's currently not possible to change the Upstream DNS Server directly in the `/etc/pihole/setupVars.conf` file, the pihole DNS Server won't pick up the change.
+
+If you want a recognizable hostname for the Tor DNS in your pihole GUI statistics, edit `/etc/hosts` as root, include the following line at the end and save the changes
 ```
 127.0.10.1     tor.dns.local
 ```
 
 Restart pihole DNS Server for the `/etc/hosts` changes to take effect
 ```
-sudo pihole dnsrestart
+sudo pihole restartdns
 ```
 
 ## Test whether it works
