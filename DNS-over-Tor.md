@@ -103,7 +103,7 @@ If you want to access .onion addresses with this kind of setup you have to activ
 
 * So you've read about [Performance, Reliability and Timeouts](#performance-reliability-and-timeouts) and just want a quick solution. Not recommended, but here you go:
 
-  Navigate to [atlas.torproject.org Top Relays](https://atlas.torproject.org/#toprelays). Click on two Relays out of the list. Make sure the relay has Port `53` in his `IPv4 Exit Policy Summary` (and/or `IPv6 Exit Policy Summary` if you want to resolve IPv6 AAAA queries). As root copy the `Fingerprint` (Top Right under Relay Details) of those two Relays to the end of your `/etc/tor/torrc` file on the pihole host in the following format:
+  Navigate to [atlas.torproject.org Top Relays](https://atlas.torproject.org/#toprelays). Click on two Relays out of the list. Make sure the relay allows Port `53` in his `IPv4 Exit Policy Summary` (and/or `IPv6 Exit Policy Summary` if you want to resolve IPv6 AAAA queries). As root copy the `Fingerprint` (Top Right under Relay Details) of those two Relays to the end of your `/etc/tor/torrc` file on the pihole host in the following format:
 
   ```
   ExitNodes Fingerprint1,Fingerprint2
