@@ -43,6 +43,8 @@ To see which DNS servers you're using, you can use a DNS Server Leak Test. Some 
 
 # Route Browser Traffic over Tor
 
+To enhance your privacy you might want to route all or part of your Browser Traffic over Tor.
+
 ## Tor Browser
 The easiest and most reliable solution would be to use the [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en). Though that won't use your pihole DNS Server out of the box. You can however disable `Proxy DNS when using SOCKS v5` in Tor Browsers Preferences -> Advanced -> Network -> Settings and [make sure](#make-sure-it-works) to point your system to use pihole with DNS over Tor activated.
 
