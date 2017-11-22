@@ -103,7 +103,30 @@ If you want to access .onion addresses with this kind of setup you have to activ
 
 * So you've read about [Performance, Reliability and Timeouts](#performance-reliability-and-timeouts) and just want a quick solution. Not recommended, but here you go:
 
-  Navigate to [atlas.torproject.org Top Relays](https://atlas.torproject.org/#toprelays). Click on two Relays out of the list. Make sure the relay allows Port `53` in his `IPv4 Exit Policy Summary` (and/or `IPv6 Exit Policy Summary` if you want to resolve IPv6 AAAA queries). As root copy the `Fingerprint` (Top Right under Relay Details) of those two Relays to the end of your `/etc/tor/torrc` file on the pihole host in the following format:
+#### Solution 1 - Only use Exit Nodes from specific countries
+
+* Install the necessary geoip db for Tor to use, on Debian derivatives (raspbia, Ubuntu) that means
+  ```
+  sudo apt install tor-geoipdb
+  ```
+  Pick the Country Codes you want to use as ExitNodes from the "List of country codes for Tor" list on [this page](http://www.b3rn3d.com/blog/2014/03/05/tor-country-codes/).
+
+  Edit `/etc/tor/torrc` as root and, add the following lines to the end and replace `CountryCodeN` with the country code you've chosen (you can also use only one country code, in this case it would be just on `{CountryCode1}` without a comma).
+  ```
+  ExitNodes {CountryCode1},{CountryCode2},{CountryCode3}
+  ```
+  Save the changes.
+
+  Restart Tor
+  ```
+  sudo service tor restart
+  ```
+
+  **Note:** Using this approach you put strain on Tor Relays in the selected countries only and increase your security vulnerability. It's not nice and not recommended. Also be aware that this change also affects which Exit Nodes are used if you [Route Your Browser Traffic](#your-browser) over the pihole host Tor SocksPort.
+
+#### Solution 2 - Only use specific Exit Nodes
+
+* Navigate to [atlas.torproject.org Top Relays](https://atlas.torproject.org/#toprelays). Click on two Relays out of the list. Make sure the relay allows Port `53` in his `IPv4 Exit Policy Summary` (and/or `IPv6 Exit Policy Summary` if you want to resolve IPv6 AAAA queries). As root copy the `Fingerprint` (Top Right under Relay Details) of those two Relays to the end of your `/etc/tor/torrc` file on the pihole host in the following format:
 
   ```
   ExitNodes Fingerprint1,Fingerprint2
