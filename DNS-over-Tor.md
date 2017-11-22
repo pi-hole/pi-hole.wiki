@@ -99,7 +99,7 @@ If you want to access .onion addresses with this kind of setup you have to activ
   This port only handles A, AAAA, and PTR requests
   ```
 
-## Bad Relay, Phishing, Scam
+## Bad Relays, Phishing, Scam
 
 * Anyone can run a Tor Relay as Exit Node on the Tor Network. This means that an Exit Node owner could fake the answer to a DNS request and redirect you to a malicious website/IP - Tor refers to that as [Bad Relay](https://trac.torproject.org/projects/tor/wiki/doc/ReportingBadRelays). If you're in a recent Browser and only visit encrypted (HTTPS) sites, that isn't too bad, since the Browser would warn you with an invalid certificate warning (unless someone would hack a [Certificate authority](https://en.wikipedia.org/wiki/Certificate_authority) or get a CA to issue a certificate without validation - which is both [highly unlikely](https://www.reddit.com/r/TOR/comments/5b416x/malicious_tor_exit_node_can_provide_fakephishing/d9lskni/)). But other apps on your network that resolve DNS queries via DNS over Tor might either communicate unencrypted or don't validate certificates properly. Such apps could get malicious data injected and/or phish your data without your knowledge.
 
