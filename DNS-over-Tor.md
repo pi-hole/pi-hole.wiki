@@ -110,7 +110,7 @@ If you want to access .onion addresses with this kind of setup you have to activ
   To lower the chances of Bad Exit Nodes you could [restrict `ExitNodes`](#solution-2---only-use-specific-exit-nodes) to trusted ones. This would basically be the same as e.g. trusting specific [DNSCrypt resolvers](#alternatives). They might be good, they might be bad, you can't know for sure (unless the DNS answers are [DNSSEC](#dnssec) signed - but that's most likely not the case for the kinds of app that might get affected by this).
 
   So in the end it boils down to:
-  * Encrypt your DNS traffic so your ISP can't sniff it (but still is able to sniff what Websites/IPs you visit unless you route that traffic also over Tor) for the price to maybe get a Bad Exit Node phishing data from an insecure app  
+  * Encrypt your DNS traffic using Tor so your ISP can't sniff it (but still is able to sniff what Websites/IPs you visit unless you route that traffic also over Tor) for the price to maybe get a Bad Exit Node phishing data from an insecure app  
   or
   * Use [DNSCrypt](#alternatives) so your ISP can't sniff DNS traffic, but accept that the DNSCrypt resolver you've chosen might store your DNS queries together with your IP and could also turn out to spoof DNS queries. I guess you would call that a Bad DNSCrypt resolver then.  
   or
