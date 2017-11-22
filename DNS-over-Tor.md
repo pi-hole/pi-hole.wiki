@@ -145,6 +145,8 @@ If you want to access .onion addresses with this kind of setup you have to activ
   **Note:** Using this approach you put strain on single Tor Relays and increase your security vulnerability. It's not nice and not recommended. Also be aware that this change also affects which Exit Nodes are used if you [Route Your Browser Traffic](#your-browser) over the pihole host Tor SocksPort.
 
 
+**Hint:** You can combine both Solutions and have country codes and fingerprints as `ExitNodes`.
+
 ## IPv6
 
 * DNS over Tor only partially supports IPv6 as of now. This is only a problem if your Router or your ISP don't support IPv4 or you want only IPv6 traffic for another reason - if you have both IPv4 and IPv6 available and you don't plan to visit a IPv6 only service, this is no problem at all.  
