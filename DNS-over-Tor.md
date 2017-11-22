@@ -118,7 +118,7 @@ If you want to access .onion addresses with this kind of setup you have to activ
   or
   * Use your ISP DNS server. In this case your ISP gets your DNS traffic for free. On top of that the ISP could also fake answers to DNS queries. Bad ISP DNS Server.  
 
-So the bottom line is that you have to weigh up who you trust the most and which risks you are willing to take.
+  The bottom line is that you have to weigh up who you trust the most and which risks you are willing to take.
 
 
 ## Performance, Reliability and Timeouts
