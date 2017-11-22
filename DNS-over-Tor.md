@@ -115,6 +115,10 @@ If you want to access .onion addresses with this kind of setup you have to activ
   * Use [DNSCrypt](#alternatives) so your ISP can't sniff DNS traffic, but accept that the DNSCrypt resolver you've chosen might store your DNS queries together with your IP and could also turn out to spoof DNS queries. I guess you would call that a Bad DNSCrypt resolver then.  
   or
   * Use an unencrypted alternative DNS server (there are a lot of lists out there). In this case your ISP still can sniff your DNS traffic *and* the alternative DNS server can store your DNS queries together with your IP. On top of that it could also spoof DNS queries. That's a Bad Alternative DNS Server then.  
+  or
+  * Use your ISP DNS server. In this case your ISP gets your DNS traffic for free. On top of that the ISP could also spoof DNS queries. Say hello to a Bad ISP DNS Server.  
+
+So the bottom line is that you have to weigh up who you trust the most and which risks you are willing to take into account.
 
 
 ## Performance, Reliability and Timeouts
