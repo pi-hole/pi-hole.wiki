@@ -138,7 +138,7 @@ If you want to access .onion addresses with this kind of setup you have to activ
 
 #### Solution 1 - Only use Exit Nodes from specific countries
 
-* Install the necessary geoip db for Tor to use, on Debian derivatives (raspbia, Ubuntu) that means
+* Install the necessary geoip db for Tor to use, on Debian derivatives (raspbian, Ubuntu) that means
   ```
   sudo apt install tor-geoipdb
   ```
@@ -147,6 +147,7 @@ If you want to access .onion addresses with this kind of setup you have to activ
   Edit `/etc/tor/torrc` as root and, add the following lines to the end and replace `CountryCodeN` (keep the `{` and `}`) with the country code you've chosen (you can also use only one country code, in this case it would be just on `{CountryCode1}` without a comma).
   ```
   ExitNodes {CountryCode1},{CountryCode2},{CountryCode3}
+  StrictNodes 1
   ```
   Save the changes.
 
