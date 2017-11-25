@@ -30,3 +30,7 @@ Depending on your operating system, one of these commands should work to restart
 systemctl restart openvpn
 service openvpn restart
 ```
+
+***
+
+Next, [configure your client devices](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Connect-from-a-client) to use the VPN.
