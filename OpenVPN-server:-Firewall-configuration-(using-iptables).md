@@ -160,3 +160,6 @@ Similarly, you can restore these rules:
 iptables-restore < /etc/pihole/rules.v4
 ip6tables-restore < /etc/pihole/rules.v4
 ```
+---
+## Next steps
+[(optional) Route only DNS via the VPN](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Only-route-DNS-via-VPN)
