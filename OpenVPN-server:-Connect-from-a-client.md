@@ -1,16 +1,62 @@
-Full article: https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server
+## Create a client config file (`.ovpn`)
 
-**See bottom of this page for how to generate additional client certificates**
+Now that the server is configured, you'll want to connect some clients so you can make use of your Pi-hole wherever you are.  Doing so requires the use of a certificate.  You generate these and the resulting `.ovpn` file by running the installer and choosing `1) Add a new user` for each client that will connect to the VPN.  
 
-### Connect from a client
-There are various tutorials available for all operating systems for how to connect to an OpenVPN server. 
+You can repeat this process for as many clients as you need.  In this example, we'll "Add a new user" by naming the `.ovpn` file the same as the client's hostname but you may want to adopt your own naming strategy.
 
-### Android
+Run the OpenVPN installer again
 
-See special page [here](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Connect-from-a-client-(Android)).
+```
+./openvpn-install.sh
+```
+
+Choose `1) Add a new user` and enter a client name
+```
+Looks like OpenVPN is already installed
+
+What do you want to do?
+   1) Add a new user
+   2) Revoke an existing user
+   3) Remove OpenVPN
+   4) Exit
+Select an option [1-4]: 1
+
+Tell me a name for the client certificate
+Please, use one word only, no special characters
+Client name: iphone7
+```
+
+This will generate a `.ovpn` file, which needs to be copied to your client machine (often times using the OpenVPN app).  This process also generates a few other files found in `/etc/openvpn/easy-rsa/pki/`, which make public key authentication possible; you only need to worry about the `.ovpn` file, though.
+
+## Connect a client using the `.ovpn` file
+
+The OpenVPN documentation has some decent [guides on connecting desktop clients for Mac, Windows, and Linux](https://openvpn.net/index.php/access-server/docs/admin-guides-sp-859543150/howto-connect-client-configuration.html), so we'll instead explain how to connect a mobile device, since that provides the most usefulness in today's world--**connecting to your ad-blocking VPN via a mobile device**.  We'll go through two examples:
+
+1. connect an iPhone using the OpenVPN Connect mobile app (see [here](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Connect-from-a-client-(Android)) for Android)
+2. connect a Linux machine
+
+### iOS
+First make sure the OpenVPN connect app is installed on your phone or mobile device.
+
+Import the `.ovpn` file into iOS.  There are several ways to do this, but be careful about transferring it over an insecure medium.
+
+1. Airdrop the file from another device
+2. Store the file in a cloud app and open it ion your device
+3. Message the file to yourself (not recommended)
+4. Email the file to yourself (not recommended)
+
+>**WARNING** Anyone who gets his hands on this configuration/certificate file can obtain full access to your VPN. Make sure that you use only trusted paths for transferring the file (e.g. never send it via an un-encrypted channel, e.g. email or FTP). Best strategy is to use an USB thumb drive to avoid any network transport at all (when possible). Make sure to delete the certificate on the USB drive afterwards.
+
+>**NOTICE** If one of your certificates has been compromised, remove it using option 2 when you run the installer and generate a new certificate. This will effectively lock out anyone who might have gotten access to the certificate.
+
+Once you get it on your device, you can open the file in the OpenVPN app.  
+
+Click the green plus to add the profile to your phone.
+
+You can connect from within the app or you can connect from the Settings app once you grant it access to do so.
 
 ### Linux
-I'll demonstrate the procedure here for Ubuntu Linux (which trivially extends to Linux Mint, etc.)
+We'll demonstrate the procedure here for Ubuntu Linux (which trivially extends to Linux Mint, etc.)
 
 1. Install the necessary network-manager plugins
 ```
@@ -43,44 +89,5 @@ Your whole network traffic will now securely be transferred to your Pi-hole.
 You will have to install additional software. See https://openvpn.net/index.php/open-source/downloads.html
 
 ---
-
-### Optional: Add more client certificates
-
-You have to generate an individual certificate for each client. This can be done very conveniently like shown below:
-<pre>
-<b>sudo bash openvpn-install.sh</b>
-
-Looks like OpenVPN is already installed
-
-What do you want to do?
-   <b>1) Add a new user</b>
-   2) Revoke an existing user
-   3) Remove OpenVPN
-   4) Exit
-Select an option [1-4]: <b>1</b>
-
-Tell me a name for the client certificate
-Please, use one word only, no special characters
-Client name: thinkpad2
-Generating a 2048 bit RSA private key
-.......................+++
-....+++
-writing new private key to '/etc/openvpn/easy-rsa/pki/private/thinkpad2.key.kHwbBkvK9b'
------
-Using configuration from /etc/openvpn/easy-rsa/openssl-1.0.cnf
-Check that the request matches the signature
-Signature ok
-The Subject's Distinguished Name is as follows
-commonName            :ASN.1 12:'thinkpad2'
-Certificate is to be certified until Feb 28 10:24:26 2027 GMT (3650 days)
-
-Write out database with 1 new entries
-Data Base Updated
-
-<b>Client thinkpad2 added, configuration is available at /root/thinkpad2.ovpn</b>
-</pre>
-Copy the file `/root/thinkpad2.ovpn` to your new client.
-
-**WARNING** Anyone who gets his hands on this configuration/certificate file can obtain full access to your VPN. Make sure that you use only trusted paths for transferring the file (e.g. *never* send it via an un-encrypted channel, e.g. email or FTP). Best strategy is to use an USB thumbdrive to avoid any network transport at all. Make sure to delete the certificate on the USB drive afterwards.
-
-**NOTICE** If one of your certificates has been compromised, remove it using option `2` (see above) and generate a new certificate. This will effectively lock out anyone who might have gotten access to the certificate.
+## Next Steps
+[(optional) Secure the server with firewall rules (iptables)](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Firewall-configuration-(using-iptables))
