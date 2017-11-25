@@ -32,5 +32,6 @@ service openvpn restart
 ```
 
 ***
+### Next Steps
 
 Next, [configure your client devices](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Connect-from-a-client) to use the VPN.
