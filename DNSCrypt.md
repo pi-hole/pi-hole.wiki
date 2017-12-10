@@ -252,10 +252,10 @@ After starting the services manually or rebooting the services should now look a
 
 `sudo nano /etc/pihole/setupVars.conf`
 
-and comment out the piholeDNS1 and piholeDNS2 lines
+and comment out the PIHOLE_DNS1 and PIHOLE_DNS2 lines
 
-    #piholeDNS1=...
-    #piholeDNS2=...
+    #PIHOLE_DNS1=...
+    #PIHOLE_DNS2=...
 
 
 `sudo nano /etc/dnsmasq.d/01-pihole.conf`
