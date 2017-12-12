@@ -292,7 +292,7 @@ Run nslookup pi-hole.net to check your Pi-hole is using 127.0.0.1#53 as it's DNS
 
 **Additional step: Update dnscrypt-resolvers.csv regulary**
 
-In case the server certificate get's updated it's important to have an up to date copy of the dnscrypt-resolvers.csv from [github.com](https://github.com/jedisct1/dnscrypt-proxy/blob/master/dnscrypt-resolvers.csv).
+In case the server certificate get's updated it's important to have an up to date copy of the dnscrypt-resolvers.csv from [github.com](https://raw.githubusercontent.com/jedisct1/dnscrypt-resolvers/master/v1/dnscrypt-resolvers.csv).
 
 To automate this process you can write a simple shell script:
 
@@ -310,7 +310,7 @@ To automate this process you can write a simple shell script:
 
     # get the latest copy from github
     cd /tmp
-    wget -O "dnscrypt-resolvers-$NOW.csv" https://raw.githubusercontent.com/jedisct1/dnscrypt-proxy/master/dnscrypt-resolvers.csv
+    wget -O "dnscrypt-resolvers-$NOW.csv" https://raw.githubusercontent.com/jedisct1/dnscrypt-resolvers/master/v1/dnscrypt-resolvers.csv
      
      ### If code block to avoid null resolvers file ###
      if [ -s "dnscrypt-resolvers-$NOW.csv" ]; then
