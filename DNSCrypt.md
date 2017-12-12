@@ -43,7 +43,7 @@ The following 2 files are now located in the dnscrypt-proxy-[version] folder:
 
 This eases the creation of the service because now systemd takes care of creating the sockets, which avoids long shutdown times if a wrong pid was set etc (see [DNSCrypt-Proxy using systemd](https://github.com/jedisct1/dnscrypt-proxy/blob/master/README.markdown#running-dnscrypt-proxy-using-systemd))
 
-First take a look at the [DNSCrypt public resolver list](https://github.com/jedisct1/dnscrypt-proxy/blob/master/dnscrypt-resolvers.csv) and select which resolvers you want to use. (Nearby Location, No Logging etc.)
+First take a look at the [DNSCrypt public resolver list](https://github.com/jedisct1/dnscrypt-resolvers/blob/master/v1/dnscrypt-resolvers.csv) and select which resolvers you want to use. (Nearby Location, No Logging etc.)
 
 In this example I will be using the [DNSCrypt.eu](https://dnscrypt.eu) servers, but feel free to use any servers that suite best for you.
  - dnscrypt.eu-dk
