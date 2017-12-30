@@ -28,6 +28,6 @@ Git even has a `-s` command line option to append this automatically to your com
 If you have authored a commit that is missing the `Signed-off by` line, you can amend your commits
 and push them to GitHub
 
-`git commit --amend --signoff`
+`$ git commit --amend --signoff`
 
 ![DCO Failed PR](https://cloud.githubusercontent.com/assets/173/24482273/a35dc23e-14b5-11e7-9371-fd241873e2c3.png)
