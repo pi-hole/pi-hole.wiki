@@ -21,9 +21,13 @@ This is my commit message
 
 Signed-off-by: Random J Developer <random@developer.example.org>
 ```
+[[How To Signoff]] 
+
 Git even has a `-s` command line option to append this automatically to your commit message:
 
 `$ git commit -s -m 'This is my commit message'`
+
+[[How to amend a Signoff]]
 
 If you have authored a commit that is missing the `Signed-off by` line, you can amend your commits
 and push them to GitHub
