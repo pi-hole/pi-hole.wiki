@@ -18,7 +18,7 @@ Please note, I take no responsibility for any breakage or corruption of your Pi-
 
     mkdir -p dnsproxy
     cd dnsproxy
-    wget https://download.dnscrypt.org/dnscrypt-proxy/LATEST.tar.bz2
+    wget https://launchpad.net/ubuntu/+archive/primary/+files/dnscrypt-proxy_1.9.5.orig.tar.gz
     tar -xf LATEST.tar.bz2
     cd dnscrypt-proxy[tab completion]
     sudo ldconfig
