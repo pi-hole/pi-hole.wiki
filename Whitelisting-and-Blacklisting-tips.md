@@ -18,18 +18,18 @@ The Spotify app for iOS will stop functioning unless it's web service counterpar
 
     pihole -w spclient.wg.spotify.com
 
-##Jackbox.TV##
+## Jackbox.TV
 Jackbox.tv will not load unless you whitelist google-analytics
     
     pihole -w www.google-analytics.com
     pihole -w ssl.google-analytics.com
 
-##Xbox One/Windows 10 Store Downloads##
+## Xbox One/Windows 10 Store Downloads
 
     pihole -w dl.delivery.mp.microsoft.com
     pihole -w geo-prod.do.dsp.mp.microsoft.com
 
-##Twitter##
+## Twitter
 Following links in tweets stops working as it redirects through this domain.
 
     pihole -w analytics.twitter.com
