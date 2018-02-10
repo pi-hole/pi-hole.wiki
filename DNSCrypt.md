@@ -1,6 +1,12 @@
-## DNSCrypt on Pi-hole
+## dnscrypt-proxy 2 on Pi-hole
 
-Follow these steps to install and enable DNSCrypt on your Pi-hole installation. Read more about DNSCrypt here: [DNSCrypt](https://dnscrypt.org).
+**Important:** dnscrypt-proxy 1.x has reached EOL. It is not maintained any more, and won't get any new features nor security patches. The old list of resolvers is not updated any more. As of 2018, everybody should use dnscrypt-proxy 2.x.
+
+Updated instructions: [Installing dnscrypt-proxy 2.0 on Pi-hole](https://github.com/pi-hole/pi-hole/wiki/DNSCrypt-2.0)
+
+## dnscrypt-proxy 1.x on Pi-hole (original instructions for version 1)
+
+Follow these steps to install and enable DNSCrypt on your Pi-hole installation. Read more about DNSCrypt here: [DNSCrypt](https://dnscrypt.info).
 
 Please note that your Pi-hole will stop working during the installation so keep that in mind if there are other users on your network using the Pi-hole.
 
