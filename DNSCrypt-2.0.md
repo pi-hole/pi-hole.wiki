@@ -24,6 +24,7 @@ You can see dnscrypt-proxy 2.0 installation instructions on the [wiki](https://g
 **Warning** I did not set `dnscrypt-proxy` to run as non-root user yet.
 
 There are instructions on the [wiki](https://github.com/jedisct1/dnscrypt-proxy/wiki/installation#running-it-as-a-non-root-user-on-linux)
+* `sudo setcap cap_net_bind_service=+pe dnscrypt-proxy`
 
 Also see the [wiki](https://github.com/jedisct1/dnscrypt-proxy/wiki/DNS-server-sources) for details on DNS server sources.
 
