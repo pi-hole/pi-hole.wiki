@@ -1,3 +1,5 @@
+Note: This is a community provided and edited document. These instructions are not monitored by the Pi-hole development team.
+
 ## dnscrypt-proxy 2 on Pi-hole
 
 **Important:** dnscrypt-proxy 1.x has reached EOL. It is not maintained any more, and won't get any new features nor security patches. The old list of resolvers is not updated any more. As of 2018, everybody should use dnscrypt-proxy 2.x.
