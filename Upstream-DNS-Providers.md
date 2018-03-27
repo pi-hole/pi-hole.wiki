@@ -68,7 +68,7 @@ SecureDNS references a real-time block list (RBL) of harmful websites (i.e. phis
 [More information on Comodo Secure DNS](https://www.comodo.com/secure-dns/)
 
 ### DNS.WATCH
-DNS.WATCH offers "Fast, free and uncensored" DNS resolution.
+DNS.WATCH offers Fast, free and uncensored DNS resolution.
 * 84.200.69.80
 * 84.200.70.40
 * 2001:1608:10:25::1c04:b12f (ipv6)
@@ -80,6 +80,7 @@ DNS.WATCH offers "Fast, free and uncensored" DNS resolution.
 Quad9 is a free, recursive, anycast DNS platform that provides end users robust security protections, high-performance, and privacy.
 * 9.9.9.9
 * 149.112.112.112
+* 2620:fe::fe (ipv6)
 
 [More information on Quad9](https://www.quad9.net/about/)
 
