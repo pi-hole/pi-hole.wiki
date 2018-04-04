@@ -34,7 +34,7 @@ https://hosts-file.net/ad_servers.txt
 
 ### How To Parse A List To Get Just The Domain
 
-Image you found a list you want to use, but it is formatted with a bunch of extra characters:
+Imagine you found a list you want to use, but it is formatted with a bunch of extra characters:
 
 ```
 ||unlimited-hacks.net^
