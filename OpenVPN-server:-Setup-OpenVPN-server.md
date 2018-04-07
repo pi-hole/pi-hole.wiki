@@ -2,8 +2,13 @@
 
 First, find the IP of your `tun0` interface:
 
+On jessie
 ```
 ifconfig tun0 | grep 'inet addr'
+```
+On Stretch
+```
+ip a
 ```
 
 Edit the OpenVPN config file:
