@@ -50,7 +50,7 @@ For example (fixing Cloudflare's 4/1 service):
 `PIHOLE_DNS1=1.0.0.1`
 `server=1.0.0.1`
 
-This allows Pi-Hole to bypass "AT&T's block on the 1.1.1.1 IP"https://blog.cloudflare.com/fixing-reachability-to-1-1-1-1-globally/ address and use Cloudflare's 4/1 service to properly authenticate requests.
+This allows Pi-Hole to bypass [AT&T's block on the 1.1.1.1 IP](https://blog.cloudflare.com/fixing-reachability-to-1-1-1-1-globally/) address and use Cloudflare's 4/1 service to properly authenticate requests.
 
 ## Test DNSCrypt
 
