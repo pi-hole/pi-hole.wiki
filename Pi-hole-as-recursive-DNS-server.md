@@ -69,9 +69,11 @@ server:
     verbosity: 1
     port: 5353
     do-ip4: yes
-    #do-ip6: yes
     do-udp: yes
     do-tcp: yes
+
+    # May be set to yes if you have IPv6 connectivity
+    do-ip6: no
 
     # Use this only when you downloaded the list of primary root servers!
     root-hints: "/var/lib/unbound/root.hints"
