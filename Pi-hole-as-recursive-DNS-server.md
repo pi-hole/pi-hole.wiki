@@ -69,7 +69,7 @@ server:
     verbosity: 1
     port: 5353
     do-ip4: yes
-    do-ip6: yes
+    #do-ip6: yes
     do-udp: yes
     do-tcp: yes
 
