@@ -1,3 +1,5 @@
+[Set up recursive DNS server using Pi-hole](https://github.com/pi-hole/pi-hole/wiki/Pi-hole-as-recursive-DNS-server)
+
 ## [Pi-hole + OpenVPN server](https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server)
 1. [Install OpenVPN + Pi-hole](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Installation)
 2. [Configure OpenVPN to use Pi-hole for DNS queries](https://github.com/pi-hole/pi-hole/wiki/OpenVPN-server:-Setup-OpenVPN-server)
