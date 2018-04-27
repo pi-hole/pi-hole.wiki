@@ -13,6 +13,8 @@ Example: We want to resolve `pi-hole.net`. On behalf of the client, the recursiv
 ### What does this wiki provide?
 In only a few simple steps, we will describe how to set up your own recursive DNS server. It will run on the same device you're already using for your Pi-hole. There are no additional hardware requirements.
 
+**<span style="color:red">Note that the instructions given in this wiki are only fully supported if you are joining the *FTL*DNS beta testing  or on Pi-hole's development branches</span>**
+
 This wiki assumes a fairly recent Debian/Ubuntu based system and will use the maintainer provided packages for installation to make it an incredibly simple process. It assumes only very basic knowledge of how DNS works.
 
 A _standard_ Pi-hole installation will do it as follows:
