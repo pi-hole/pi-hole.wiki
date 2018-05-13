@@ -1,3 +1,5 @@
+<b><span style="color:red;">Note that the most recent documentation can he found here:</span>&nbsp;https://docs.pi-hole.net</b>
+
 # Getting Started
 Pi-hole is easy to setup using our intelligent installer.  Once you are set up, just use Pi-hole as your DNS server and ads will immediately be blocked--no additional client-side software needed!
 
