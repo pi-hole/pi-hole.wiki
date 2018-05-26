@@ -2,6 +2,7 @@ The Pi-hole setup offers 8 options for an upstream DNS Provider during the initi
 ```
 Google
 OpenDNS
+CloudFlare DNS
 Level3
 Norton
 Comodo
@@ -33,6 +34,13 @@ OpenDNS also provides the *OpenDNS FamilyShield (free)* option. The service bloc
 * 0000:0000:0000:0000:0000:ffff:d043:dc7b (ipv6)
  
 [More information on OpenDNS FamilyShield](https://store.opendns.com/setup/#/familyshield) + [OpenDNS FamilyShield introduction Blog](https://blog.opendns.com/2010/06/23/introducing-familyshield-parental-controls/)
+
+### CloudFlare DNS
+CloudFlares own DNS.
+* 1.1.1.1
+* 1.0.0.1
+
+[More information on Google Public DNS](https://developers.google.com/speed/public-dns/)
 
 
 ### Level3 DNS
