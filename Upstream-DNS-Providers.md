@@ -36,11 +36,11 @@ OpenDNS also provides the *OpenDNS FamilyShield (free)* option. The service bloc
 [More information on OpenDNS FamilyShield](https://store.opendns.com/setup/#/familyshield) + [OpenDNS FamilyShield introduction Blog](https://blog.opendns.com/2010/06/23/introducing-familyshield-parental-controls/)
 
 ### CloudFlare DNS
-CloudFlares own DNS.
+CloudFlare will never log your IP address (the way other companies identify you). The independent DNS monitor DNSPerf ranks 1.1.1.1 the fastest DNS service in the world.
 * 1.1.1.1
 * 1.0.0.1
 
-[More information on Google Public DNS](https://developers.google.com/speed/public-dns/)
+[More information on Cloudflare DNS](https://cloudflare-dns.com/#explanation)
 
 
 ### Level3 DNS
