@@ -2,12 +2,12 @@ The Pi-hole setup offers 8 options for an upstream DNS Provider during the initi
 ```
 Google
 OpenDNS
-CloudFlare DNS
 Level3
 Norton
 Comodo
 DNS.WATCH
 Quad9
+CloudFlare DNS
 Custom
 ```
 
@@ -34,14 +34,6 @@ OpenDNS also provides the *OpenDNS FamilyShield (free)* option. The service bloc
 * 0000:0000:0000:0000:0000:ffff:d043:dc7b (ipv6)
  
 [More information on OpenDNS FamilyShield](https://store.opendns.com/setup/#/familyshield) + [OpenDNS FamilyShield introduction Blog](https://blog.opendns.com/2010/06/23/introducing-familyshield-parental-controls/)
-
-### CloudFlare DNS
-CloudFlare will never log your IP address (the way other companies identify you). The independent DNS monitor DNSPerf ranks 1.1.1.1 the fastest DNS service in the world.
-* 1.1.1.1
-* 1.0.0.1
-
-[More information on Cloudflare DNS](https://cloudflare-dns.com/#explanation)
-
 
 ### Level3 DNS
 This DNS service does no filtering of itself, but redirects mistyped URL to Level 3 Web Search.
@@ -91,6 +83,13 @@ Quad9 is a free, recursive, anycast DNS platform that provides end users robust 
 * 2620:fe::fe (ipv6)
 
 [More information on Quad9](https://www.quad9.net/about/)
+
+### CloudFlare DNS
+CloudFlare will never log your IP address (the way other companies identify you). The independent DNS monitor DNSPerf ranks 1.1.1.1 the fastest DNS service in the world.
+* 1.1.1.1
+* 1.0.0.1
+
+[More information on Cloudflare DNS](https://cloudflare-dns.com/#explanation)
 
 ### Custom
 With custom, you'll choose your favorite DNS provider.
