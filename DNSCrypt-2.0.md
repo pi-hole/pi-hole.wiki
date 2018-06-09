@@ -28,7 +28,10 @@ Also see the [wiki](https://github.com/jedisct1/dnscrypt-proxy/wiki/DNS-server-s
 
 ## Step 2: Modify Pi-Hole
 If you're running a new version of Pi-Hole FTLDNS, all custom DNS fields can now take on a port number with the syntax (**host#port**). Of course, you should remove (uncheck) every other DNS server. Like this:
+
 ![](https://i1.wp.com/pi-hole.net/wp-content/uploads/2018/05/RecursiveResolver.png?w=577&ssl=1)
+
+
 
 If you're running an older version of Pi-Hole, then follow these instructions:
 * `sudo nano /etc/dnsmasq.d/02-dnscrypt.conf`: Create new or edit existing conf. 
