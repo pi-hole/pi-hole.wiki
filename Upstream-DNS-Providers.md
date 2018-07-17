@@ -93,7 +93,7 @@ CloudFlare will never log your IP address (the way other companies identify you)
 
 ### Custom
 With custom, you'll choose your favorite DNS provider.
-If you care about net independence and privacy I'll suggest you give a look at : [OpenNIC DNS Project](https://www.opennicproject.org/nearest-servers/)
+If you care about net independence and privacy I'll suggest you give a look at : [OpenNIC DNS Project](https://servers.opennic.org/)
 
 
 ### More information.
