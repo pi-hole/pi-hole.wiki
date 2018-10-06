@@ -31,6 +31,7 @@ If you're running a new version of Pi-Hole FTLDNS, all custom DNS fields can now
 
 ![](https://i1.wp.com/pi-hole.net/wp-content/uploads/2018/05/RecursiveResolver.png?w=577&ssl=1)
 
+(replace `5353` with `5300` if this is the port dnscrypt-proxy is listening to, as suggested above)
 
 
 If you're running an older version of Pi-Hole, then follow these instructions:
