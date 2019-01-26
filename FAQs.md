@@ -1,3 +1,4 @@
+# TO BE REMOVED
 
 Many frequently Asked Questions (and their answers) can be found at our [Discourse site](https://discourse.pi-hole.net/c/faqs). Here are some items that have been asked (and answered) earlier on GitHub.
 
