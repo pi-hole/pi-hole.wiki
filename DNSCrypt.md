@@ -1,3 +1,5 @@
+# TO BE REMOVED (note: referenced by https://docs.pi-hole.net/guides/tor/dnssec/)
+
 Note: This is a community provided and edited document. These instructions are not monitored by the Pi-hole development team.
 
 ## dnscrypt-proxy 2 on Pi-hole
