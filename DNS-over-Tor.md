@@ -1,3 +1,5 @@
+# TO BE REMOVED (already ported)
+
 ## ⚠️ Please [READ THIS](#bad-relays-phishing-scam) to understand why DNS over Tor might be a bad idea after all!
 
 
