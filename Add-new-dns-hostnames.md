@@ -1,3 +1,5 @@
+# TO BE REMOVED
+
 # Guide on adding new custom hostnames to point to wherever you'd like
 
 Really should have been a clear guide on how to do this.
