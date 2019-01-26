@@ -1,3 +1,5 @@
+# TO BE REMOVED
+
 ## Note: We now support Fedora, RHEL and CentOS via the automated installer. These directions will be left here for historical purposes.
 
 ## Install on CentOS 7 and RPi3
