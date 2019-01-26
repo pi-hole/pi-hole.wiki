@@ -1,3 +1,5 @@
+# TO BE REMOVED (already ported)
+
 #### New common script for all pihole functions
 
 In v2.6 and above, you may notice a few changes in the way scripts are run. Now everything will be wrapped into a single command (`pihole`) The scripts will work the same as before, however they must be prefaced with `pihole` and no longer need to be completed with `.sh`.
