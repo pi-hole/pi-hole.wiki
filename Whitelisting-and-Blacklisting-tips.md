@@ -1,3 +1,5 @@
+# TO BE REMOVED (see these Discourse posts: https://discourse.pi-hole.net/t/commonly-whitelisted-domains/212 and https://discourse.pi-hole.net/t/commonly-blacklisted-domains/305)
+
 # Whitelisting Tips #
 List any tips you've discovered on how to whitelist a particular website.
 
