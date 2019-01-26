@@ -1,4 +1,4 @@
-# TO BE REMOVED
+# TO BE REMOVED (already ported)
 
 It's easy to install Pi-hole and begin blocking ads for your entire network in three easy steps.  
 
