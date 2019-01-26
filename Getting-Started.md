@@ -1,3 +1,5 @@
+# TO BE REMOVED
+
 It's easy to install Pi-hole and begin blocking ads for your entire network in three easy steps.  
 
 ## 1. Install An Operating System On Your Raspberry Pi
