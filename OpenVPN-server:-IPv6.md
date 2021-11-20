@@ -1,6 +1,6 @@
 # TO BE REMOVED
 
-Full article: https://github.com/pi-hole/pi-hole/wiki/Pi-hole---OpenVPN-server
+Full article: https://docs.pi-hole.net/guides/vpn/openvpn/overview/
 
 This optional section walks through providing IPv6 connectivity outside and inside the tunnel.
 
