@@ -1,1 +1,1 @@
-See [CONTRIBUTING](https://github.com/pi-hole/pi-hole/blob/master/CONTRIBUTING.md) for more info.
+See [Contributing](https://docs.pi-hole.net/guides/github/contributing/) for more info.
